@@ -19,7 +19,7 @@ spec:
         image: nginx:1.25
         envFrom:
         - configMapRef:
-            name: app-config   # ❌ ConfigMap 'app-config' doesn't exist
+            name: app-config
         resources:
           requests:
             cpu: "50m"

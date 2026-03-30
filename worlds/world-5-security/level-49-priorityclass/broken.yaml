@@ -1,4 +1,3 @@
-# BROKEN: No priority, critical pods can't preempt dev pods
 # Problem: All pods have default priority, no preemption
 # Result: Critical pods stuck Pending when resources full
 
@@ -32,8 +31,6 @@ spec:
       requests:
         cpu: "500m"  # Needs resources
         memory: "512Mi"
-  # ❌ No priorityClassName!
-  # ❌ No PriorityClass defined!
   # Can't preempt dev-workload-1 even though it's critical
   
 # Result: If resources full, critical-api stays Pending

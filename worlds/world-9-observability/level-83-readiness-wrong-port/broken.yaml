@@ -22,7 +22,7 @@ spec:
         readinessProbe:
           httpGet:
             path: /
-            port: 9090   # ❌ nginx listens on 80, not 9090 → Connection refused
+            port: 9090
           initialDelaySeconds: 3
           periodSeconds: 5
         resources:

@@ -12,8 +12,8 @@ spec:
   strategy:
     type: RollingUpdate
     rollingUpdate:
-      maxSurge: 0        # ❌ Can't add new pods
-      maxUnavailable: 0  # ❌ Can't remove old pods
+      maxSurge: 0
+      maxUnavailable: 0
                          # Result: complete deadlock, nothing can change!
   template:
     metadata:

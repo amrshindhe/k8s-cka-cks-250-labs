@@ -5,7 +5,7 @@ metadata:
   name: my-ingress
   namespace: k8squest
 spec:
-  ingressClassName: "nginx-wrong"   # ❌ No ingress class named 'nginx-wrong' exists
+  ingressClassName: "nginx-wrong"
   rules:
   - host: myapp.example.com
     http:

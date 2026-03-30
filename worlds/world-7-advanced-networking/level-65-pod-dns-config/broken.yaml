@@ -5,10 +5,10 @@ metadata:
   name: custom-dns-pod
   namespace: k8squest
 spec:
-  dnsPolicy: None   # ❌ None means ONLY use dnsConfig, not cluster DNS
+  dnsPolicy: None
   dnsConfig:
     nameservers:
-    - 1.2.3.4      # ❌ Fake/unreachable DNS server
+    - 1.2.3.4
     searches:
     - k8squest.svc.cluster.local
   containers:

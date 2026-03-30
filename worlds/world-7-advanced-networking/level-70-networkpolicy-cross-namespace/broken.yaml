@@ -10,6 +10,6 @@ spec:
   - Ingress
   ingress:
   - from:
-    - podSelector: {}   # ❌ Only allows pods from SAME namespace
+    - podSelector: {}
     # Missing namespaceSelector for monitoring namespace
   # Result: Prometheus in 'monitoring' namespace can't scrape metrics!

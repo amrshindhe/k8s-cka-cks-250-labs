@@ -19,7 +19,7 @@ spec:
         image: nginx:1.25
         livenessProbe:
           httpGet:
-            path: /healthz-does-not-exist   # ❌ Wrong path — nginx returns 404
+            path: /healthz-does-not-exist
             port: 80
           initialDelaySeconds: 5
           periodSeconds: 10

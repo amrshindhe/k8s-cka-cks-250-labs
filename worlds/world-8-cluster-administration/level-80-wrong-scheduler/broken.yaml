@@ -5,7 +5,7 @@ metadata:
   name: custom-scheduled-pod
   namespace: k8squest
 spec:
-  schedulerName: my-custom-scheduler   # ❌ This scheduler doesn't exist
+  schedulerName: my-custom-scheduler
   containers:
   - name: app
     image: nginx:1.25

@@ -6,7 +6,7 @@ metadata:
   namespace: k8squest
 spec:
   completions: 5
-  parallelism: 0   # ❌ Invalid! parallelism must be >= 1
+  parallelism: 0
   backoffLimit: 3
   template:
     spec:

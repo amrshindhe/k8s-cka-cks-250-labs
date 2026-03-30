@@ -1,4 +1,3 @@
-# BROKEN: PDB too restrictive for deployment size
 # Problem: minAvailable exceeds replica count
 # Result: Can't drain nodes - would violate PDB
 
@@ -28,7 +27,7 @@ metadata:
   name: web-pdb
   namespace: k8squest
 spec:
-  minAvailable: 3  # ❌ Requires 3 pods, but only 2 replicas exist!
+  minAvailable: 3
   selector:
     matchLabels:
       app: web

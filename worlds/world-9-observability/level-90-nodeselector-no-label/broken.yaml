@@ -6,7 +6,7 @@ metadata:
   namespace: k8squest
 spec:
   nodeSelector:
-    disktype: ssd   # ❌ No nodes have this label — pod Pending forever
+    disktype: ssd
   containers:
   - name: app
     image: nginx:1.25

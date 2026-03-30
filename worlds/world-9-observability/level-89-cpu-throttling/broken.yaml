@@ -19,7 +19,7 @@ spec:
         image: nginx:1.25
         resources:
           requests:
-            cpu: "1m"    # ❌ 1 millicpu = 0.001 CPU cores
+            cpu: "1m"
           limits:
-            cpu: "5m"    # ❌ Severely throttled — nginx barely works
+            cpu: "5m"
             memory: "64Mi"

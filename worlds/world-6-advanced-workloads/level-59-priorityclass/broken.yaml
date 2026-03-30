@@ -5,7 +5,7 @@ metadata:
   name: critical-worker
   namespace: k8squest
 spec:
-  priorityClassName: "high-priority"   # ❌ PriorityClass doesn't exist
+  priorityClassName: "high-priority"
   containers:
   - name: worker
     image: nginx:1.25

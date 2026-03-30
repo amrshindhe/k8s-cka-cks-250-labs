@@ -1,4 +1,3 @@
-# BROKEN: Pod can't tolerate node taints
 # Problem: Nodes are tainted but pod has no matching toleration
 # Result: Pod stuck Pending - can't schedule on any node
 
@@ -15,7 +14,6 @@ spec:
   - name: app
     image: nginx:latest
     command: ['sh', '-c', 'echo "Application running"; nginx -g "daemon off;"']
-  # ❌ No tolerations!
   # Pod can't schedule on tainted nodes
   
 # Node has taint: dedicated=gpu:NoSchedule

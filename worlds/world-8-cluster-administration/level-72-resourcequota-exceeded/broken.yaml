@@ -6,7 +6,7 @@ metadata:
   namespace: k8squest
 spec:
   hard:
-    requests.cpu: "200m"     # ❌ Total namespace CPU too low
+    requests.cpu: "200m"
     requests.memory: "256Mi"
     limits.cpu: "400m"
     limits.memory: "512Mi"

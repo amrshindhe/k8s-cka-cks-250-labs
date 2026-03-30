@@ -10,7 +10,7 @@ spec:
     http:
       paths:
       - path: /api
-        pathType: Exact   # ❌ Only matches exactly '/api', not '/api/users' or '/api/orders'
+        pathType: Exact
         backend:
           service:
             name: api-service

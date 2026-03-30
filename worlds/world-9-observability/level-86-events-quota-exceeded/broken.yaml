@@ -6,7 +6,7 @@ metadata:
   namespace: k8squest
 spec:
   hard:
-    pods: "2"   # ❌ Only allows 2 pods total
+    pods: "2"
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -14,7 +14,7 @@ metadata:
   name: scaled-app
   namespace: k8squest
 spec:
-  replicas: 5   # ❌ Wants 5 pods but quota is only 2
+  replicas: 5
   selector:
     matchLabels:
       app: scaled-app

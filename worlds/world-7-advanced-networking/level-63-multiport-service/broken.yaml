@@ -8,10 +8,10 @@ spec:
   selector:
     app: web-app
   ports:
-  - port: 80       # ❌ No 'name' field
+  - port: 80
     targetPort: 80
     protocol: TCP
-  - port: 443      # ❌ No 'name' field
+  - port: 443
     targetPort: 443
     protocol: TCP
   # Kubernetes REQUIRES name field when multiple ports defined

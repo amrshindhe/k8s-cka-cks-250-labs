@@ -5,7 +5,7 @@ metadata:
   name: stuck-pod
   namespace: k8squest
   finalizers:
-  - protect.example.io/important-data   # ❌ Custom finalizer, no controller removing it
+  - protect.example.io/important-data
 spec:
   containers:
   - name: app

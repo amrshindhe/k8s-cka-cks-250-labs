@@ -16,7 +16,6 @@ spec:
   containers:
   - name: app
     image: nginx:1.25
-    # ❌ No securityContext — violates restricted policy
     # restricted requires: runAsNonRoot, readOnlyRootFilesystem,
     # allowPrivilegeEscalation: false, seccompProfile
     resources:

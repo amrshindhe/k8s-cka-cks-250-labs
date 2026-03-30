@@ -9,7 +9,7 @@ spec:
     app: nginx-app
   ports:
   - port: 80
-    targetPort: 8080   # ❌ Wrong! nginx listens on port 80, not 8080
+    targetPort: 8080
     protocol: TCP
 ---
 apiVersion: apps/v1

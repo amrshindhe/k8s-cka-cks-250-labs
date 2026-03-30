@@ -17,7 +17,6 @@ spec:
       containers:
       - name: app
         image: nginx:1.25
-        # ❌ No resource requests — HPA cannot calculate CPU%
         ports:
         - containerPort: 80
 ---

@@ -9,7 +9,7 @@ spec:
   - key: "dedicated"
     operator: "Equal"
     value: "gpu"
-    effect: "NoSchedule"   # ❌ Node has NoExecute taint, not NoSchedule
+    effect: "NoSchedule"
   containers:
   - name: app
     image: busybox:1.36

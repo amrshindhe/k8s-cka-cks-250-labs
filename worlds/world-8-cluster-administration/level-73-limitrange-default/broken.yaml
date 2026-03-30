@@ -27,6 +27,6 @@ spec:
     image: nginx:1.25
     resources:
       requests:
-        memory: "1Gi"    # ❌ Exceeds LimitRange max of 256Mi
+        memory: "1Gi"
       limits:
-        memory: "2Gi"    # ❌ Exceeds LimitRange max of 256Mi
+        memory: "2Gi"

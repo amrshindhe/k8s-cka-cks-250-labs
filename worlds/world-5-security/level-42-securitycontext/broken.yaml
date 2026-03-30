@@ -1,4 +1,3 @@
-# BROKEN: Container security misconfiguration
 # Problem: SecurityContext not properly configured
 # Result: Pod crashes because runAsNonRoot conflicts with root user
 
@@ -16,7 +15,7 @@ spec:
     ports:
     - containerPort: 80
     securityContext:
-      runAsNonRoot: true  # ❌ Requires non-root but doesn't specify user!
+      runAsNonRoot: true
       # Missing: runAsUser (defaults to root from image)
       # Missing: allowPrivilegeEscalation: false
       

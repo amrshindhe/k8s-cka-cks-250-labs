@@ -17,7 +17,6 @@ spec:
       containers:
       - name: app
         image: nginx:1.25
-        # ❌ livenessProbe fires too fast for slow-starting apps
         livenessProbe:
           httpGet:
             path: /
@@ -25,7 +24,6 @@ spec:
           initialDelaySeconds: 5
           periodSeconds: 5
           failureThreshold: 3   # Kills after 5 + 3×5 = 20s → too short!
-        # ❌ No startupProbe — app needs 60s to initialize in production
         resources:
           requests:
             cpu: "50m"

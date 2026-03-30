@@ -17,11 +17,11 @@ spec:
       topologySpreadConstraints:
       - maxSkew: 1
         topologyKey: kubernetes.io/hostname
-        whenUnsatisfiable: DoNotSchedule  # ❌ Blocks scheduling if spread impossible
+        whenUnsatisfiable: DoNotSchedule
         labelSelector:
           matchLabels:
             app: ha-app
-        minDomains: 5   # ❌ Requires 5 nodes but cluster has fewer
+        minDomains: 5
       containers:
       - name: app
         image: nginx:1.25

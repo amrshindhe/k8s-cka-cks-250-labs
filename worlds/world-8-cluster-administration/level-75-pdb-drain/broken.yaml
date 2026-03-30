@@ -28,7 +28,7 @@ metadata:
   name: critical-app-pdb
   namespace: k8squest
 spec:
-  minAvailable: 2   # ❌ Equals replica count — drain is impossible!
+  minAvailable: 2
   selector:
     matchLabels:
       app: critical-app

@@ -1,7 +1,6 @@
 ---
 # SCENARIO: Multiple pods trying to share storage
 # ReadWriteOnce means only ONE node can mount (would fail in real multi-node cluster)
-# ⚠️  NOTE: In Kind (single-node), this appears to work but uses wrong access mode!
 # In production multi-node cluster, pods on different nodes would fail to mount.
 
 apiVersion: v1
@@ -12,7 +11,7 @@ spec:
   capacity:
     storage: 5Gi
   accessModes:
-    - ReadWriteOnce  # ❌ Wrong! Only allows one node to mount at a time
+    - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
   storageClassName: standard
   hostPath:
@@ -25,7 +24,7 @@ metadata:
   namespace: k8squest
 spec:
   accessModes:
-    - ReadWriteOnce  # ❌ Wrong! Should be ReadWriteMany for shared access
+    - ReadWriteOnce
   resources:
     requests:
       storage: 5Gi

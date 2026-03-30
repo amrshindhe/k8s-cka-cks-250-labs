@@ -20,7 +20,7 @@ spec:
         lifecycle:
           postStart:
             exec:
-              command: ["sh","-c","exit 1"]   # ❌ Always fails! Prevents pod reaching Running
+              command: ["sh","-c","exit 1"]
           preStop:
             exec:
               command: ["sh","-c","sleep 5"]

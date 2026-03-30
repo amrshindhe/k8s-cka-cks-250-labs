@@ -5,7 +5,7 @@ metadata:
   name: app-pod
   namespace: k8squest
 spec:
-  serviceAccountName: app-service-account   # ❌ SA doesn't exist
+  serviceAccountName: app-service-account
   containers:
   - name: app
     image: nginx:1.25

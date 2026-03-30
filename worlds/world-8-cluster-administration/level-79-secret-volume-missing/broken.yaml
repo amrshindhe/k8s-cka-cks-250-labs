@@ -17,7 +17,7 @@ spec:
       volumes:
       - name: app-secrets
         secret:
-          secretName: app-credentials   # ❌ Secret doesn't exist
+          secretName: app-credentials
       containers:
       - name: app
         image: nginx:1.25

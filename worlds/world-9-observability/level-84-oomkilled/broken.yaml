@@ -22,5 +22,5 @@ spec:
             memory: "4Mi"
             cpu: "10m"
           limits:
-            memory: "8Mi"    # ❌ Far too low for nginx — will OOMKill
+            memory: "8Mi"
             cpu: "100m"

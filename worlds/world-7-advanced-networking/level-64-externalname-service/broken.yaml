@@ -6,5 +6,5 @@ metadata:
   namespace: k8squest
 spec:
   type: ExternalName
-  externalName: wrong-db.external.example.com   # ❌ Wrong hostname
+  externalName: wrong-db.external.example.com
   # Should point to internal mysql service

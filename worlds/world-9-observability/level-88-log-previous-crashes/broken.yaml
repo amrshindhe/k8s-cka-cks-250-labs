@@ -20,7 +20,7 @@ spec:
         command: ["sh","-c","if [ "$APP_MODE" = "crash" ]; then echo 'ERROR: crash mode enabled!' >&2; exit 1; fi; echo 'App running'; sleep 3600"]
         env:
         - name: APP_MODE
-          value: "crash"   # ❌ Forces container to crash
+          value: "crash"
         resources:
           requests:
             cpu: "10m"

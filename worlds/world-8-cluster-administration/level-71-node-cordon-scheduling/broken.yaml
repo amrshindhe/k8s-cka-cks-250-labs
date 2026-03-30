@@ -15,7 +15,7 @@ spec:
         app: web-app
     spec:
       nodeSelector:
-        disktype: ssd   # ❌ No nodes have this label — pods will be Pending forever
+        disktype: ssd
       containers:
       - name: web
         image: nginx:1.25

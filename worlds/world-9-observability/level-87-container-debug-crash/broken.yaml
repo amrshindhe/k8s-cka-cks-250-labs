@@ -9,7 +9,6 @@ spec:
   - name: app
     image: busybox:1.36
     command: ["sh","-c","echo Starting; nonexistent-command; echo Done"]
-    # ❌ 'nonexistent-command' doesn't exist — pod will crash
     resources:
       requests:
         cpu: "10m"

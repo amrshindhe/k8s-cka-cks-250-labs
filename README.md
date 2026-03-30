@@ -225,6 +225,12 @@ See [docs/contributing.md](docs/contributing.md) for the full contribution guide
 
 ---
 
+## Credits
+
+This project is built on top of the original **[K8sQuest](https://github.com/Manoj-engineer/k8squest)** by [@Manoj-engineer](https://github.com/Manoj-engineer), which provided the game engine, the first 50 levels, and the core learning framework. The additional 200 levels (worlds 6–25) covering the full CKA and CKS curriculum were added on top of that foundation.
+
+---
+
 ## License
 
 See [License](License) file.

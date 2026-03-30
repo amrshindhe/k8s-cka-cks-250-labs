@@ -1,0 +1,12 @@
+name: "Microservices Have No Network Boundaries"
+description: "All microservices can talk to all others freely without restriction"
+objective: "Create NetworkPolicies so each service only allows traffic from intended callers"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - NetworkPolicy
+  - microservices
+  - zero-trust
+  - least-privilege
+  - CKS

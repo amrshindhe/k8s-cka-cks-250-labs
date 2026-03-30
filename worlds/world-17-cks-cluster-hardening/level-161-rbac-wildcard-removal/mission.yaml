@@ -1,0 +1,12 @@
+name: "Role Uses Wildcard Verbs and Resources"
+description: "Role grants wildcard (*) on all resources - overly permissive"
+objective: "Replace wildcard with specific resources and verbs needed"
+xp: 290
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - RBAC
+  - wildcard
+  - least-privilege
+  - CKS
+  - security-audit

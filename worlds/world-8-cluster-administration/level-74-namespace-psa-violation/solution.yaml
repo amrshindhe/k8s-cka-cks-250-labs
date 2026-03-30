@@ -1,0 +1,38 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: psa-test
+  namespace: k8squest
+spec:
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 1000
+    seccompProfile:
+      type: RuntimeDefault   # ✅ Required by restricted policy
+  containers:
+  - name: app
+    image: nginx:1.25
+    securityContext:
+      allowPrivilegeEscalation: false   # ✅ Required
+      readOnlyRootFilesystem: true       # ✅ Required
+      capabilities:
+        drop: ["ALL"]                    # ✅ Required
+    volumeMounts:
+    - name: tmp
+      mountPath: /tmp
+    - name: cache
+      mountPath: /var/cache/nginx
+    - name: run
+      mountPath: /var/run
+    resources:
+      requests:
+        cpu: "50m"
+        memory: "64Mi"
+  volumes:
+  - name: tmp
+    emptyDir: {}
+  - name: cache
+    emptyDir: {}
+  - name: run
+    emptyDir: {}

@@ -1,0 +1,12 @@
+# After approval:
+# kubectl certificate approve dev-user-csr
+# kubectl get csr dev-user-csr -o jsonpath='{.status.certificate}'
+apiVersion: certificates.k8s.io/v1
+kind: CertificateSigningRequest
+metadata:
+  name: dev-user-csr
+spec:
+  request: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURSBSRVFVRVNULS0tLS0=
+  signerName: kubernetes.io/kube-apiserver-client
+  usages:
+  - client auth

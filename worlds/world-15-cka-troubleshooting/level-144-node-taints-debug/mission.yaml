@@ -1,0 +1,11 @@
+name: "All Pods Pending After Node Maintenance"
+description: "Nodes were tainted during maintenance but taints were never removed"
+objective: "Remove the maintenance taint from nodes to allow pod scheduling"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - taints
+  - tolerations
+  - scheduling
+  - node-maintenance

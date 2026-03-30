@@ -1,0 +1,1 @@
+The service account can get individual pods but cannot list all pods. Check the RBAC verbs.

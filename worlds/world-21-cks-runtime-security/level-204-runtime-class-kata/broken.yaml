@@ -1,0 +1,11 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tenant-b-app
+  namespace: tenant-b
+spec:
+  # No RuntimeClass - shares kernel with all other pods
+  containers:
+  - name: app
+    image: nginx:1.25

@@ -1,0 +1,11 @@
+name: "Multi-Pod PVC Access Fails"
+description: "Multiple pods try to mount same PVC but it only has ReadWriteOnce access mode"
+objective: "Change PVC accessMode to ReadWriteMany so multiple pods can mount it simultaneously"
+xp: 240
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - PVC
+  - accessModes
+  - ReadWriteMany
+  - storage

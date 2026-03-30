@@ -1,0 +1,1 @@
+kubectl get svc web-svc -n k8squest -o yaml | grep externalTrafficPolicy

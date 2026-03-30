@@ -1,0 +1,1 @@
+Create EncryptionConfiguration YAML and add --encryption-provider-config to kube-apiserver

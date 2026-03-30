@@ -1,0 +1,1 @@
+Change spec.mtls.mode from PERMISSIVE to STRICT

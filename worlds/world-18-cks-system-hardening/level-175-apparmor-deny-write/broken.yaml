@@ -1,0 +1,5 @@
+# Current AppArmor profile at /etc/apparmor.d/k8s-nginx allows:
+# /etc/** rw,  <- allows writing to /etc!
+#
+# Applied via annotation:
+# container.apparmor.security.beta.kubernetes.io/nginx: localhost/k8s-nginx

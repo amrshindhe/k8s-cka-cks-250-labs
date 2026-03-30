@@ -1,0 +1,12 @@
+name: "Workloads Not Distributed Across Multiple Clusters"
+description: "Single cluster is a single point of failure, needs multi-cluster distribution"
+objective: "Configure KubeFed or Cluster API for multi-cluster workload distribution"
+xp: 350
+difficulty: expert
+expected_time: 30m
+concepts:
+  - multi-cluster
+  - federation
+  - KubeFed
+  - high-availability
+  - DR

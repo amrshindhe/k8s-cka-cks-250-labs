@@ -1,0 +1,10 @@
+name: "Pod Stuck Due to Bad NodeSelector"
+description: "Deployment has nodeSelector for a non-existent label, all pods stay Pending"
+objective: "Remove the invalid nodeSelector so pods schedule normally"
+xp: 200
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - nodeSelector
+  - scheduling
+  - node-labels

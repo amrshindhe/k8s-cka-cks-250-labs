@@ -1,0 +1,10 @@
+name: "Data Lost After PVC Delete"
+description: "PV reclaim policy is Delete, causing data loss when PVC is removed"
+objective: "Change PV reclaimPolicy to Retain to preserve data after PVC deletion"
+xp: 220
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - PersistentVolume
+  - reclaimPolicy
+  - data-retention

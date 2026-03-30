@@ -1,0 +1,1 @@
+Your nginx pods are Running and healthy, but requests through the Service are getting 'Connection refused'.

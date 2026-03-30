@@ -1,0 +1,12 @@
+name: "Container Needs Custom Syscall Restrictions"
+description: "Container uses RuntimeDefault seccomp but needs tighter custom profile"
+objective: "Apply a custom localhost seccomp profile that blocks specific syscalls"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - seccomp
+  - custom-profile
+  - CKS
+  - syscalls
+  - localhost

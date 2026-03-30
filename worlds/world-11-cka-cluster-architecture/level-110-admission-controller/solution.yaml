@@ -1,0 +1,5 @@
+# Fixed kube-apiserver admission plugins:
+# - --enable-admission-plugins=NodeRestriction,LimitRanger,ResourceQuota
+#
+# After editing /etc/kubernetes/manifests/kube-apiserver.yaml,
+# the static pod restarts automatically

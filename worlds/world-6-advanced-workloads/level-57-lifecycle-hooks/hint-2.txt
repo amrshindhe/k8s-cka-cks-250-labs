@@ -1,0 +1,1 @@
+Run `kubectl describe pod -n k8squest -l app=hook-demo` and look at the Events section. Look specifically for anything about 'PostStart' or lifecycle hooks.

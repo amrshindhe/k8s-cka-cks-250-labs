@@ -1,0 +1,1 @@
+kubectl logs app-with-init -c db-check -n k8squest

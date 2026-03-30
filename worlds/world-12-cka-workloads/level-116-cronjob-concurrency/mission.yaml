@@ -1,0 +1,11 @@
+name: "CronJob Accumulates Running Jobs"
+description: "CronJob allows concurrent runs, causing resource exhaustion when jobs take longer than interval"
+objective: "Set concurrencyPolicy: Forbid to prevent overlapping job runs"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - CronJob
+  - concurrencyPolicy
+  - Forbid
+  - resource-management

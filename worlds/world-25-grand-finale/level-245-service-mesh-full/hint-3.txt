@@ -1,0 +1,1 @@
+Enable namespace injection, create PeerAuthentication STRICT, add VirtualService for canary

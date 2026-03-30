@@ -1,0 +1,1 @@
+Your nginx pods keep restarting every 30 seconds. The app runs fine, but Kubernetes keeps killing it.

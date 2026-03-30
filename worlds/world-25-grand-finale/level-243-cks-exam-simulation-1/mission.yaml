@@ -1,0 +1,11 @@
+name: "CKS Exam Simulation: Security Tasks"
+description: "Timed simulation of CKS exam: harden pod, fix RBAC, configure audit"
+objective: "Complete 4 CKS security tasks in under 25 minutes"
+xp: 400
+difficulty: expert
+expected_time: 25m
+concepts:
+  - CKS
+  - exam-simulation
+  - security
+  - hardening

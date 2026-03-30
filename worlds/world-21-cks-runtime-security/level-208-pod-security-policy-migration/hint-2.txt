@@ -1,0 +1,1 @@
+kubectl get psp 2>&1  # Should show 'no kind named PodSecurityPolicy' in 1.25+

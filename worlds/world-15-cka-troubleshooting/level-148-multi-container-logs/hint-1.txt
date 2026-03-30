@@ -1,0 +1,1 @@
+Pod shows 2/2 Running but one container keeps restarting. How do you check the right logs?

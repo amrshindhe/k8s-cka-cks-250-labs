@@ -1,0 +1,1 @@
+Create the PVC 'missing-pvc' in k8squest namespace to satisfy pod's volume requirement

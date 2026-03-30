@@ -1,0 +1,12 @@
+name: "Multi-Tenant Workloads Share Kernel"
+description: "Different tenant pods share the same kernel, security risk in multi-tenant clusters"
+objective: "Use Kata Containers RuntimeClass for tenant isolation"
+xp: 300
+difficulty: expert
+expected_time: 20m
+concepts:
+  - RuntimeClass
+  - Kata-Containers
+  - multi-tenancy
+  - CKS
+  - kernel-isolation

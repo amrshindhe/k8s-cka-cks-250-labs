@@ -1,0 +1,1 @@
+kubectl get deployment backend -n k8squest -o yaml | grep -A3 env

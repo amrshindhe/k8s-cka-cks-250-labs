@@ -1,0 +1,12 @@
+name: "Pod Rejected by Pod Security Admission"
+description: "Pod violates the restricted PSA standard in the namespace"
+objective: "Fix all PSA restricted violations: seccomp, non-root, no privilege escalation"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - PSA
+  - restricted
+  - seccomp
+  - runAsNonRoot
+  - CKS

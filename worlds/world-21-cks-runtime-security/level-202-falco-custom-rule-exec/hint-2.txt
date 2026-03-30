@@ -1,0 +1,1 @@
+falco -L | grep -i shell  # List loaded rules

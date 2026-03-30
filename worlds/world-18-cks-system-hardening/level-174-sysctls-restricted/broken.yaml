@@ -1,0 +1,19 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: high-performance-app
+  namespace: k8squest
+spec:
+  securityContext:
+    sysctls:
+    - name: kernel.msgmax
+      value: "65536"
+    - name: net.core.somaxconn
+      value: "1024"
+    - name: kernel.sem
+      value: "250 32000 100 128"
+    # kernel.msgmax and kernel.sem are node-level (unsafe)!
+  containers:
+  - name: app
+    image: nginx:1.25

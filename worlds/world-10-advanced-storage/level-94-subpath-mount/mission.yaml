@@ -1,0 +1,10 @@
+name: "Config File Overwrites Entire Directory"
+description: "ConfigMap mounted at /etc/app overwrites all files in that directory"
+objective: "Use subPath to mount only the specific config file without overwriting the directory"
+xp: 230
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - ConfigMap
+  - subPath
+  - volume-mount

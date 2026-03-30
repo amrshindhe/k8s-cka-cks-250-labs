@@ -1,0 +1,11 @@
+name: "No Backup Strategy for PVC Data"
+description: "PVC has no snapshot configured, risk of data loss"
+objective: "Create a VolumeSnapshot of the PVC using VolumeSnapshotClass"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - VolumeSnapshot
+  - backup
+  - CSI
+  - VolumeSnapshotClass

@@ -1,0 +1,11 @@
+name: "Container OOMKilled — Memory Limit Too Low"
+description: "Container gets killed by OOMKiller because memory limit is set too low"
+objective: "Increase memory limit to prevent OOMKilled restarts"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - OOMKilled
+  - memoryLimit
+  - resources
+  - containerResources

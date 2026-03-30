@@ -1,0 +1,1 @@
+The node has a `NoExecute` taint but your pod only tolerates `NoSchedule`. NoSchedule prevents scheduling but doesn't evict running pods. NoExecute both prevents scheduling AND evicts running pods that don't tolerate it. Add `effect: NoExecute` to your tolerations.

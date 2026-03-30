@@ -1,0 +1,13 @@
+# /etc/falco/falco_rules.local.yaml:
+- rule: Shell Spawned in Container
+  desc: Detect shell spawned inside a container
+  condition: >
+    spawned_process and container and
+    shell_procs and not container.image.repository in (trusted_images)
+  output: >
+    Shell spawned in container
+    (user=%user.name container=%container.name
+    image=%container.image.repository
+    shell=%proc.name parent=%proc.pname cmdline=%proc.cmdline)
+  priority: WARNING
+  tags: [container, shell, CKS]

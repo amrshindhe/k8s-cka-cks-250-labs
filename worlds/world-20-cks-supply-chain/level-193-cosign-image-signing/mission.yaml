@@ -1,0 +1,12 @@
+name: "Container Images Not Cryptographically Signed"
+description: "Images can be tampered with in registry without detection"
+objective: "Sign container image with Cosign and configure policy to verify signatures"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - Cosign
+  - image-signing
+  - supply-chain
+  - CKS
+  - sigstore

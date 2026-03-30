@@ -1,0 +1,1 @@
+CKS exam: read the exact requirement carefully. 'restrict' vs 'deny all' have different answers.

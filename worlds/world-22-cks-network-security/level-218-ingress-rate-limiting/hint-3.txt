@@ -1,0 +1,1 @@
+Add limit-rps: '10' and limit-connections: '5' annotations to the Ingress

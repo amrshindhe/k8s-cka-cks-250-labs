@@ -1,0 +1,1 @@
+kubectl get priorityclass && kubectl describe deployment critical-monitor -n k8squest | grep Priority

@@ -1,0 +1,1 @@
+PVC is Pending even though a PV exists. Check the StorageClass binding mode.

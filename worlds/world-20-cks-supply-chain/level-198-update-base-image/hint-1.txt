@@ -1,0 +1,1 @@
+nginx 1.20 has known CVEs. How do you update it safely in a running deployment?

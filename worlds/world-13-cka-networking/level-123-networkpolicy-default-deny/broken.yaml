@@ -1,0 +1,12 @@
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-all
+  namespace: k8squest
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+  - Egress
+# No allow rules! All traffic is now blocked.

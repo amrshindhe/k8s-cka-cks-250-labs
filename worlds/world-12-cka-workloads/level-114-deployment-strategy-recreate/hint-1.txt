@@ -1,0 +1,1 @@
+Every deployment update causes a brief outage. Check the deployment strategy type.

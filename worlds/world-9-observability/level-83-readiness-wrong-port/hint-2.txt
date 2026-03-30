@@ -1,0 +1,1 @@
+Run `kubectl get pods -n k8squest -l app=ready-app` and look at the READY column. Then: `kubectl describe pod -n k8squest -l app=ready-app | grep -A5 Readiness`.

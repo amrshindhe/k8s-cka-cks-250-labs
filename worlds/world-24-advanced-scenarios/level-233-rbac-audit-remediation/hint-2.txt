@@ -1,0 +1,1 @@
+kubectl get clusterrolebinding | grep -v system && kubectl get role -n k8squest -o yaml

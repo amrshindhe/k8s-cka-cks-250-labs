@@ -1,0 +1,11 @@
+name: "Cross-Namespace Traffic Blocked"
+description: "NetworkPolicy allows only same-namespace ingress, blocking required cross-namespace traffic"
+objective: "Update NetworkPolicy to allow ingress from the 'monitoring' namespace"
+xp: 300
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - NetworkPolicy
+  - namespaceSelector
+  - cross-namespace
+  - monitoring

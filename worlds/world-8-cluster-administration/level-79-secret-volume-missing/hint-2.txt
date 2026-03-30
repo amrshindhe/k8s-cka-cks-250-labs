@@ -1,0 +1,1 @@
+Run `kubectl describe pod -n k8squest -l app=secure-app`. The events will show exactly which Secret is missing.

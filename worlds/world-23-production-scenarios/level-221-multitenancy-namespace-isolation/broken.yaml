@@ -1,0 +1,23 @@
+---
+# Both team-a and team-b deploy to 'shared' namespace
+# team-a's deployment accidentally overwrites team-b's
+# No resource limits per team
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app
+  namespace: shared
+  # Both teams name their deployment 'app'!
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: app
+  template:
+    metadata:
+      labels:
+        app: app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25

@@ -1,0 +1,1 @@
+kubectl get pod kube-apiserver-controlplane -n kube-system -o yaml | grep encryption

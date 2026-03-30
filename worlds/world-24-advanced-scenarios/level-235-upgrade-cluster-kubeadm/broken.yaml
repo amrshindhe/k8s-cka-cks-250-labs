@@ -1,0 +1,5 @@
+# Current state:
+# kubectl get nodes -> v1.27.x
+# kubeadm version -> v1.27.x
+#
+# Need to upgrade to v1.28.0

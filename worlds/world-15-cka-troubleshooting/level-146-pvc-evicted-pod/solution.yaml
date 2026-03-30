@@ -1,0 +1,16 @@
+---
+# Fix: Add ephemeral-storage limits to pod
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    resources:
+      requests:
+        ephemeral-storage: "100Mi"
+      limits:
+        ephemeral-storage: "500Mi"

@@ -1,0 +1,1 @@
+curl -k https://localhost:6443/api/v1/namespaces  # Should return 401 not data

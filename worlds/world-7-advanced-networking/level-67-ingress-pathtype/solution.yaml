@@ -1,0 +1,18 @@
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: api-ingress
+  namespace: k8squest
+spec:
+  rules:
+  - host: api.example.com
+    http:
+      paths:
+      - path: /api
+        pathType: Prefix   # ✅ Matches '/api', '/api/users', '/api/orders', etc.
+        backend:
+          service:
+            name: api-service
+            port:
+              number: 8080

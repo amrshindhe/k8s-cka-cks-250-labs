@@ -1,0 +1,1 @@
+Remove 'readOnly: true' from the volumeMount definition

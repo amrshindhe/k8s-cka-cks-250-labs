@@ -1,0 +1,1 @@
+Remember: every Deployment needs a Service. Every Service needs endpoints. Every cluster needs love.

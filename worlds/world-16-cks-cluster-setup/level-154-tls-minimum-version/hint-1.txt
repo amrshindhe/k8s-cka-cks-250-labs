@@ -1,0 +1,1 @@
+Security scan shows API server accepts TLS 1.0 connections. What flag restricts this?

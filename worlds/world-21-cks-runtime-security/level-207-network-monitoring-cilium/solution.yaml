@@ -1,0 +1,13 @@
+# Install Cilium with Hubble:
+# helm repo add cilium https://helm.cilium.io/
+# helm install cilium cilium/cilium --version 1.14.0 \
+#   --namespace kube-system \
+#   --set hubble.relay.enabled=true \
+#   --set hubble.ui.enabled=true
+#
+# Enable flow monitoring:
+# cilium hubble enable
+# hubble observe --follow
+#
+# Or use kubectl-trace for eBPF tracing:
+# kubectl trace run node01 -e 'tracepoint:syscalls:sys_enter_connect'

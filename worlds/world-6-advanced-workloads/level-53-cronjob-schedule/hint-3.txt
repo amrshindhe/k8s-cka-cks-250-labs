@@ -1,0 +1,1 @@
+Kubernetes cron uses exactly 5 fields: `minute hour day-of-month month day-of-week`. Your schedule `*/5 * * * * *` has 6 fields — one too many. Remove the last `*` to get `*/5 * * * *` (every 5 minutes).

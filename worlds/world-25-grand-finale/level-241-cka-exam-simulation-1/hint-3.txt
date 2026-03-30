@@ -1,0 +1,1 @@
+Complete all 5 tasks: NetworkPolicy, PV, Deployment (with resources), Service, Scale

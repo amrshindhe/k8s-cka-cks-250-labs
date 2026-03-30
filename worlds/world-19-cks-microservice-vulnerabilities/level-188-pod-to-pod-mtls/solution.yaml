@@ -1,0 +1,17 @@
+---
+# With Istio: add label to enable mTLS
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: k8squest
+  labels:
+    istio-injection: enabled
+---
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: k8squest
+spec:
+  mtls:
+    mode: STRICT

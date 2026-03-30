@@ -1,0 +1,11 @@
+name: "Service Has No Endpoints"
+description: "Service selector doesn't match any pod labels, resulting in empty endpoints"
+objective: "Fix service selector to match the pod labels"
+xp: 250
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Service
+  - Endpoints
+  - selector
+  - labels

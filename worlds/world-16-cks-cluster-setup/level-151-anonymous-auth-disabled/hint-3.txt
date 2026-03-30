@@ -1,0 +1,1 @@
+Edit /etc/kubernetes/manifests/kube-apiserver.yaml and change anonymous-auth to false

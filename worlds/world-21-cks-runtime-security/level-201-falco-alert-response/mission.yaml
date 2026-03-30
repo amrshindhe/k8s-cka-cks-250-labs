@@ -1,0 +1,11 @@
+name: "Falco Alert Triggered No Response Plan"
+description: "Falco detects suspicious activity but no incident response procedure exists"
+objective: "Document and test the incident response procedure for Falco alerts"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - Falco
+  - incident-response
+  - runtime-security
+  - CKS

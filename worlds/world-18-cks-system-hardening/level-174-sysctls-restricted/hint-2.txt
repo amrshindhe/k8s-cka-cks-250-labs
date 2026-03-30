@@ -1,0 +1,1 @@
+kubectl describe pod high-performance-app -n k8squest | grep sysctl

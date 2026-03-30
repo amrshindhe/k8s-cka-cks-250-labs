@@ -1,0 +1,1 @@
+Your Service with multiple ports was rejected by Kubernetes API with a validation error.

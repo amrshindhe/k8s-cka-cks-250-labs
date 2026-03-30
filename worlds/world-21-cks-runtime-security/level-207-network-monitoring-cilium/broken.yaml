@@ -1,0 +1,4 @@
+# No network observability:
+# kubectl get pod -n kube-system | grep cilium  -> empty
+# Can't see which pods are communicating
+# Can't detect unexpected network flows

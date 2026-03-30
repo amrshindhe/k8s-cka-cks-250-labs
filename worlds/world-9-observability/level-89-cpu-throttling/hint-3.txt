@@ -1,0 +1,1 @@
+The CPU limit is `5m` (5 millicores = 0.005 CPU cores). CPU throttling kicks in when a container tries to use more than its limit. Nginx needs at least 50m-100m to function normally. Set `limits.cpu: 500m` and `requests.cpu: 100m`.

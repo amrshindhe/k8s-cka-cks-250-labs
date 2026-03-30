@@ -1,0 +1,1 @@
+CKA speed tip: use kubectl run and expose for quick creation instead of YAML.

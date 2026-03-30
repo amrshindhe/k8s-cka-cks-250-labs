@@ -1,0 +1,1 @@
+Add egress port 53 (both UDP and TCP) pointing to kube-system namespace for DNS

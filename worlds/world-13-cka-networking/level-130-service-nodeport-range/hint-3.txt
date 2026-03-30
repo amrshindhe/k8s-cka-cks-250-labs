@@ -1,0 +1,1 @@
+Change nodePort from 8080 to 30080 (valid range is 30000-32767)

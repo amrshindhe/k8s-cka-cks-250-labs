@@ -1,0 +1,1 @@
+Create ValidatingWebhookConfiguration with rules for apps.example.com/appconfigs

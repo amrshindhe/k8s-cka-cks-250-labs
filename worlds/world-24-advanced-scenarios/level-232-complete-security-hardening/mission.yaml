@@ -1,0 +1,14 @@
+name: "Namespace Needs Complete Security Hardening"
+description: "New namespace needs all security controls applied from scratch"
+objective: "Apply all CKS security controls to a new namespace"
+xp: 350
+difficulty: expert
+expected_time: 35m
+concepts:
+  - CKS
+  - security-hardening
+  - PSA
+  - NetworkPolicy
+  - RBAC
+  - seccomp
+  - comprehensive

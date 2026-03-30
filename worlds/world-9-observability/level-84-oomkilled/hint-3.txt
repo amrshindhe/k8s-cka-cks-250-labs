@@ -1,0 +1,1 @@
+The container is being killed because it exceeds the memory limit of 8Mi. nginx needs at least 32-64Mi. Increase `limits.memory` to `128Mi` and `requests.memory` to `64Mi`.

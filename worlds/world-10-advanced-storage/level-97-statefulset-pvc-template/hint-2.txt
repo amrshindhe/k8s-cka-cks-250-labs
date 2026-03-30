@@ -1,0 +1,1 @@
+kubectl get statefulset db-cluster -n k8squest -o yaml | grep -A10 volumeClaimTemplates

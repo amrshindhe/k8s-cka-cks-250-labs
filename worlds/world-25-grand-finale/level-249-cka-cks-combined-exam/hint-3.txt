@@ -1,0 +1,1 @@
+Complete all 8 tasks. 7/8 correct is passing grade (87.5%).

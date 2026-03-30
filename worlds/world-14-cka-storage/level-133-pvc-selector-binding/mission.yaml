@@ -1,0 +1,11 @@
+name: "PVC Not Binding to Intended PV"
+description: "PVC has no selector, binding to wrong PV instead of the intended one"
+objective: "Add a selector to the PVC to bind to the specific PV by label"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - PVC
+  - selector
+  - label
+  - static-binding

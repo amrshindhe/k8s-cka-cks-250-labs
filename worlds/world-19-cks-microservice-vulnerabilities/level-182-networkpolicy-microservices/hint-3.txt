@@ -1,0 +1,1 @@
+Create NetworkPolicy for database that only allows ingress from backend pods on port 5432

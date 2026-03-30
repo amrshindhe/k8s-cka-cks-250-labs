@@ -1,0 +1,12 @@
+name: "Sensitive File Access Not Detected"
+description: "No Falco rule detects reads of sensitive files like /etc/passwd or /etc/shadow"
+objective: "Add Falco rules to detect sensitive file access"
+xp: 290
+difficulty: expert
+expected_time: 18m
+concepts:
+  - Falco
+  - sensitive-files
+  - detection
+  - CKS
+  - rules

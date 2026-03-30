@@ -1,0 +1,2 @@
+# Fix: Add NodeRestriction to admission plugins:
+# --enable-admission-plugins=NamespaceLifecycle,LimitRanger,ServiceAccount,PersistentVolumeClaimResize,NodeRestriction

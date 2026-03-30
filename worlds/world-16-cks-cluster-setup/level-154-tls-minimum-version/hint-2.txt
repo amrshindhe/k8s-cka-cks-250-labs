@@ -1,0 +1,1 @@
+openssl s_client -connect API-SERVER:6443 -tls1 (should fail after fix)

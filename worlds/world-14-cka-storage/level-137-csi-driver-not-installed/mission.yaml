@@ -1,0 +1,11 @@
+name: "PVC Stuck in Pending CSI Driver Missing"
+description: "PVC requests a StorageClass backed by a CSI driver that isn't installed"
+objective: "Install the required CSI driver or use an available storage backend"
+xp: 280
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - CSI
+  - StorageClass
+  - driver
+  - PVC

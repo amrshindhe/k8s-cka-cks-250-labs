@@ -1,0 +1,4 @@
+# No Gatekeeper constraints:
+# kubectl get constraints  -> empty
+# Pods can be created without resource limits:
+# kubectl run test --image=nginx  # Works!

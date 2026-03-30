@@ -1,0 +1,1 @@
+Each StatefulSet pod should have its own independent storage - not share a single PVC

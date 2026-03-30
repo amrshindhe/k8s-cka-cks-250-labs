@@ -1,0 +1,1 @@
+Create TLS secret: kubectl create secret tls tls-secret --cert=cert.crt --key=cert.key -n k8squest

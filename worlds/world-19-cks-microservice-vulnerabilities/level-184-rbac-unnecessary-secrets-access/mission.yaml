@@ -1,0 +1,12 @@
+name: "Application Has Unnecessary Secrets Access"
+description: "Application Role grants access to all secrets in namespace unnecessarily"
+objective: "Restrict Role to only the specific secret the app needs"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - RBAC
+  - secrets
+  - least-privilege
+  - CKS
+  - resourceNames

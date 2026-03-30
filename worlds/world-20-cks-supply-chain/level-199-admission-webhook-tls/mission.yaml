@@ -1,0 +1,11 @@
+name: "Admission Webhook Certificate Expired"
+description: "Custom admission webhook has expired TLS certificate, rejecting all pods"
+objective: "Renew the admission webhook certificate"
+xp: 280
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - admission-webhook
+  - certificate
+  - TLS
+  - MutatingWebhookConfiguration

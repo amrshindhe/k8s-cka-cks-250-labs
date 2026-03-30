@@ -1,0 +1,12 @@
+name: "Container Registry Has No Authentication"
+description: "Internal registry is accessible without authentication"
+objective: "Configure registry authentication and update pods to use imagePullSecrets"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - registry
+  - authentication
+  - imagePullSecrets
+  - supply-chain
+  - CKS

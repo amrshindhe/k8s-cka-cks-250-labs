@@ -1,0 +1,1 @@
+Requests to /api work but requests to /api/users, /api/products return 404 from the Ingress layer.

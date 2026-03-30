@@ -1,0 +1,1 @@
+Run `kubectl logs -n k8squest -l app=env-crash-app`. If pod already restarted, add `--previous` to see the crashed container's output. What does the error say?

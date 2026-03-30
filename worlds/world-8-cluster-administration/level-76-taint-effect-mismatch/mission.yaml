@@ -1,0 +1,11 @@
+name: "Toleration Effect Mismatch"
+description: "Pod has toleration for NoSchedule but node taint is NoExecute — pod gets evicted"
+objective: "Fix the toleration effect to match the node's NoExecute taint"
+xp: 250
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - tolerations
+  - taints
+  - NoExecute
+  - NoSchedule

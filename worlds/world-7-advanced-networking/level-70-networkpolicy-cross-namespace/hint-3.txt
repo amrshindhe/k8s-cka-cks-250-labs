@@ -1,0 +1,1 @@
+A `podSelector: {}` under `from` only matches pods in the SAME namespace. To allow traffic from another namespace, add a separate `from` entry with `namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: monitoring}}`.

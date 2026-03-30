@@ -1,0 +1,1 @@
+Your critical worker pod is stuck in Pending with an error about scheduling.

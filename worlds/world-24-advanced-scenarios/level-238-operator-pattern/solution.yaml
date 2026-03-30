@@ -1,0 +1,25 @@
+# Example: Deploy PostgreSQL using CloudNativePG Operator
+#
+# 1. Install operator:
+# kubectl apply -f https://raw.githubusercontent.com/cloudnative-pg/cloudnative-pg/main/releases/cnpg-1.21.0.yaml
+#
+# 2. Create cluster (operator manages it):
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: pg-cluster
+  namespace: k8squest
+spec:
+  instances: 3
+  storage:
+    size: 1Gi
+  backup:
+    barmanObjectStore:
+      destinationPath: s3://pg-backups/
+      s3Credentials:
+        accessKeyId:
+          name: aws-creds
+          key: ACCESS_KEY_ID
+        secretAccessKey:
+          name: aws-creds
+          key: ACCESS_SECRET_KEY

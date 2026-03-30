@@ -1,0 +1,12 @@
+name: "Rolling Update Deploys Broken Version"
+description: "Deployment update succeeded but application is returning 500 errors - no readiness checks"
+objective: "Add readiness probe so rolling update stops if new pods aren't healthy"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - readinessProbe
+  - rolling-update
+  - health-check
+  - production
+  - zero-downtime

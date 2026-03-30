@@ -1,0 +1,1 @@
+Prometheus in 'monitoring' namespace can't scrape metrics from k8squest pods.

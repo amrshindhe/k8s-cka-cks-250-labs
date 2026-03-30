@@ -1,0 +1,1 @@
+There are exactly 5 bugs. Check: RBAC verbs, probe port, NetworkPolicy DNS, quota, image tag.

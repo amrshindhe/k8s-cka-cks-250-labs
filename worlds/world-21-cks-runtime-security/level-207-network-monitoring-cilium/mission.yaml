@@ -1,0 +1,12 @@
+name: "No Network Traffic Visibility in Cluster"
+description: "No observability tool for pod-to-pod network traffic"
+objective: "Install Hubble (Cilium) for network flow visibility"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - Cilium
+  - Hubble
+  - network-monitoring
+  - CKS
+  - observability

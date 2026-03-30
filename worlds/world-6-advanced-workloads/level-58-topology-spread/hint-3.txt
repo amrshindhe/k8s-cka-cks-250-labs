@@ -1,0 +1,1 @@
+The `whenUnsatisfiable: DoNotSchedule` makes the spread constraint mandatory. Combined with `minDomains: 5`, it requires 5 nodes. Change `whenUnsatisfiable: ScheduleAnyway` (best-effort spread) and remove the `minDomains` field.

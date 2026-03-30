@@ -1,0 +1,1 @@
+Recreate the kube-proxy DaemonSet in kube-system namespace

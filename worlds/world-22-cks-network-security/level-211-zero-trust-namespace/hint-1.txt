@@ -1,0 +1,1 @@
+Zero-trust means deny everything, then allow only what's needed.

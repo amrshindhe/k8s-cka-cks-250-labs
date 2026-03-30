@@ -1,0 +1,12 @@
+name: "Ingress Allows HTTP Traffic"
+description: "Ingress accepts plain HTTP without redirecting to HTTPS"
+objective: "Add annotation to force HTTP->HTTPS redirect"
+xp: 270
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Ingress
+  - HTTPS
+  - TLS
+  - redirect
+  - CKS

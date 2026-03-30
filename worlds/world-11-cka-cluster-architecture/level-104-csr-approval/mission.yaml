@@ -1,0 +1,11 @@
+name: "Certificate Signing Request Pending"
+description: "CSR for new user was created but never approved, blocking user authentication"
+objective: "Approve the pending CertificateSigningRequest"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - CSR
+  - certificates
+  - PKI
+  - authentication

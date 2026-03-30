@@ -1,0 +1,11 @@
+name: "Pod Evicted Due to Disk Pressure"
+description: "Node has disk pressure because PVC is using too much space, causing pod eviction"
+objective: "Add resource limits to PVC usage or clean up data to reduce disk pressure"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - eviction
+  - disk-pressure
+  - node-conditions
+  - storage

@@ -1,0 +1,12 @@
+name: "Pods Need AWS/GCP Access Without Long-Lived Keys"
+description: "Application needs cloud storage access but secrets rotation is burdensome"
+objective: "Configure Workload Identity/IRSA for keyless cloud authentication"
+xp: 310
+difficulty: expert
+expected_time: 25m
+concepts:
+  - workload-identity
+  - IRSA
+  - OIDC
+  - cloud
+  - service-account

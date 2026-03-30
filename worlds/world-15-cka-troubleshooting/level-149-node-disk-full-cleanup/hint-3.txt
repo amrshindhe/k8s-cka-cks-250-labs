@@ -1,0 +1,1 @@
+Use crictl to prune unused images: ssh node01 'crictl rmi --prune'

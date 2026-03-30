@@ -1,0 +1,1 @@
+cat /etc/kubernetes/audit-policy.yaml | grep -A3 level

@@ -1,0 +1,1 @@
+The ResourceQuota `requests.cpu: 200m` is too small for 3 pods × 150m = 450m total. Update the ResourceQuota to `requests.cpu: 1` and `limits.cpu: 2` to accommodate the workload.

@@ -1,0 +1,1 @@
+Production data keeps getting lost when PVCs are deleted. Check StorageClass policy.

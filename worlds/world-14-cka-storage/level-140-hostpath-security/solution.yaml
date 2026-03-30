@@ -1,0 +1,20 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: log-reader
+  namespace: k8squest
+spec:
+  containers:
+  - name: reader
+    image: busybox:1.36
+    command: ["sh", "-c", "sleep 3600"]
+    volumeMounts:
+      - name: host-vol
+        mountPath: /var/log/containers
+        readOnly: true
+  volumes:
+  - name: host-vol
+    hostPath:
+      path: /var/log/containers
+      type: Directory

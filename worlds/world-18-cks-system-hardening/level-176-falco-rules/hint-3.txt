@@ -1,0 +1,1 @@
+Add the shell spawning rule to /etc/falco/falco_rules.local.yaml

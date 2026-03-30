@@ -1,0 +1,1 @@
+The pod has `dnsPolicy: None` which ignores cluster DNS entirely, and `dnsConfig.nameservers: [1.2.3.4]` which is unreachable. Fix: change `dnsPolicy: ClusterFirst` and update nameserver to the CoreDNS IP (`kubectl get svc kube-dns -n kube-system -o jsonpath='{.spec.clusterIP}'`).

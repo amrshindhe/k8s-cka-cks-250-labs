@@ -1,0 +1,26 @@
+# IRSA (IAM Roles for Service Accounts) - AWS:
+# 1. Create OIDC provider for cluster
+# 2. Create IAM role with trust policy for SA
+# 3. Annotate SA with IAM role ARN
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: app-sa
+  namespace: k8squest
+  annotations:
+    eks.amazonaws.com/role-arn: arn:aws:iam::123456789:role/AppRole
+---
+# Pod uses this SA and gets temporary credentials automatically
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  serviceAccountName: app-sa
+  containers:
+  - name: app
+    image: amazon/aws-cli:latest
+    command: ["aws", "s3", "ls"]
+    # Credentials injected via projected service account token

@@ -1,0 +1,1 @@
+You need to see which pods are talking to which. What provides network flow visibility?

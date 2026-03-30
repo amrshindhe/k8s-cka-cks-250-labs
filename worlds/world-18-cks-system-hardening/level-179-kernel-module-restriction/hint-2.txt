@@ -1,0 +1,1 @@
+kubectl get pod system-pod -n k8squest -o yaml | grep -A5 capabilities

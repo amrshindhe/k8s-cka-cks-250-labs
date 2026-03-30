@@ -1,0 +1,11 @@
+name: "etcd Backup Command Incomplete"
+description: "etcd backup command is missing required flags for TLS authentication"
+objective: "Fix the etcdctl snapshot save command with proper cert/key/cacert flags"
+xp: 280
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - etcd
+  - backup
+  - TLS
+  - certificates

@@ -1,0 +1,1 @@
+Service creation fails with validation error about nodePort. What's the valid range?

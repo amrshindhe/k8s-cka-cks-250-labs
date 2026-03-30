@@ -1,0 +1,5 @@
+# Falco is running but not processing audit logs:
+# /etc/falco/falco.yaml:
+# k8s_audit_endpoint: # disabled!
+#
+# kubectl exec and other dangerous actions go undetected

@@ -1,0 +1,12 @@
+name: "Headless Service Has Wrong Selector"
+description: "Headless Service selector doesn't match pod labels, returns no endpoints"
+objective: "Fix the Service selector to match the actual pod labels"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Service
+  - headless
+  - selector
+  - DNS
+  - StatefulSet

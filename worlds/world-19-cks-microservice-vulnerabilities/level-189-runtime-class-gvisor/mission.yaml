@@ -1,0 +1,12 @@
+name: "High-Security Workload Needs Stronger Isolation"
+description: "Sensitive workload runs in default container runtime without additional sandboxing"
+objective: "Configure RuntimeClass for gVisor (runsc) to add additional isolation layer"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - RuntimeClass
+  - gVisor
+  - sandboxing
+  - CKS
+  - isolation

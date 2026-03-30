@@ -1,0 +1,1 @@
+Pods can freely call any external URL. How do you prevent data exfiltration?

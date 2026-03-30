@@ -1,0 +1,5 @@
+---
+# No egress restrictions in namespace
+# kubectl exec pod -- curl https://malicious.site  # Works!
+# kubectl exec pod -- curl https://internal-db:5432  # Works!
+# Pods can exfiltrate data to any destination

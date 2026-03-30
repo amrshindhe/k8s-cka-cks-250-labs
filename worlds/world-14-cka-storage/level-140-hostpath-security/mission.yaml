@@ -1,0 +1,11 @@
+name: "HostPath Volume Exposes Host Filesystem"
+description: "Pod uses hostPath to mount / (root filesystem) which is a security risk"
+objective: "Restrict hostPath to a specific safe directory instead of root"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - hostPath
+  - security
+  - volume
+  - CKS

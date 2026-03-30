@@ -1,0 +1,1 @@
+Add a second NetworkPolicy that selects web-app pods and allows ingress on port 80

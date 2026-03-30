@@ -1,0 +1,1 @@
+Fix: image tag, privileged:false, runAsNonRoot, allowPrivilegeEscalation:false, seccomp, AppArmor

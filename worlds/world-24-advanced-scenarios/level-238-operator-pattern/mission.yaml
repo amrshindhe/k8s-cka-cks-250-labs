@@ -1,0 +1,12 @@
+name: "Stateful App Needs Automated Operations"
+description: "Database cluster requires manual intervention for scaling and failover"
+objective: "Deploy a Kubernetes Operator to automate stateful app management"
+xp: 310
+difficulty: expert
+expected_time: 25m
+concepts:
+  - Operator
+  - controller
+  - CRD
+  - automation
+  - StatefulSet

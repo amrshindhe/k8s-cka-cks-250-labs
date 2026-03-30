@@ -1,0 +1,16 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ssd-pod
+  namespace: k8squest
+spec:
+  nodeSelector:
+    disktype: ssd   # ❌ No nodes have this label — pod Pending forever
+  containers:
+  - name: app
+    image: nginx:1.25
+    resources:
+      requests:
+        cpu: "50m"
+        memory: "64Mi"

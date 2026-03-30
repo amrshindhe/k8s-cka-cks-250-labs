@@ -1,0 +1,11 @@
+name: "Services Unreachable Between Pods"
+description: "kube-proxy DaemonSet was deleted, breaking all service routing"
+objective: "Restore the kube-proxy DaemonSet in kube-system namespace"
+xp: 280
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - kube-proxy
+  - DaemonSet
+  - networking
+  - services

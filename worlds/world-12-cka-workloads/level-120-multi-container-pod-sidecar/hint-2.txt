@@ -1,0 +1,1 @@
+kubectl get pod app-with-sidecar -n k8squest -o yaml | grep shareProcess

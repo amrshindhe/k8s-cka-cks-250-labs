@@ -1,0 +1,1 @@
+Remove SYS_MODULE and SYS_ADMIN from capabilities.add and add drop: [ALL]

@@ -1,0 +1,5 @@
+# kube-proxy DaemonSet was accidentally deleted:
+# kubectl delete daemonset kube-proxy -n kube-system
+#
+# Now all Service ClusterIPs are unreachable between pods
+# iptables rules are stale and not updating

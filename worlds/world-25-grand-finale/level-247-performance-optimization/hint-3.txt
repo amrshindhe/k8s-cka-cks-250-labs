@@ -1,0 +1,1 @@
+Right-size to 100m CPU, reduce replicas to 2, add HPA to scale based on actual demand

@@ -1,0 +1,7 @@
+# Missing supply chain security:
+# 1. No image scanning
+# 2. No image signing
+# 3. No SBOM
+# 4. No registry policy
+# 5. Latest tags in use
+# 6. No admission control for images

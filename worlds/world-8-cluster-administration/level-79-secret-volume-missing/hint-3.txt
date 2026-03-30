@@ -1,0 +1,1 @@
+Create the missing Secret: `kubectl create secret generic app-credentials --from-literal=db-password=password123 --from-literal=api-key=secret-key -n k8squest`. Then re-apply the deployment.

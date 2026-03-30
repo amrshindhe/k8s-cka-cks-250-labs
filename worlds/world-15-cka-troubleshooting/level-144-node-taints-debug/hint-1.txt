@@ -1,0 +1,1 @@
+After maintenance, pods are Pending. Check if nodes have any taints.

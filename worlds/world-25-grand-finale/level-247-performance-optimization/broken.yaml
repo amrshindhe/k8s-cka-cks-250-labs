@@ -1,0 +1,28 @@
+---
+# All pods vastly over-provisioned:
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-fleet
+  namespace: k8squest
+spec:
+  replicas: 10
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+    spec:
+      containers:
+      - name: web
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: "4"
+            memory: "8Gi"
+          limits:
+            cpu: "8"
+            memory: "16Gi"
+        # Actual usage: 50m CPU, 64Mi memory!

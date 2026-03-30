@@ -1,0 +1,1 @@
+Your Ingress has TLS configured but HTTPS connections are failing with certificate errors.

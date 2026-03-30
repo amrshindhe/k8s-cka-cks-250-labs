@@ -1,0 +1,1 @@
+kubectl describe pod complex-app -n k8squest | grep -A10 Events

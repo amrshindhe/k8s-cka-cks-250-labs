@@ -1,0 +1,12 @@
+name: "Container Running as Root"
+description: "Container runs as root (UID 0) unnecessarily, violating security best practices"
+objective: "Set runAsNonRoot: true and runAsUser: 1000 in securityContext"
+xp: 280
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - runAsNonRoot
+  - securityContext
+  - CKS
+  - root
+  - hardening

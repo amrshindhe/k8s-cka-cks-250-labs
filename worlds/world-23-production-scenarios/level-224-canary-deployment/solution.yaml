@@ -1,0 +1,57 @@
+---
+# v1 (stable): 9 replicas = 90% traffic
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api-v1
+  namespace: k8squest
+spec:
+  replicas: 9
+  selector:
+    matchLabels:
+      app: api
+      version: v1
+  template:
+    metadata:
+      labels:
+        app: api
+        version: v1
+    spec:
+      containers:
+      - name: api
+        image: myapi:v1.0
+---
+# v2 (canary): 1 replica = ~10% traffic
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api-v2
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: api
+      version: v2
+  template:
+    metadata:
+      labels:
+        app: api
+        version: v2
+    spec:
+      containers:
+      - name: api
+        image: myapi:v2.0
+---
+# Service selects both (by app label only):
+apiVersion: v1
+kind: Service
+metadata:
+  name: api-svc
+  namespace: k8squest
+spec:
+  selector:
+    app: api
+  ports:
+  - port: 80
+    targetPort: 8080

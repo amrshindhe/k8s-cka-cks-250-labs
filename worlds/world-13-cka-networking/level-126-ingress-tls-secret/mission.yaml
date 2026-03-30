@@ -1,0 +1,12 @@
+name: "Ingress TLS Not Working"
+description: "Ingress references TLS secret that doesn't exist in the namespace"
+objective: "Create the TLS secret in the correct namespace to enable HTTPS"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - Ingress
+  - TLS
+  - Secret
+  - HTTPS
+  - certificates

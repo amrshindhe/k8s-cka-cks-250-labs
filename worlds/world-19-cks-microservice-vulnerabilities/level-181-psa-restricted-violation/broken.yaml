@@ -1,0 +1,16 @@
+---
+# Namespace has: pod-security.kubernetes.io/enforce: restricted
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: restricted-ns
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    # Violates restricted PSA:
+    # - No seccomp profile
+    # - Runs as root
+    # - Allows privilege escalation
+    # - No readOnlyRootFilesystem

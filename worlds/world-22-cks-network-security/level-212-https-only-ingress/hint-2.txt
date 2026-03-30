@@ -1,0 +1,1 @@
+kubectl get ingress web-ingress -n k8squest -o yaml | grep annotation

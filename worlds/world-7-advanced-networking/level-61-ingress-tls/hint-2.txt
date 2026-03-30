@@ -1,0 +1,1 @@
+Run `kubectl describe ingress web-ingress -n k8squest` and look at the TLS section. Then check if the referenced secret exists: `kubectl get secret <secret-name> -n k8squest`.

@@ -1,0 +1,1 @@
+nslookup kubernetes.default from inside the pod to confirm DNS failure

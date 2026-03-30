@@ -1,0 +1,1 @@
+Run `kubectl describe pod -n k8squest -l app=slow-app` and look at the restart count and Events. What reason does Kubernetes give for killing the container? Is there a startup probe configured?

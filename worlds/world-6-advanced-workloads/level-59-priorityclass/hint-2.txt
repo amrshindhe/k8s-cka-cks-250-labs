@@ -1,0 +1,1 @@
+Run `kubectl describe pod critical-worker -n k8squest` and look at the Events. What does the error say about `priorityClassName`? Run `kubectl get priorityclass` to see what priority classes exist.

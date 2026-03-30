@@ -1,0 +1,1 @@
+kubectl get pod -A | grep nginx && kubectl logs -l app=nginx | tail -20

@@ -1,0 +1,1 @@
+kubectl get ingress secure-ingress -n k8squest -o yaml | grep backend-protocol

@@ -1,0 +1,12 @@
+name: "NetworkPolicy Applied But Not Verified"
+description: "NetworkPolicy was applied without testing whether it actually blocks traffic"
+objective: "Verify NetworkPolicy enforcement using test pods"
+xp: 260
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - NetworkPolicy
+  - testing
+  - verification
+  - CKS
+  - debug

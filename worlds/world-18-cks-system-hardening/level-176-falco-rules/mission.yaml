@@ -1,0 +1,12 @@
+name: "Falco Not Detecting Shell Spawning in Containers"
+description: "Falco is installed but missing rule to detect shell execution in containers"
+objective: "Add Falco rule to alert on shell spawning inside containers"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - Falco
+  - runtime-security
+  - CKS
+  - detection
+  - rules

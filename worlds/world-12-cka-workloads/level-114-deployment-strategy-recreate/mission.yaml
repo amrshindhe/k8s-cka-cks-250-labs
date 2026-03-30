@@ -1,0 +1,12 @@
+name: "Deployment Causes Downtime During Updates"
+description: "Deployment uses Recreate strategy causing downtime; needs RollingUpdate"
+objective: "Change deployment strategy to RollingUpdate with maxSurge and maxUnavailable"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - deployment
+  - strategy
+  - RollingUpdate
+  - Recreate
+  - zero-downtime

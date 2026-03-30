@@ -1,0 +1,1 @@
+Recreate StatefulSet with same name and VCT spec - existing PVCs will be re-used

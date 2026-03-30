@@ -1,0 +1,25 @@
+---
+# ✅ Create the PriorityClass first
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: high-priority
+value: 1000
+globalDefault: false
+description: "High priority for critical workloads"
+---
+# ✅ Now the pod can reference it
+apiVersion: v1
+kind: Pod
+metadata:
+  name: critical-worker
+  namespace: k8squest
+spec:
+  priorityClassName: "high-priority"
+  containers:
+  - name: worker
+    image: nginx:1.25
+    resources:
+      requests:
+        cpu: "50m"
+        memory: "64Mi"

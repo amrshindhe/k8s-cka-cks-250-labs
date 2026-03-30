@@ -1,0 +1,14 @@
+---
+# PVC waiting for a PV to bind:
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: app-pvc
+  namespace: k8squest
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 1Gi
+  storageClassName: ""
+  # storageClassName: "" means static binding

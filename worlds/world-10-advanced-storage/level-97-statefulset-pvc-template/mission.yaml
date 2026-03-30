@@ -1,0 +1,10 @@
+name: "StatefulSet Pods Share One PVC"
+description: "StatefulSet misconfigured to use existing PVC instead of volumeClaimTemplates"
+objective: "Fix StatefulSet to use volumeClaimTemplates so each pod gets its own PVC"
+xp: 250
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - StatefulSet
+  - volumeClaimTemplates
+  - per-pod-storage

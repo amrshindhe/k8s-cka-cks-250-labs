@@ -1,0 +1,11 @@
+name: "Silent Scaling Failure — Check Events"
+description: "ResourceQuota blocks new pods but failure is only visible in events"
+objective: "Increase quota to allow deployment to scale"
+xp: 200
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - events
+  - debugging
+  - ResourceQuota
+  - investigation

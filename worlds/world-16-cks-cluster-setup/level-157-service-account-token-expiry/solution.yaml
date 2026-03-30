@@ -1,0 +1,29 @@
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: app-sa
+  namespace: k8squest
+---
+# Use projected service account token instead (auto-rotates)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  serviceAccountName: app-sa
+  containers:
+  - name: app
+    image: nginx:1.25
+    volumeMounts:
+    - name: token
+      mountPath: /var/run/secrets/token
+  volumes:
+  - name: token
+    projected:
+      sources:
+      - serviceAccountToken:
+          path: token
+          expirationSeconds: 3600
+          audience: api

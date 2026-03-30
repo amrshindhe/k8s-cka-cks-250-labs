@@ -1,0 +1,1 @@
+What pattern automates Day-2 operations for stateful applications in Kubernetes?

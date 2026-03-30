@@ -1,0 +1,1 @@
+Install a database operator and create a managed Cluster resource

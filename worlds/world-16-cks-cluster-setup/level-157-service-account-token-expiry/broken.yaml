@@ -1,0 +1,16 @@
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: app-sa
+  namespace: k8squest
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: app-sa-token
+  namespace: k8squest
+  annotations:
+    kubernetes.io/service-account.name: app-sa
+type: kubernetes.io/service-account-token
+# This creates a non-expiring token - security risk!

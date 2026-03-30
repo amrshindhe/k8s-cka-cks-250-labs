@@ -1,0 +1,11 @@
+name: "Pod Blocked by Pod Security Admission"
+description: "Namespace enforces 'restricted' PSA policy but pod runs as root"
+objective: "Fix pod security context to comply with restricted policy"
+xp: 300
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - PodSecurityAdmission
+  - PSA
+  - securityContext
+  - restricted

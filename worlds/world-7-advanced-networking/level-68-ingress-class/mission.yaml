@@ -1,0 +1,11 @@
+name: "Ingress Class Not Found"
+description: "Ingress uses wrong ingressClassName causing ingress controller to ignore it"
+objective: "Fix the ingressClassName to match the installed ingress controller"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Ingress
+  - IngressClass
+  - nginx
+  - ingress-controller

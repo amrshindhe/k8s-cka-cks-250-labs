@@ -1,0 +1,1 @@
+Create NetworkPolicy with empty podSelector and both Ingress+Egress policyTypes to deny all

@@ -1,0 +1,1 @@
+Secret access isn't appearing in audit logs. Check the audit policy rules.

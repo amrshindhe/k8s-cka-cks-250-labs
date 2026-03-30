@@ -1,0 +1,1 @@
+Fix all violations: seccomp RuntimeDefault, runAsNonRoot, allowPrivilegeEscalation:false, drop:ALL

@@ -1,0 +1,1 @@
+StatefulSet was deleted. The PVCs still exist. How do you recover the data?

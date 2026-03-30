@@ -1,0 +1,13 @@
+# Sign image with Cosign:
+# 1. Generate key pair:
+# cosign generate-key-pair
+#
+# 2. Sign the image:
+# cosign sign --key cosign.key nginx:1.25.3
+#
+# 3. Verify signature:
+# cosign verify --key cosign.pub nginx:1.25.3
+#
+# 4. Configure Kubernetes to verify:
+# Use Connaisseur, Kyverno, or OPA Gatekeeper admission webhook
+# to verify signatures before allowing deployment

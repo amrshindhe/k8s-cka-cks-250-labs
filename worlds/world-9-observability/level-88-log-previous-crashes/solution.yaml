@@ -1,0 +1,27 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: env-crash-app
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: env-crash-app
+  template:
+    metadata:
+      labels:
+        app: env-crash-app
+    spec:
+      containers:
+      - name: app
+        image: busybox:1.36
+        command: ["sh","-c","if [ "$APP_MODE" = "crash" ]; then echo 'ERROR: crash mode enabled!' >&2; exit 1; fi; echo 'App running'; sleep 3600"]
+        env:
+        - name: APP_MODE
+          value: "production"   # ✅ Normal mode — app runs successfully
+        resources:
+          requests:
+            cpu: "10m"
+            memory: "16Mi"

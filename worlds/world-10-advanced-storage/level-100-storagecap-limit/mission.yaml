@@ -1,0 +1,11 @@
+name: "Storage Capacity Quota Exceeded"
+description: "Namespace has storage quota of 5Gi but PVC requests 10Gi"
+objective: "Reduce PVC storage request to fit within the namespace quota or increase the quota"
+xp: 250
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - ResourceQuota
+  - storage
+  - PVC
+  - quotas

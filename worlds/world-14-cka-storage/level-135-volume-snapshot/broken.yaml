@@ -1,0 +1,5 @@
+# No snapshot exists for the important-data PVC
+# VolumeSnapshot API requires CSI driver with snapshot support
+#
+# Check available VolumeSnapshotClasses:
+# kubectl get volumesnapshotclass

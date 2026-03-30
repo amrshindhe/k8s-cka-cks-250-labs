@@ -1,0 +1,1 @@
+Fix 1: ngnix->nginx / Fix 2: wrong-label->working-app / Fix 3: pod->pods (plural)

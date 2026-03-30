@@ -1,0 +1,1 @@
+Your log collector DaemonSet isn't running on every node. Some nodes are being excluded.

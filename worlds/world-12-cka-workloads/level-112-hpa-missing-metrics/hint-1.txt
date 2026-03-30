@@ -1,0 +1,1 @@
+HPA shows <unknown>/50% for CPU. What provides resource metrics in Kubernetes?

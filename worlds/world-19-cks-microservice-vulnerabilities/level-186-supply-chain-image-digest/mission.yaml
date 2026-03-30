@@ -1,0 +1,12 @@
+name: "Image Pulled by Tag Can Be Replaced"
+description: "Container image uses tag which can be overwritten in registry"
+objective: "Pin image to immutable SHA256 digest"
+xp: 290
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - image-digest
+  - supply-chain
+  - CKS
+  - immutable-images
+  - sha256

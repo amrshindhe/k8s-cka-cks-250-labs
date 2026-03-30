@@ -1,0 +1,11 @@
+name: "Pod Uses Non-Existent PriorityClass"
+description: "Pod references priorityClassName that hasn't been created yet"
+objective: "Create the PriorityClass then redeploy the pod"
+xp: 200
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - PriorityClass
+  - scheduling
+  - preemption
+  - priority

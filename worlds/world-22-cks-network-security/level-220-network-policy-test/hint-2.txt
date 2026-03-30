@@ -1,0 +1,1 @@
+kubectl get networkpolicy -n k8squest && kubectl get endpoints backend-svc -n k8squest

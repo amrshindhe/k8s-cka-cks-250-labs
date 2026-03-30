@@ -1,0 +1,54 @@
+# First, create custom profile on node at:
+# /var/lib/kubelet/seccomp/profiles/custom-nginx.json
+# {
+#   "defaultAction": "SCMP_ACT_ERRNO",
+#   "architectures": ["SCMP_ARCH_X86_64"],
+#   "syscalls": [{"names": ["read","write","close","fstat","mmap","rt_sigaction",
+#                           "rt_sigprocmask","ioctl","readv","writev","accept4",
+#                           "sendfile","recvfrom","sendmsg","recvmsg","bind","listen",
+#                           "getsockname","setsockopt","getsockopt","clone","execve",
+#                           "exit","wait4","kill","stat","lstat","poll","lseek",
+#                           "mprotect","munmap","brk","access","pipe","select",
+#                           "sched_yield","mremap","msync","dup","dup2","nanosleep",
+#                           "getpid","socket","connect","accept","sendto","shutdown",
+#                           "getsockopt","socketpair","setsockopt","gettimeofday",
+#                           "getrlimit","getrusage","sysinfo","times","getuid","getgid",
+#                           "setuid","setgid","geteuid","getegid","setpgid","getppid",
+#                           "getpgrp","setsid","getgroups","setgroups","uname",
+#                           "statfs","fstatfs","getcwd","chdir","rename","mkdir",
+#                           "rmdir","creat","link","unlink","symlink","readlink",
+#                           "chmod","fchmod","chown","fchown","lchown","umask",
+#                           "getdents","getdents64","fcntl","flock","fsync","fdatasync",
+#                           "truncate","ftruncate","openat","mkdirat","newfstatat",
+#                           "unlinkat","renameat","linkat","symlinkat","readlinkat",
+#                           "fchmodat","faccessat","pselect6","ppoll","splice","tee",
+#                           "epoll_wait","epoll_ctl","epoll_create","epoll_create1",
+#                           "eventfd","eventfd2","timerfd_create","timerfd_settime",
+#                           "timerfd_gettime","signalfd","signalfd4","inotify_init",
+#                           "inotify_init1","inotify_add_watch","inotify_rm_watch",
+#                           "open","close_range","exit_group","rt_sigreturn",
+#                           "futex","set_tid_address","set_robust_list",
+#                           "clock_gettime","clock_getres","clock_nanosleep",
+#                           "arch_prctl","pread64","pwrite64","readahead",
+#                           "getxattr","listxattr","removexattr","prctl",
+#                           "capget","capset","sendfile64","madvise",
+#                           "sched_getaffinity","sched_setaffinity",
+#                           "getpriority","setpriority","sched_getparam",
+#                           "sched_getscheduler","sched_setscheduler",
+#                           "tgkill","tkill","restart_syscall"],
+#                "action": "SCMP_ACT_ALLOW"}]
+# }
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: restricted-app
+  namespace: k8squest
+spec:
+  securityContext:
+    seccompProfile:
+      type: Localhost
+      localhostProfile: profiles/custom-nginx.json
+  containers:
+  - name: app
+    image: nginx:1.25

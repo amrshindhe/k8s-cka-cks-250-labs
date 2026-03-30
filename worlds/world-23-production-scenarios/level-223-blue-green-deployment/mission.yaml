@@ -1,0 +1,12 @@
+name: "Zero-Downtime Release Strategy Missing"
+description: "Service has no blue-green deployment strategy, updates cause brief downtime"
+objective: "Implement blue-green deployment using two Deployments and service selector swap"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - blue-green
+  - deployment
+  - zero-downtime
+  - service-selector
+  - production

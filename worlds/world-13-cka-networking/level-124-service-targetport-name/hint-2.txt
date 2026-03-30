@@ -1,0 +1,1 @@
+kubectl get pod api-pod -n k8squest -o yaml | grep -A3 ports

@@ -1,0 +1,1 @@
+kubectl get networkpolicy -n tenant-a

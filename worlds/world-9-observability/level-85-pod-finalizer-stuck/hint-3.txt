@@ -1,0 +1,1 @@
+The pod has a custom finalizer `protect.example.io/important-data` but no controller is watching to remove it. Remove it manually: `kubectl patch pod stuck-pod -n k8squest -p '{"metadata":{"finalizers":[]}}' --type=merge`

@@ -1,0 +1,1 @@
+git log --all -p | grep -c 'password\|secret\|key'

@@ -1,0 +1,5 @@
+# Fix: Start kubelet on the node
+# ssh node01
+# systemctl start kubelet
+# systemctl enable kubelet
+# systemctl status kubelet  -> should show active/running

@@ -1,0 +1,1 @@
+Run `kubectl describe pod -n k8squest -l app=web-app` and look at the Events. Then check `kubectl get nodes --show-labels` — do any nodes have the label the pod is requiring?

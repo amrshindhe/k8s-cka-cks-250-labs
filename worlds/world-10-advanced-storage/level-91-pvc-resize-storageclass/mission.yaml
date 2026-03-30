@@ -1,0 +1,10 @@
+name: "PVC Resize Blocked"
+description: "PVC resize fails because StorageClass does not allow volume expansion"
+objective: "Create a StorageClass with allowVolumeExpansion: true and re-bind the PVC"
+xp: 220
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - PVC
+  - StorageClass
+  - volume-expansion

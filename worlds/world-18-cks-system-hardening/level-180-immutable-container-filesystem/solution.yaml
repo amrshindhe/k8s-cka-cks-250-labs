@@ -1,0 +1,31 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    securityContext:
+      readOnlyRootFilesystem: true
+      allowPrivilegeEscalation: false
+    volumeMounts:
+    - name: log-vol
+      mountPath: /var/log/nginx
+    - name: tmp-vol
+      mountPath: /tmp
+    - name: run-vol
+      mountPath: /var/run
+    - name: cache-vol
+      mountPath: /var/cache/nginx
+  volumes:
+  - name: log-vol
+    emptyDir: {}
+  - name: tmp-vol
+    emptyDir: {}
+  - name: run-vol
+    emptyDir: {}
+  - name: cache-vol
+    emptyDir: {}

@@ -1,0 +1,12 @@
+name: "Production Pods Use Latest Image Tag"
+description: "Pods using :latest tag can't have immutable deployments and hide which version runs"
+objective: "Pin all container images to specific digest or semantic version tags"
+xp: 270
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - image-tag
+  - latest
+  - immutable
+  - CKS
+  - supply-chain

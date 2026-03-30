@@ -1,0 +1,11 @@
+name: "Container Can Write to Root Filesystem"
+description: "Container has writable root filesystem, risk of tampering with executables"
+objective: "Set readOnlyRootFilesystem: true and use emptyDir for writable directories"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - readOnlyRootFilesystem
+  - securityContext
+  - CKS
+  - immutable

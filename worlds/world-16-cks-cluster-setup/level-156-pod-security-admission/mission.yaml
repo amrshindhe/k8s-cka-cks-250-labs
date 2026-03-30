@@ -1,0 +1,12 @@
+name: "Privileged Pods Running in Namespace"
+description: "Namespace has no Pod Security Admission labels, allowing privileged containers"
+objective: "Add PSA label to enforce baseline pod security standard"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - PodSecurity
+  - PSA
+  - namespace
+  - baseline
+  - CKS

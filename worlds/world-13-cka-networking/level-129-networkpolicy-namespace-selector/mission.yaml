@@ -1,0 +1,11 @@
+name: "Cross-Namespace Traffic Blocked"
+description: "NetworkPolicy allows traffic from pods but not from a specific namespace"
+objective: "Add namespaceSelector to allow traffic from the monitoring namespace"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - NetworkPolicy
+  - namespaceSelector
+  - cross-namespace
+  - labels

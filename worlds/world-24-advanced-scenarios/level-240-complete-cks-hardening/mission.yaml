@@ -1,0 +1,11 @@
+name: "New Cluster Needs Complete CKS-Level Security"
+description: "Cluster just stood up, needs all CKS security controls applied"
+objective: "Apply the complete CKS security checklist to the cluster"
+xp: 400
+difficulty: expert
+expected_time: 40m
+concepts:
+  - CKS
+  - comprehensive
+  - cluster-hardening
+  - exam-simulation

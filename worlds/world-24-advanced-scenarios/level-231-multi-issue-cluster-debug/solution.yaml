@@ -1,0 +1,74 @@
+---
+# Fix 1: Correct RBAC verbs
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: pod-manager
+  namespace: k8squest
+rules:
+- apiGroups: ["apps"]
+  resources: ["deployments"]
+  verbs: ["create", "update", "delete", "get", "list"]
+---
+# Fix 2: Correct probe port
+apiVersion: v1
+kind: Pod
+metadata:
+  name: api-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: api
+    image: nginx:1.25
+    readinessProbe:
+      httpGet:
+        path: /
+        port: 80
+---
+# Fix 3: Add DNS egress
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: strict-egress
+  namespace: k8squest
+spec:
+  podSelector: {}
+  policyTypes: [Egress]
+  egress:
+  - ports:
+    - port: 53
+      protocol: UDP
+    - port: 53
+      protocol: TCP
+  - ports:
+    - port: 443
+---
+# Fix 4: Increase quota
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: ns-quota
+  namespace: k8squest
+spec:
+  hard:
+    pods: "20"
+---
+# Fix 5: Valid image tag
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+    spec:
+      containers:
+      - name: web
+        image: nginx:1.25

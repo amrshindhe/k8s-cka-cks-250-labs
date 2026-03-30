@@ -1,0 +1,1 @@
+With 2 replicas and `minAvailable: 2`, Kubernetes cannot evict any pod without dropping below the minimum. Change `minAvailable: 1` — this means 1 pod must always be available, so 1 can be disrupted (enough for a rolling drain).

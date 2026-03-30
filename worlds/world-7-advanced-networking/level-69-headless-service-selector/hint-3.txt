@@ -1,0 +1,1 @@
+The Service selector is `app: mysql-wrong` but pods have `app: mysql`. Fix the Service selector to `app: mysql`. For headless services, this is critical — the endpoints are what DNS returns for `mysql-0.mysql-headless.k8squest.svc.cluster.local`.

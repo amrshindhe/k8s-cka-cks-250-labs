@@ -1,0 +1,11 @@
+name: "High Memory Usage from tmpfs"
+description: "EmptyDir uses Memory medium (tmpfs) consuming RAM instead of disk"
+objective: "Change emptyDir medium from Memory to empty string to use disk storage"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - emptyDir
+  - memory
+  - tmpfs
+  - resource-usage

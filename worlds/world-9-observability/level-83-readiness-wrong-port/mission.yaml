@@ -1,0 +1,10 @@
+name: "Readiness Probe Wrong Port — Pod Never Gets Traffic"
+description: "Readiness probe checks port 9090 but app listens on 8080 — pod always NotReady"
+objective: "Fix readiness probe port to match the application port"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - readinessProbe
+  - port
+  - service-traffic

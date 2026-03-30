@@ -1,0 +1,4 @@
+# Git log shows secrets were committed:
+# git log --all -p | grep -i password
+# Shows: DB_PASSWORD=prodpass123, API_KEY=sk-prod-...
+# Even after 'deletion', secrets remain in git history!

@@ -1,0 +1,11 @@
+name: "Audit Logs Not Capturing Secret Access"
+description: "Audit policy level is set to None for secrets, missing security-critical events"
+objective: "Set audit level to RequestResponse for secrets to capture all access"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - audit-policy
+  - security
+  - compliance
+  - APIserver

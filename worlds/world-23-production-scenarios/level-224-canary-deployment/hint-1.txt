@@ -1,0 +1,1 @@
+How do you send only 10% of traffic to a new version using only Kubernetes primitives?

@@ -1,0 +1,1 @@
+PVC bound to a slow PV instead of the fast-ssd one. How do you control which PV a PVC binds to?

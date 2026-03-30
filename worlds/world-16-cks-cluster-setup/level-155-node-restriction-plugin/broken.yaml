@@ -1,0 +1,3 @@
+# kube-apiserver enable-admission-plugins list:
+# --enable-admission-plugins=NamespaceLifecycle,LimitRanger,ServiceAccount,PersistentVolumeClaimResize
+# Missing: NodeRestriction

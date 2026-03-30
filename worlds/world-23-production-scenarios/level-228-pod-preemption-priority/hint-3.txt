@@ -1,0 +1,1 @@
+Create PriorityClass with high value and set priorityClassName in the deployment

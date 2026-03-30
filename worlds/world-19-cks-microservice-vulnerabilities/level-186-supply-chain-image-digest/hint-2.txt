@@ -1,0 +1,1 @@
+docker pull nginx:1.25.3 && docker inspect nginx:1.25.3 | grep RepoDigests

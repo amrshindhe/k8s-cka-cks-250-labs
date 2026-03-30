@@ -1,0 +1,10 @@
+name: "Pod Requesting Non-Existent Scheduler"
+description: "Pod specifies custom schedulerName that doesn't exist — pod stays Pending"
+objective: "Remove custom schedulerName to use the default scheduler"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - scheduler
+  - schedulerName
+  - pod-scheduling

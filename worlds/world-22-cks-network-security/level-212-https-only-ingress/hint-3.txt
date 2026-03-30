@@ -1,0 +1,1 @@
+Add annotation: nginx.ingress.kubernetes.io/force-ssl-redirect: 'true' and TLS spec

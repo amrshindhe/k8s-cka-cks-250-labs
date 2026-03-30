@@ -1,0 +1,1 @@
+Frontend pods should always run on same node as backend, but they're scattered. Check affinity type.

@@ -1,0 +1,25 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: throttled-app
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: throttled-app
+  template:
+    metadata:
+      labels:
+        app: throttled-app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: "100m"    # ✅ 0.1 CPU cores — reasonable for nginx
+          limits:
+            cpu: "500m"    # ✅ Allows bursting to 0.5 cores
+            memory: "64Mi"

@@ -1,0 +1,1 @@
+The pod has `schedulerName: my-custom-scheduler` — a scheduler that doesn't exist. Only the `default-scheduler` is running. Change to `schedulerName: default-scheduler` or remove the field entirely (defaults to `default-scheduler`).

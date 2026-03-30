@@ -1,0 +1,12 @@
+name: "Container Images Not Scanned for CVEs"
+description: "Production images deployed without vulnerability scanning"
+objective: "Scan images with Trivy and remediate critical CVEs"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - Trivy
+  - image-scanning
+  - CVE
+  - supply-chain
+  - CKS

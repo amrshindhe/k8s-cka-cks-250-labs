@@ -1,0 +1,1 @@
+kubectl get pvc -n k8squest | grep data-db

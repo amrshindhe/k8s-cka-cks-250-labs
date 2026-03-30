@@ -1,0 +1,1 @@
+cat /etc/apparmor.d/k8s-nginx | grep etc

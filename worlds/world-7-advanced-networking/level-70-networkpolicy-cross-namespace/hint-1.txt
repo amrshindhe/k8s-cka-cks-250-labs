@@ -1,0 +1,1 @@
+Your monitoring system (Prometheus) in a different namespace can't scrape metrics from your pods. Same-namespace traffic works fine.

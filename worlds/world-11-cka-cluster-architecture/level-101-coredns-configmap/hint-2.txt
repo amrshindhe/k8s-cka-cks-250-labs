@@ -1,0 +1,1 @@
+kubectl get configmap coredns -n kube-system -o yaml | grep forward

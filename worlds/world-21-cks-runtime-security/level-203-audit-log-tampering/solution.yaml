@@ -1,0 +1,15 @@
+# Best practices for audit log integrity:
+# 1. Use audit webhook to send to remote SIEM
+# kube-apiserver flags:
+# --audit-webhook-config-file=/etc/kubernetes/webhook-config.yaml
+# --audit-webhook-batch-max-size=5
+# --audit-webhook-batch-max-wait=5s
+#
+# 2. Mount audit log path read-only in API server
+# (audit logs still written, but path can't be deleted from within)
+#
+# 3. Use separate log aggregation: Fluentd/Filebeat to forward logs
+#
+# 4. Restrict access to audit log directory:
+# chmod 700 /var/log/kubernetes/audit/
+# chown root:root /var/log/kubernetes/audit/

@@ -1,0 +1,1 @@
+Remove /proc and /sys hostPath mounts, set privileged: false, add security context

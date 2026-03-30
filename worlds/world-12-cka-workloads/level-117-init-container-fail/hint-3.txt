@@ -1,0 +1,1 @@
+Fix the init container command to exit successfully (exit 0)

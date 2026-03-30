@@ -1,0 +1,11 @@
+name: "DNS Resolution Broken Cluster-Wide"
+description: "CoreDNS ConfigMap has wrong upstream DNS server causing all external DNS to fail"
+objective: "Fix the CoreDNS ConfigMap to use a valid upstream DNS server (8.8.8.8)"
+xp: 260
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - CoreDNS
+  - DNS
+  - ConfigMap
+  - cluster-networking

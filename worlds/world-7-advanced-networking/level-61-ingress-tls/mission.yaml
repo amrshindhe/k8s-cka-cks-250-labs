@@ -1,0 +1,11 @@
+name: "Ingress TLS Secret Not Found"
+description: "Ingress references TLS secret that doesn't exist, HTTPS fails"
+objective: "Create the TLS secret and update ingress to reference it correctly"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - Ingress
+  - TLS
+  - secrets
+  - HTTPS

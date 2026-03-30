@@ -1,0 +1,11 @@
+name: "Service TargetPort Doesn't Match Container"
+description: "Service routes to port 8080 but nginx container listens on port 80"
+objective: "Fix the Service targetPort to match the actual container port"
+xp: 150
+difficulty: beginner
+expected_time: 8m
+concepts:
+  - Service
+  - targetPort
+  - containerPort
+  - port-mapping

@@ -1,0 +1,1 @@
+Run `kubectl describe pod ssd-pod -n k8squest` — look at Events. Then run `kubectl get nodes --show-labels` — do any nodes have the label the pod requires?

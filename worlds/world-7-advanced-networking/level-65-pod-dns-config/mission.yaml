@@ -1,0 +1,11 @@
+name: "Pod Using Wrong Custom DNS Server"
+description: "Pod dnsConfig overrides nameserver to non-existent IP, all DNS fails"
+objective: "Fix or remove the custom dnsConfig so pod can resolve service names"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - DNS
+  - dnsConfig
+  - CoreDNS
+  - pods

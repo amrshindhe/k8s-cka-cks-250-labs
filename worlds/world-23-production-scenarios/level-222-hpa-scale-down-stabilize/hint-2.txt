@@ -1,0 +1,1 @@
+kubectl get hpa api-hpa -n k8squest -o yaml | grep behavior

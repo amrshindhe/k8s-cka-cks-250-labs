@@ -1,0 +1,1 @@
+kubectl get volumesnapshotclass && kubectl api-resources | grep snapshot

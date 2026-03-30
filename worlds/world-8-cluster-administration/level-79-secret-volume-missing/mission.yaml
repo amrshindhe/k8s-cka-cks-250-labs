@@ -1,0 +1,10 @@
+name: "Secret Volume Mount Fails"
+description: "Deployment mounts a Secret as volume but the Secret doesn't exist"
+objective: "Create the missing Secret so the deployment can mount it"
+xp: 150
+difficulty: beginner
+expected_time: 10m
+concepts:
+  - Secret
+  - volumes
+  - volumeMounts

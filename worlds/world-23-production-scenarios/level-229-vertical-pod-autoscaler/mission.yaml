@@ -1,0 +1,12 @@
+name: "Memory Limits Too Low Causing OOMKill"
+description: "Application memory usage grew over time, now hitting limits and being OOMKilled"
+objective: "Configure VPA to automatically adjust resource limits"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - VPA
+  - VerticalPodAutoscaler
+  - OOMKill
+  - auto-scaling
+  - production

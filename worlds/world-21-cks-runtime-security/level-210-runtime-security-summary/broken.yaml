@@ -1,0 +1,18 @@
+---
+# Pod with multiple runtime security gaps:
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure-runtime-pod
+  namespace: k8squest
+  # No AppArmor annotation
+spec:
+  # No seccomp profile
+  # hostPID: not set (good), but other issues exist
+  containers:
+  - name: app
+    image: nginx:latest
+    securityContext:
+      privileged: true
+      runAsUser: 0
+      allowPrivilegeEscalation: true

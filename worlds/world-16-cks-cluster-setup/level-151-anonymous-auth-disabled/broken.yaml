@@ -1,0 +1,6 @@
+# kube-apiserver manifest has:
+# - --anonymous-auth=true
+#
+# This allows anyone to access:
+# curl https://API-SERVER:6443/api/v1/pods (returns data without auth!)
+# Security risk: information disclosure, potential for exploitation

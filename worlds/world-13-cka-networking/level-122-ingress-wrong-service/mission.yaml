@@ -1,0 +1,11 @@
+name: "Ingress Returns 503"
+description: "Ingress backend points to wrong service name"
+objective: "Fix the Ingress backend serviceName to match the actual service"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Ingress
+  - service
+  - backend
+  - 503

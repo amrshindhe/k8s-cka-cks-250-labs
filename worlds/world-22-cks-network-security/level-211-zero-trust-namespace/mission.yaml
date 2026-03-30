@@ -1,0 +1,11 @@
+name: "Namespace Has No Zero-Trust Network Policy"
+description: "All pods in namespace can reach any other pod cluster-wide"
+objective: "Implement zero-trust: default-deny + explicit allow rules"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - NetworkPolicy
+  - zero-trust
+  - default-deny
+  - CKS

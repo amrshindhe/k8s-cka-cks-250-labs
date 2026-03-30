@@ -1,0 +1,11 @@
+name: "App Logs Hidden in Wrong Container"
+description: "Pod has 2 containers, logs from the crashing one aren't being checked"
+objective: "Use -c flag to specify container name when checking logs"
+xp: 230
+difficulty: beginner
+expected_time: 10m
+concepts:
+  - logs
+  - multi-container
+  - debugging
+  - -c flag

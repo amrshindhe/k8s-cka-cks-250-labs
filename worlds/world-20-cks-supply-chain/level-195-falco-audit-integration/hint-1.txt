@@ -1,0 +1,1 @@
+Falco doesn't alert on kubectl exec attacks. How do you integrate audit logs with Falco?

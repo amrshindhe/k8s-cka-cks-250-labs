@@ -1,0 +1,1 @@
+Add resourceNames: [db-credentials] and change verbs to only 'get' (not list)

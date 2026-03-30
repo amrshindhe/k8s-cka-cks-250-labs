@@ -1,0 +1,1 @@
+Pod shows ErrImagePull. The image is in a private registry. What's needed?

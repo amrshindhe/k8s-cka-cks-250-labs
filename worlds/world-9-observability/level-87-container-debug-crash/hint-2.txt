@@ -1,0 +1,1 @@
+Run `kubectl logs crash-pod -n k8squest` — if the pod just crashed, add `--previous` flag. Look at the output to understand what command failed.

@@ -1,0 +1,1 @@
+Mount emptyDir volumes for /var/log/nginx, /tmp, /var/run, /var/cache/nginx

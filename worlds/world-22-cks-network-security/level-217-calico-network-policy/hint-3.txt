@@ -1,0 +1,1 @@
+Flannel doesn't support NetworkPolicy. Install Calico (calico-node pods) for enforcement

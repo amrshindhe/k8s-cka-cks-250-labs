@@ -1,0 +1,10 @@
+name: "App Fails to Write to Read-Only Volume"
+description: "Volume is mounted as readOnly: true but application needs write access"
+objective: "Remove readOnly constraint from the volumeMount"
+xp: 210
+difficulty: beginner
+expected_time: 10m
+concepts:
+  - volumeMount
+  - readOnly
+  - storage

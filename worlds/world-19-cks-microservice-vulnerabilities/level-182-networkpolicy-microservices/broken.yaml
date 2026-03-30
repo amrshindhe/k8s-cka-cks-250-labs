@@ -1,0 +1,25 @@
+---
+# All pods in same namespace, no NetworkPolicies
+# frontend -> backend -> database
+# But currently: any -> database (including frontend!)
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: database
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: database
+  template:
+    metadata:
+      labels:
+        app: database
+    spec:
+      containers:
+      - name: db
+        image: postgres:15
+        env:
+        - name: POSTGRES_PASSWORD
+          value: password

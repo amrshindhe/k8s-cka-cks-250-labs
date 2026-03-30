@@ -1,0 +1,12 @@
+name: "Cluster Has Overprivileged RBAC Bindings"
+description: "Security audit found multiple RBAC violations needing remediation"
+objective: "Fix all RBAC violations found in the audit"
+xp: 320
+difficulty: expert
+expected_time: 25m
+concepts:
+  - RBAC
+  - security-audit
+  - least-privilege
+  - CKS
+  - remediation

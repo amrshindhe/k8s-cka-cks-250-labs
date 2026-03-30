@@ -1,0 +1,11 @@
+name: "Find Root Cause in Previous Logs"
+description: "Container crashes due to wrong env variable — must find cause in previous container logs"
+objective: "Fix the environment variable causing the container to crash"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - kubectl-logs
+  - previous
+  - debugging
+  - environment-variables

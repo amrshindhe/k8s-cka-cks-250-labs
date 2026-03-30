@@ -1,0 +1,11 @@
+# Generate SBOM with Syft:
+# syft nginx:1.25.3 -o spdx-json > nginx-sbom.json
+#
+# Or in CycloneDX format:
+# syft nginx:1.25.3 -o cyclonedx-json > nginx-sbom.json
+#
+# Scan SBOM for vulnerabilities with Grype:
+# grype sbom:nginx-sbom.json
+#
+# Attach SBOM to image in registry:
+# cosign attach sbom --sbom nginx-sbom.json nginx:1.25.3

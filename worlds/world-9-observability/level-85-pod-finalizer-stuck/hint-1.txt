@@ -1,0 +1,1 @@
+After deleting the pod, it stays in Terminating state for many minutes without ever being removed.

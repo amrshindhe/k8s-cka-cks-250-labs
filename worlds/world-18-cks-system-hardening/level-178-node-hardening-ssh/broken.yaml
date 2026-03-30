@@ -1,0 +1,6 @@
+# Node has unrestricted SSH:
+# ss -tlnp | grep :22
+# LISTEN 0.0.0.0:22  <- accessible from anywhere!
+#
+# Security risk: brute force attacks, credential exposure
+# Anyone with network access can attempt SSH login

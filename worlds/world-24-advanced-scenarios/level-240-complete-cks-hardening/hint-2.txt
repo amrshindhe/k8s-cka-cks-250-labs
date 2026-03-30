@@ -1,0 +1,1 @@
+Work through the CKS domains in order: cluster setup > hardening > system hardening > supply chain > monitoring

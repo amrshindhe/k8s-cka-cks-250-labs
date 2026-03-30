@@ -1,0 +1,4 @@
+# Broken backup command (missing TLS flags):
+# etcdctl snapshot save /backup/etcd-snapshot.db
+#
+# This will fail because etcd requires TLS auth

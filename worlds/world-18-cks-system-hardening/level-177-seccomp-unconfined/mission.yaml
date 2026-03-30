@@ -1,0 +1,12 @@
+name: "Container Explicitly Set to Unconfined Seccomp"
+description: "Container has seccomp explicitly set to Unconfined which disables all filtering"
+objective: "Change seccomp profile from Unconfined to RuntimeDefault"
+xp: 280
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - seccomp
+  - Unconfined
+  - CKS
+  - security
+  - syscall-filtering

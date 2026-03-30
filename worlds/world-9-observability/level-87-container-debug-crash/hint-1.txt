@@ -1,0 +1,1 @@
+Your pod is in CrashLoopBackOff. You need to figure out what's wrong by looking at the logs.

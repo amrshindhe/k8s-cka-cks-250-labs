@@ -1,0 +1,11 @@
+name: "Container Can Escalate Privileges"
+description: "Container allows privilege escalation (setuid binaries, sudo)"
+objective: "Set allowPrivilegeEscalation: false in container securityContext"
+xp: 280
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - allowPrivilegeEscalation
+  - securityContext
+  - CKS
+  - setuid

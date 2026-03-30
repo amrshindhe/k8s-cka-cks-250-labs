@@ -1,0 +1,1 @@
+Applications trying to connect to 'database' service are getting DNS resolution failures.

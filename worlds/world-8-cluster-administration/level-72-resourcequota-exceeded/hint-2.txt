@@ -1,0 +1,1 @@
+Run `kubectl describe resourcequota -n k8squest` to see used vs hard limits. Then check `kubectl get events -n k8squest | grep quota` for quota exceeded errors.

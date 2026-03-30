@@ -1,0 +1,1 @@
+How does GitOps differ from regular kubectl deployments?

@@ -1,0 +1,1 @@
+A developer cannot authenticate. They submitted a CSR but it's still pending.

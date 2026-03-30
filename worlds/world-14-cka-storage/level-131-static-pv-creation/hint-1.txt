@@ -1,0 +1,1 @@
+PVC is in Pending state. No StorageClass is set. How do you manually create storage?

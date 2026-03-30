@@ -1,0 +1,11 @@
+name: "Pods Not Co-Located on Same Node"
+description: "Pod affinity uses preferredDuringScheduling but co-location is required"
+objective: "Change pod affinity to requiredDuringSchedulingIgnoredDuringExecution"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - affinity
+  - pod-affinity
+  - scheduling
+  - required-vs-preferred

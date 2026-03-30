@@ -1,0 +1,1 @@
+Images from any registry can be deployed. How do you enforce image policies?

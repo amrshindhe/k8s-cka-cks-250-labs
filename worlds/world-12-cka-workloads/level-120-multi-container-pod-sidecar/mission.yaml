@@ -1,0 +1,11 @@
+name: "Sidecar Container Fails to Share Process Namespace"
+description: "Sidecar needs to inspect main container processes but shareProcessNamespace is false"
+objective: "Enable shareProcessNamespace: true on the pod spec"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - sidecar
+  - shareProcessNamespace
+  - multi-container
+  - debugging

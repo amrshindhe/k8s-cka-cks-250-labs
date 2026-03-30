@@ -1,0 +1,11 @@
+name: "PostStart Hook Crashing Pod"
+description: "Container lifecycle PostStart hook always exits with error, preventing pod from becoming Ready"
+objective: "Fix the PostStart hook command so the container can start successfully"
+xp: 200
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - lifecycle
+  - postStart
+  - preStop
+  - hooks

@@ -1,0 +1,8 @@
+---
+# Simulated production incident:
+# Issue 1: CoreDNS ConfigMap has wrong upstream
+# Issue 2: Image from wrong registry
+# Issue 3: ResourceQuota exhausted
+# Issue 4: Node has maintenance taint
+#
+# All pods failing, services unreachable

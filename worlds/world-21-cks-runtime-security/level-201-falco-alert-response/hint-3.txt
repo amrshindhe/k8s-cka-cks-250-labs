@@ -1,0 +1,1 @@
+Create quarantine NetworkPolicy, label compromised pod, then delete it after evidence collection

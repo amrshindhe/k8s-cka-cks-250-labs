@@ -1,0 +1,1 @@
+Pod fails with 'sysctl kernel.msgmax is not allowed'. What makes a sysctl safe?

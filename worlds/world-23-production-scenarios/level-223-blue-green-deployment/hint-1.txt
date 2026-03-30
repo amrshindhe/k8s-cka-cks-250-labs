@@ -1,0 +1,1 @@
+Service updates currently cause brief downtime. Blue-green deployments solve this how?

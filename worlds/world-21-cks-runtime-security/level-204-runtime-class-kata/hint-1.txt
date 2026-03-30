@@ -1,0 +1,1 @@
+Tenant pods share the host kernel. What provides stronger isolation?

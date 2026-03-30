@@ -1,0 +1,1 @@
+Your deployment only has 0-1 pods running despite requesting 3 replicas.

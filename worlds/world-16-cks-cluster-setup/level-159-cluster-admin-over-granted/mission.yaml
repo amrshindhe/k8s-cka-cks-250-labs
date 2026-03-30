@@ -1,0 +1,12 @@
+name: "Service Account Has Cluster-Admin"
+description: "Application service account has cluster-admin ClusterRoleBinding - massive privilege"
+objective: "Replace cluster-admin binding with minimal required Role"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - RBAC
+  - cluster-admin
+  - least-privilege
+  - CKS
+  - security

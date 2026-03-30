@@ -1,0 +1,12 @@
+name: "Secrets Stored in Plaintext in etcd"
+description: "etcd encryption is not configured, secrets readable from etcd directly"
+objective: "Configure EncryptionConfiguration to encrypt Secrets at rest in etcd"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - etcd
+  - encryption
+  - EncryptionConfiguration
+  - CKS
+  - at-rest

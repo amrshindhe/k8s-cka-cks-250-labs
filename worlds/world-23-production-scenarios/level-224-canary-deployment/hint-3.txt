@@ -1,0 +1,1 @@
+9 v1 replicas + 1 v2 replica = 10% to v2. Service selects by app label (both versions)

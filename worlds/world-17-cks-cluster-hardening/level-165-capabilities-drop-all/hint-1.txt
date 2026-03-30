@@ -1,0 +1,1 @@
+Security principle: least privilege for Linux capabilities. What does drop ALL do?

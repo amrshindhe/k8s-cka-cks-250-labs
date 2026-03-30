@@ -1,0 +1,11 @@
+name: "Resource Quotas Not Enforced"
+description: "LimitRanger admission controller is disabled, allowing pods without resource limits"
+objective: "Enable the LimitRanger admission controller in kube-apiserver"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - admission-controller
+  - LimitRanger
+  - kube-apiserver
+  - resource-limits

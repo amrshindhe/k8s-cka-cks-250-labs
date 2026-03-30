@@ -1,0 +1,11 @@
+name: "Pod Stuck in Terminating"
+description: "Pod has a custom finalizer preventing deletion — stuck in Terminating state"
+objective: "Remove the finalizer from the pod so it can be deleted"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - finalizers
+  - terminating
+  - kubectl-patch
+  - deletion

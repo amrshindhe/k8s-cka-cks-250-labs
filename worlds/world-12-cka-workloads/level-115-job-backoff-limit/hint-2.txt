@@ -1,0 +1,1 @@
+kubectl get job data-processor -n k8squest -o yaml | grep backoffLimit

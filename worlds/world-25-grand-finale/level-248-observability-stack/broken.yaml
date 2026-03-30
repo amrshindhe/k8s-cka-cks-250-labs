@@ -1,0 +1,5 @@
+---
+# No observability:
+# kubectl get pods -n monitoring -> namespace doesn't exist
+# No metrics for CPU/memory trends
+# No alerting for pod failures or high error rates

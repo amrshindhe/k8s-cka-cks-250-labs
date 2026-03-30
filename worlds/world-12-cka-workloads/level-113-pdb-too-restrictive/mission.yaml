@@ -1,0 +1,11 @@
+name: "Deployment Rolling Update Blocked by PDB"
+description: "PodDisruptionBudget requires 100% pods available, blocking all voluntary disruptions"
+objective: "Change PDB to allow at least 1 pod disruption during updates"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - PodDisruptionBudget
+  - rolling-update
+  - availability
+  - disruption

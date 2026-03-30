@@ -1,0 +1,12 @@
+name: "API Server Uses Weak TLS Version"
+description: "kube-apiserver allows TLS 1.0 and 1.1 which are deprecated and insecure"
+objective: "Set --tls-min-version=VersionTLS12 to enforce TLS 1.2 minimum"
+xp: 290
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - TLS
+  - kube-apiserver
+  - CKS
+  - security
+  - hardening

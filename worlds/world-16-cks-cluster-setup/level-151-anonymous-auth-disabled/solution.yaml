@@ -1,0 +1,5 @@
+# Fix: Edit /etc/kubernetes/manifests/kube-apiserver.yaml
+# Change: --anonymous-auth=true
+# To: --anonymous-auth=false
+#
+# Or remove the flag (defaults to false in production)

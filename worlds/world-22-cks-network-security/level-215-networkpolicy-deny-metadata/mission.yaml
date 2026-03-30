@@ -1,0 +1,12 @@
+name: "Pods Can Access Cloud Metadata API"
+description: "Pods can reach cloud metadata service (169.254.169.254) to steal credentials"
+objective: "Block access to metadata API endpoint via NetworkPolicy"
+xp: 290
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - NetworkPolicy
+  - metadata-API
+  - IMDS
+  - CKS
+  - cloud-security

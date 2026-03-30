@@ -1,0 +1,1 @@
+Run `kubectl get pods -n k8squest -l app=log-collector -o wide` to see which nodes are missing pods. Then check `kubectl describe node <control-plane-node>` to see if it has any taints.

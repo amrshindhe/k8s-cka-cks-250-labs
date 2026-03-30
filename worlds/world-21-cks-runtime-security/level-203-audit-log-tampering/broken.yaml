@@ -1,0 +1,3 @@
+# Audit logs at /var/log/kubernetes/audit.log
+# This path is mounted read-write in the API server pod
+# A compromised API server could modify/delete its own audit trail!

@@ -1,0 +1,28 @@
+# Multi-cluster options:
+#
+# Option 1: KubeFed
+# helm install kubefed kubefed-charts/kubefed -n kube-federation-system
+#
+# Option 2: Cluster API
+# clusterctl init --infrastructure aws
+#
+# Option 3: ArgoCD ApplicationSet for multi-cluster
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: multi-cluster-app
+  namespace: argocd
+spec:
+  generators:
+  - clusters: {}
+  template:
+    metadata:
+      name: '{{name}}-app'
+    spec:
+      project: default
+      source:
+        repoURL: https://github.com/myorg/manifests
+        path: app
+      destination:
+        server: '{{server}}'
+        namespace: production

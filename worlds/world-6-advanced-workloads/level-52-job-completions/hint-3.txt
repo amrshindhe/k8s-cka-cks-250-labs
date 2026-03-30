@@ -1,0 +1,1 @@
+The `parallelism: 0` field means zero pods are created at any time — the job can never make progress. Change it to at least `parallelism: 1` (or `2` to run faster). The job needs to create `completions: 5` total successful pods.

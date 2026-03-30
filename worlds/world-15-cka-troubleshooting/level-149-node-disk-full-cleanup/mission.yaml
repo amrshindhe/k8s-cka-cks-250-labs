@@ -1,0 +1,12 @@
+name: "Node Disk Full Pods Cannot Start"
+description: "Node's container image cache is full, preventing new pod scheduling"
+objective: "Prune unused container images to free disk space on the node"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - node
+  - disk
+  - images
+  - crictl
+  - troubleshooting

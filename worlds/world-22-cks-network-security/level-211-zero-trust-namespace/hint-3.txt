@@ -1,0 +1,1 @@
+Create default-deny policy AND a DNS allow policy (port 53 to kube-system)

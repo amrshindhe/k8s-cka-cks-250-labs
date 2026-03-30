@@ -1,0 +1,1 @@
+kubectl rollout history deployment/web-app -n k8squest

@@ -1,0 +1,10 @@
+name: "Pod Rejected by LimitRange"
+description: "Pod requests more memory than LimitRange maximum allows"
+objective: "Fix pod memory request to be within LimitRange bounds"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - LimitRange
+  - resourceLimits
+  - namespacePolicy

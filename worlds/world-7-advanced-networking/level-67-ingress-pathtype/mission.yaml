@@ -1,0 +1,12 @@
+name: "Ingress Path Not Matching Requests"
+description: "Ingress uses Exact pathType but app needs Prefix matching"
+objective: "Change pathType from Exact to Prefix to route all paths under /api"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Ingress
+  - pathType
+  - routing
+  - prefix
+  - exact

@@ -1,0 +1,1 @@
+Create blue (nginx:1.24) and green (nginx:1.25) deployments, switch service selector to cutover

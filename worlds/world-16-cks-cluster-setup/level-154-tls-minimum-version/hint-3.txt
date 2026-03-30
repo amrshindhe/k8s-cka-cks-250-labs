@@ -1,0 +1,1 @@
+Add --tls-min-version=VersionTLS12 to kube-apiserver.yaml

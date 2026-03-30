@@ -1,0 +1,15 @@
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: restrict-egress
+  namespace: k8squest
+spec:
+  podSelector: {}   # Applies to ALL pods in namespace
+  policyTypes:
+  - Egress
+  egress:
+  - ports:
+    - port: 8080    # Only allow port 8080 egress
+      protocol: TCP
+  # ❌ Missing DNS egress rule! Port 53 blocked → service names unresolvable

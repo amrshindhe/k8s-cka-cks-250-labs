@@ -1,0 +1,12 @@
+name: "No Service-Level Authorization Policies"
+description: "Any service can call any other service even with mTLS enabled"
+objective: "Create Istio AuthorizationPolicy to restrict service-to-service calls"
+xp: 300
+difficulty: expert
+expected_time: 20m
+concepts:
+  - Istio
+  - AuthorizationPolicy
+  - service-mesh
+  - CKS
+  - authorization

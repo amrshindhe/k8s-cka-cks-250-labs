@@ -1,0 +1,3 @@
+# Fix: Remove the taint from all nodes:
+# kubectl taint nodes --all maintenance=true:NoSchedule-
+# Note the '-' at the end removes the taint

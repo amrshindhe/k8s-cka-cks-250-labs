@@ -1,0 +1,11 @@
+name: "DaemonSet Tainted Out"
+description: "DaemonSet pods won't schedule on control-plane node due to missing toleration"
+objective: "Add toleration so DaemonSet runs on ALL nodes including control-plane"
+xp: 200
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - DaemonSet
+  - tolerations
+  - taints
+  - control-plane

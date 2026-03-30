@@ -1,0 +1,1 @@
+kubectl exec shows the container runs as root. What's the security risk?

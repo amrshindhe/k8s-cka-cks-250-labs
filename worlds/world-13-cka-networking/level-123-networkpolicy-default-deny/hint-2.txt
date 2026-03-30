@@ -1,0 +1,1 @@
+kubectl get networkpolicy -n k8squest && kubectl describe networkpolicy default-deny-all -n k8squest

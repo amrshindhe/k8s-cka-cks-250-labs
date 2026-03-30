@@ -1,0 +1,1 @@
+kubectl get pvc shows Pending. Check what StorageClasses actually exist.

@@ -1,0 +1,1 @@
+The LimitRange sets max memory at 256Mi, but the pod requests 1Gi and limits to 2Gi — both exceed the max. Fix both `requests.memory` and `limits.memory` to be within the LimitRange bounds (64Mi to 256Mi).

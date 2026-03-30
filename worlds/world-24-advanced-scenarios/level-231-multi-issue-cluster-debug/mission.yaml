@@ -1,0 +1,14 @@
+name: "Cluster Has 5 Simultaneous Issues"
+description: "Five independent bugs affect cluster: RBAC, NetworkPolicy, probe, quota, image"
+objective: "Find and fix all 5 issues in this complex scenario"
+xp: 350
+difficulty: expert
+expected_time: 35m
+concepts:
+  - debugging
+  - multi-issue
+  - RBAC
+  - NetworkPolicy
+  - probes
+  - quota
+  - CKA

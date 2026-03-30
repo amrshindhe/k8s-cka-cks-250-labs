@@ -1,0 +1,1 @@
+Run `kubectl describe pod -n k8squest -l app=memory-app` and look for `OOMKilled` in the Last State section. Also check `kubectl get pod -n k8squest -l app=memory-app`.

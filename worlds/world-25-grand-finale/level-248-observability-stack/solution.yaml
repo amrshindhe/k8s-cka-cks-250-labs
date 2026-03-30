@@ -1,0 +1,31 @@
+# Install kube-prometheus-stack:
+# helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+# helm install monitoring prometheus-community/kube-prometheus-stack -n monitoring --create-namespace
+#
+# Creates:
+# - Prometheus (metrics collection)
+# - Grafana (dashboards)
+# - Alertmanager (alert routing)
+# - node-exporter (node metrics)
+# - kube-state-metrics (K8s object metrics)
+#
+# Custom alert rule:
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: pod-alerts
+  namespace: monitoring
+  labels:
+    prometheus: kube-prometheus
+    role: alert-rules
+spec:
+  groups:
+  - name: pods
+    rules:
+    - alert: PodCrashLooping
+      expr: rate(kube_pod_container_status_restarts_total[5m]) > 0
+      for: 5m
+      labels:
+        severity: warning
+      annotations:
+        summary: Pod is crash looping

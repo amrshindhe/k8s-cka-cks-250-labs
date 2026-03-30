@@ -1,0 +1,12 @@
+name: "etcd Data Corrupted Need Restore"
+description: "etcd database is corrupted, cluster control plane is down"
+objective: "Restore cluster from etcd snapshot backup"
+xp: 350
+difficulty: expert
+expected_time: 35m
+concepts:
+  - etcd
+  - backup
+  - restore
+  - disaster-recovery
+  - CKA

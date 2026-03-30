@@ -1,0 +1,1 @@
+The Ingress references `wrong-tls-secret` which doesn't exist. Create a `kubernetes.io/tls` type Secret named `app-tls-secret` with `tls.crt` and `tls.key` fields, then update the Ingress `secretName` to `app-tls-secret`.

@@ -1,0 +1,1 @@
+The pod has `nodeSelector: {disktype: ssd}` but no nodes have that label. Remove the `nodeSelector` block entirely from the Deployment spec. Run `kubectl get nodes --show-labels` to confirm what labels exist.

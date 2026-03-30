@@ -1,0 +1,4 @@
+---
+# Team wants a 'AppConfig' custom resource
+# No CRD exists yet
+# kubectl get appconfig -> error: no kind 'AppConfig'

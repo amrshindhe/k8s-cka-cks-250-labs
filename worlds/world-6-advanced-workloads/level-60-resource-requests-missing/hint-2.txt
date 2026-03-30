@@ -1,0 +1,1 @@
+Run `kubectl get hpa scalable-app-hpa -n k8squest`. If the TARGETS column shows `<unknown>/50%`, check the deployment: `kubectl get deploy scalable-app -n k8squest -o yaml | grep -A10 resources`.

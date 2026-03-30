@@ -1,0 +1,12 @@
+name: "CNI Not Enforcing NetworkPolicies"
+description: "The CNI plugin in use (Flannel) doesn't support NetworkPolicy"
+objective: "Identify that Flannel lacks NetworkPolicy support and understand alternatives"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - CNI
+  - Flannel
+  - Calico
+  - NetworkPolicy
+  - CKS

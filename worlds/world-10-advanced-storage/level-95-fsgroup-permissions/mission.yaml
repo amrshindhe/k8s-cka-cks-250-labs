@@ -1,0 +1,10 @@
+name: "App Cannot Write to Mounted Volume"
+description: "Pod fails because app user cannot write to the mounted PVC due to wrong fsGroup"
+objective: "Add fsGroup to pod securityContext so the volume is owned by the correct group"
+xp: 240
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - securityContext
+  - fsGroup
+  - volume-permissions

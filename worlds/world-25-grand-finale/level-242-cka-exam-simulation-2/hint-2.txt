@@ -1,0 +1,1 @@
+Each issue has exactly one root cause. Don't over-engineer the fix.

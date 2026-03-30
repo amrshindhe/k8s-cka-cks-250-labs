@@ -1,0 +1,11 @@
+name: "Base Image Has Critical Security Patches"
+description: "Application uses base image with months-old packages needing security updates"
+objective: "Update base image and rebuild to apply security patches"
+xp: 270
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - base-image
+  - security-patches
+  - Dockerfile
+  - supply-chain

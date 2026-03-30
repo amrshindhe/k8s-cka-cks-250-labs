@@ -1,0 +1,1 @@
+falco -L | grep -i sensitive  # List loaded rules

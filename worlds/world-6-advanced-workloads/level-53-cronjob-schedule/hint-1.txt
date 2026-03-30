@@ -1,0 +1,1 @@
+Your cleanup CronJob was created but there's something wrong with its schedule syntax. It won't run at the expected times.

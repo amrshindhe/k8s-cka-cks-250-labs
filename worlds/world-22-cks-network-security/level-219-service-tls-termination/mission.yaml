@@ -1,0 +1,12 @@
+name: "Backend Service Communicates over HTTP"
+description: "Traffic is TLS-terminated at ingress but travels unencrypted to backend pods"
+objective: "Configure nginx ingress to use HTTPS backend (passthrough or backend protocol)"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - TLS
+  - Ingress
+  - backend-protocol
+  - encryption
+  - CKS

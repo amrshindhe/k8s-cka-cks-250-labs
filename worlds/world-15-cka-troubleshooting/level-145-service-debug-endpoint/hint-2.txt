@@ -1,0 +1,1 @@
+kubectl get endpoints backend-svc -n k8squest  # Are endpoints populated?

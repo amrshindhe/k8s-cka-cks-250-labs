@@ -1,0 +1,113 @@
+---
+# CKA-1: Fix pod command
+apiVersion: v1
+kind: Pod
+metadata:
+  name: fixed-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+---
+# CKA-2: StatefulSet
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: data-store
+  namespace: k8squest
+spec:
+  serviceName: data-store
+  replicas: 2
+  selector:
+    matchLabels:
+      app: data-store
+  template:
+    metadata:
+      labels:
+        app: data-store
+    spec:
+      containers:
+      - name: store
+        image: redis:7
+        volumeMounts:
+        - name: data
+          mountPath: /data
+  volumeClaimTemplates:
+  - metadata:
+      name: data
+    spec:
+      accessModes: [ReadWriteOnce]
+      resources:
+        requests:
+          storage: 1Gi
+---
+# CKA-3: HPA
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: web-hpa
+  namespace: k8squest
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: web-app
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu
+      target:
+        type: Utilization
+        averageUtilization: 70
+---
+# CKA-4: RBAC
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: app-sa-binding
+  namespace: k8squest
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: view
+subjects:
+- kind: ServiceAccount
+  name: app-sa
+  namespace: k8squest
+---
+# CKS-1+4: Hardened pod
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hardened-pod
+  namespace: k8squest
+spec:
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 1000
+    seccompProfile:
+      type: RuntimeDefault
+  containers:
+  - name: app
+    image: nginx:1.25
+    securityContext:
+      privileged: false
+      allowPrivilegeEscalation: false
+      capabilities:
+        drop: ["ALL"]
+---
+# CKS-2: PSA label
+# kubectl label namespace k8squest pod-security.kubernetes.io/enforce=baseline
+---
+# CKS-3: NetworkPolicy
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny
+  namespace: k8squest
+spec:
+  podSelector: {}
+  policyTypes: [Ingress, Egress]

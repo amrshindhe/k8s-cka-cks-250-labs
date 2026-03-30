@@ -1,0 +1,1 @@
+Add readinessProbe with httpGet /health. Rolling update waits for each pod to be ready.

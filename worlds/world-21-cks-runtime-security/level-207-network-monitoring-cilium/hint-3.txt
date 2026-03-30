@@ -1,0 +1,1 @@
+Install Cilium with Hubble enabled: helm install cilium with hubble.relay.enabled=true

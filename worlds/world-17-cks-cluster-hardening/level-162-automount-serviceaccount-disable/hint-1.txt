@@ -1,0 +1,1 @@
+Security scan shows SA tokens mounted in pods that don't call the Kubernetes API.

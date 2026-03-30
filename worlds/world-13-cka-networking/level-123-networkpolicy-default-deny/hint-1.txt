@@ -1,0 +1,1 @@
+Web app stopped responding after adding a NetworkPolicy. What's happening?

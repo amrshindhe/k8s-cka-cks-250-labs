@@ -1,0 +1,1 @@
+Add securityContext.fsGroup: 1000 at the pod level (not container level)

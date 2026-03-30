@@ -1,0 +1,25 @@
+# /etc/falco/falco.yaml:
+# Enable webhook audit sink:
+# webserver:
+#   enabled: true
+#   listen_port: 8765
+#   k8s_audit_endpoint: /k8s_audit
+#
+# /etc/kubernetes/audit-policy.yaml:
+# Configure to send events to Falco webhook
+#
+# kube-apiserver flags:
+# --audit-webhook-config-file=/etc/kubernetes/webhook-config.yaml
+#
+# /etc/kubernetes/webhook-config.yaml:
+# apiVersion: v1
+# kind: Config
+# clusters:
+# - cluster:
+#     server: http://falco:8765/k8s_audit
+#   name: falco-webhook
+# contexts:
+# - context:
+#     cluster: falco-webhook
+#   name: default
+# current-context: default

@@ -1,0 +1,11 @@
+name: "CronJob Schedule Syntax Error"
+description: "CronJob has 6-field cron expression but Kubernetes only accepts 5 fields"
+objective: "Fix the cron schedule to use valid 5-field syntax"
+xp: 150
+difficulty: beginner
+expected_time: 8m
+concepts:
+  - CronJob
+  - cron
+  - schedule
+  - syntax

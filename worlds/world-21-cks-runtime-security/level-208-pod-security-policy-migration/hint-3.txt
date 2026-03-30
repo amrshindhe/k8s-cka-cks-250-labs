@@ -1,0 +1,1 @@
+Remove PSP and add pod-security.kubernetes.io/enforce label to namespace

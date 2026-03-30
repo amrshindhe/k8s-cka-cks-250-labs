@@ -1,0 +1,1 @@
+Change group name from 'dev-team-typo' to 'dev-team' in the RoleBinding subjects

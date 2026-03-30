@@ -1,0 +1,1 @@
+Run `kubectl get cronjob cleanup-job -n k8squest` and look at the SCHEDULE column. Then count the space-separated fields in the schedule string.

@@ -1,0 +1,1 @@
+Enable Istio injection on namespace and create PeerAuthentication with STRICT mTLS mode

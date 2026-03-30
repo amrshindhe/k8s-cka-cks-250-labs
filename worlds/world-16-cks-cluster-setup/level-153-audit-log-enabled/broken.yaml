@@ -1,0 +1,6 @@
+# kube-apiserver has no audit config:
+# Missing flags:
+# --audit-log-path
+# --audit-policy-file
+# --audit-log-maxage
+# --audit-log-maxsize

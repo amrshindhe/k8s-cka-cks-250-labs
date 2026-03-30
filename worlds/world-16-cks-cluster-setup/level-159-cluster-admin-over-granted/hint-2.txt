@@ -1,0 +1,1 @@
+kubectl get clusterrolebinding | grep app-sa

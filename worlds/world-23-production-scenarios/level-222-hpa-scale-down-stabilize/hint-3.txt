@@ -1,0 +1,1 @@
+Add behavior.scaleDown.stabilizationWindowSeconds: 300 to prevent rapid scale-down

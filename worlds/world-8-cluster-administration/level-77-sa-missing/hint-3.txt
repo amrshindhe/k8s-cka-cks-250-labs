@@ -1,0 +1,1 @@
+The pod references `serviceAccountName: app-service-account` but that SA doesn't exist. Create it first: `kubectl create serviceaccount app-service-account -n k8squest`, then apply the pod.

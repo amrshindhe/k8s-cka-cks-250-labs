@@ -1,0 +1,1 @@
+Run `kubectl get svc nginx-service -n k8squest -o yaml` and look at `targetPort`. Then check what port the nginx container actually listens on with `kubectl get deploy nginx-app -n k8squest -o yaml | grep containerPort`.

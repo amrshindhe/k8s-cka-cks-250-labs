@@ -1,0 +1,1 @@
+Check restart count with `kubectl get pods -n k8squest`. Then: `kubectl describe pod -n k8squest -l app=health-app | grep -A5 Liveness`. What path is the probe checking?

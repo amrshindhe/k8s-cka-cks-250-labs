@@ -1,0 +1,31 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: secure-app
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: secure-app
+  template:
+    metadata:
+      labels:
+        app: secure-app
+    spec:
+      volumes:
+      - name: app-secrets
+        secret:
+          secretName: app-credentials   # ❌ Secret doesn't exist
+      containers:
+      - name: app
+        image: nginx:1.25
+        volumeMounts:
+        - name: app-secrets
+          mountPath: /etc/secrets
+          readOnly: true
+        resources:
+          requests:
+            cpu: "50m"
+            memory: "64Mi"

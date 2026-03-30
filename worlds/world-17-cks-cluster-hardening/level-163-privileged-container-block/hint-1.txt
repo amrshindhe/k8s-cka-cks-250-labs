@@ -1,0 +1,1 @@
+Security scan: container has privileged access. What does this enable?

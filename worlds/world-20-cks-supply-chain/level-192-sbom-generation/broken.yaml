@@ -1,0 +1,3 @@
+# No SBOM exists for production images
+# Can't determine what packages/versions are included
+# Compliance requires knowing exact software inventory

@@ -1,0 +1,12 @@
+name: "Database Password Exposed in Pod Env Vars"
+description: "Secret is referenced as plaintext env var value instead of from a Secret object"
+objective: "Replace plaintext password with reference to a Kubernetes Secret"
+xp: 270
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - Secrets
+  - env
+  - CKS
+  - sensitive-data
+  - best-practices

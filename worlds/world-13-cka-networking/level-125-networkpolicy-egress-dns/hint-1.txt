@@ -1,0 +1,1 @@
+After adding NetworkPolicy, pods fail to connect to anything by hostname. But IPs work. Why?

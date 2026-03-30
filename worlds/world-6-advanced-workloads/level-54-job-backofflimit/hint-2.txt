@@ -1,0 +1,1 @@
+Run `kubectl describe job migration-job -n k8squest` and look at both the `Back Off Limit` field and the pod events. What command is the container trying to run?

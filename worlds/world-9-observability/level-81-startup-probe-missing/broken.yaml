@@ -1,0 +1,32 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: slow-app
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: slow-app
+  template:
+    metadata:
+      labels:
+        app: slow-app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25
+        # ❌ livenessProbe fires too fast for slow-starting apps
+        livenessProbe:
+          httpGet:
+            path: /
+            port: 80
+          initialDelaySeconds: 5
+          periodSeconds: 5
+          failureThreshold: 3   # Kills after 5 + 3×5 = 20s → too short!
+        # ❌ No startupProbe — app needs 60s to initialize in production
+        resources:
+          requests:
+            cpu: "50m"
+            memory: "64Mi"

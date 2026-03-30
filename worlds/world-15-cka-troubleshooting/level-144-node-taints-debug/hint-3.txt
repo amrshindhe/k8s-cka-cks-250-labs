@@ -1,0 +1,1 @@
+Remove taint: kubectl taint nodes --all maintenance=true:NoSchedule-  (the '-' removes it)

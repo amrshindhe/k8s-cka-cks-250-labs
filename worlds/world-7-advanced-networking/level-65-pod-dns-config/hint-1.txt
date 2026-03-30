@@ -1,0 +1,1 @@
+Your pod starts but immediately fails when trying to connect to any services. DNS lookups are timing out.

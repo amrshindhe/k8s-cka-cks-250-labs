@@ -1,0 +1,21 @@
+---
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: memory-app-vpa
+  namespace: k8squest
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: memory-hungry-app
+  updatePolicy:
+    updateMode: "Auto"
+  resourcePolicy:
+    containerPolicies:
+    - containerName: app
+      minAllowed:
+        memory: 64Mi
+      maxAllowed:
+        memory: 1Gi
+      controlledResources: ["memory"]

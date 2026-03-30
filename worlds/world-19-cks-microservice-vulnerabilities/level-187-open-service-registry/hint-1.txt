@@ -1,0 +1,1 @@
+Anyone can push to and pull from the internal registry. How do you secure it?

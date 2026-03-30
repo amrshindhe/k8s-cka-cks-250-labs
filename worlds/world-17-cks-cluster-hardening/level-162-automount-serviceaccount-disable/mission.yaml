@@ -1,0 +1,11 @@
+name: "Pods Auto-Mount Unnecessary SA Token"
+description: "Pods that don't need API access still get service account tokens auto-mounted"
+objective: "Disable automountServiceAccountToken on pods that don't need API access"
+xp: 280
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - ServiceAccount
+  - automountServiceAccountToken
+  - CKS
+  - hardening

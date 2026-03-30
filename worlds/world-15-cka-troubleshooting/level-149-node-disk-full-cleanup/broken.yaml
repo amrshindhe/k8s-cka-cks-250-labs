@@ -1,0 +1,9 @@
+# Node shows disk pressure:
+# kubectl describe node node01 | grep -i disk
+# DiskPressure: True
+#
+# SSH to node and check:
+# df -h /  -> 100% used
+# du -sh /var/lib/containerd -> massive image cache
+#
+# Many unused images accumulating from old deployments

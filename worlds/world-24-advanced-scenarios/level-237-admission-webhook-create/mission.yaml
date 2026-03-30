@@ -1,0 +1,11 @@
+name: "No Validation for Custom Resource"
+description: "Custom resources can be created with invalid values"
+objective: "Create a validating admission webhook for the AppConfig resource"
+xp: 310
+difficulty: expert
+expected_time: 25m
+concepts:
+  - ValidatingWebhookConfiguration
+  - admission-webhook
+  - CRD
+  - validation

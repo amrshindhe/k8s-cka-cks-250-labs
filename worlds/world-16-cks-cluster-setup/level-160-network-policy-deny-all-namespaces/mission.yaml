@@ -1,0 +1,11 @@
+name: "Namespace Has No Network Isolation"
+description: "New namespace has no NetworkPolicy, allowing all inter-pod traffic by default"
+objective: "Create default-deny NetworkPolicy for the namespace"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - NetworkPolicy
+  - namespace-isolation
+  - zero-trust
+  - CKS

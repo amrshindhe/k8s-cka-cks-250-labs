@@ -1,0 +1,11 @@
+name: "PDB Blocks Node Drain"
+description: "PodDisruptionBudget minAvailable equals replica count, making node drain impossible"
+objective: "Fix PDB minAvailable to allow at least one pod disruption"
+xp: 300
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - PodDisruptionBudget
+  - PDB
+  - node-drain
+  - maintenance

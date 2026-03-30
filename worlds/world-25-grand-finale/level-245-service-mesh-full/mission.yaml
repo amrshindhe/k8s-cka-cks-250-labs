@@ -1,0 +1,12 @@
+name: "Cluster Needs Full Service Mesh Capabilities"
+description: "No traffic management, observability, or security policies between services"
+objective: "Configure Istio with traffic management, telemetry, and security policies"
+xp: 350
+difficulty: expert
+expected_time: 30m
+concepts:
+  - Istio
+  - service-mesh
+  - traffic-management
+  - observability
+  - mTLS

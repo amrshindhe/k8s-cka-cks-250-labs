@@ -1,0 +1,1 @@
+Stop apiserver -> Stop etcd -> Restore snapshot to new dir -> Update etcd data-dir -> Restart

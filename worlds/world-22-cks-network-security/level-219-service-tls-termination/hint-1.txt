@@ -1,0 +1,1 @@
+TLS ends at ingress but backend traffic is plaintext. How do you encrypt it end-to-end?

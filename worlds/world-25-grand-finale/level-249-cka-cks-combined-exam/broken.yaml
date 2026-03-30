@@ -1,0 +1,10 @@
+---
+# 8-task combined exam:
+# CKA-1: Fix broken pod (wrong command)
+# CKA-2: Create StatefulSet with PVC
+# CKA-3: Configure HPA
+# CKA-4: Fix RBAC for service account
+# CKS-1: Harden pod (remove privileged)
+# CKS-2: Apply PSA to namespace
+# CKS-3: Create NetworkPolicy (zero-trust)
+# CKS-4: Add seccomp profile

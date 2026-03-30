@@ -1,0 +1,1 @@
+Run `kubectl exec -n k8squest <any-pod> -- nslookup kubernetes.default` to confirm DNS is broken. Then check: `kubectl get networkpolicy -n k8squest` — does the policy allow port 53?

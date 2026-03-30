@@ -1,0 +1,1 @@
+Use a StorageClass with an available provisioner (kubernetes.io/no-provisioner for local)

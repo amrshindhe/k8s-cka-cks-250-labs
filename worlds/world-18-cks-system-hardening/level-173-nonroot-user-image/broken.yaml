@@ -1,0 +1,12 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    # nginx image runs as root by default
+    # No user override configured

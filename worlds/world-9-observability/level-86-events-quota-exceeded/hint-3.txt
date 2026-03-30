@@ -1,0 +1,1 @@
+The ResourceQuota `pods: 2` limits the namespace to 2 pods total. Your deployment wants 5. Events show: 'exceeded quota: pod-quota'. Increase the quota: update `pods: 10` in the ResourceQuota.

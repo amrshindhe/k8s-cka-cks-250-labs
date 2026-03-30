@@ -1,0 +1,11 @@
+name: "Container Running as Privileged"
+description: "Container has privileged: true giving it full host access"
+objective: "Remove privileged flag and add only specific needed capabilities"
+xp: 290
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - privileged
+  - securityContext
+  - capabilities
+  - CKS

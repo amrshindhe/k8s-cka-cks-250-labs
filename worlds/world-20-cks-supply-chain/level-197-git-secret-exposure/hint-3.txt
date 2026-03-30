@@ -1,0 +1,1 @@
+1) Rotate secrets immediately 2) Clean git history 3) Add pre-commit secret scanning hooks

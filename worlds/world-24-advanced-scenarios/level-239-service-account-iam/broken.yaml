@@ -1,0 +1,12 @@
+---
+# Current: Long-lived cloud credentials in a Secret
+apiVersion: v1
+kind: Secret
+metadata:
+  name: aws-credentials
+  namespace: k8squest
+type: Opaque
+data:
+  AWS_ACCESS_KEY_ID: QVNJQTFBMUVYQU...
+  AWS_SECRET_ACCESS_KEY: d0pDcGRY...
+# These credentials never rotate and are stored in etcd!

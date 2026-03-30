@@ -1,0 +1,1 @@
+kubectl get constrainttemplate && kubectl get constraints

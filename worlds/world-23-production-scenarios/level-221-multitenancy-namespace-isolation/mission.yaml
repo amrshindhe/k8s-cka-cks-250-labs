@@ -1,0 +1,12 @@
+name: "Multiple Teams Share Same Namespace"
+description: "Two teams deploy to same namespace with no isolation - resources conflict"
+objective: "Set up proper namespace isolation with ResourceQuota and RBAC per team"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - multi-tenancy
+  - namespace
+  - ResourceQuota
+  - RBAC
+  - isolation

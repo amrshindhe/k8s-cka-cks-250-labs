@@ -1,0 +1,1 @@
+Run `kubectl describe limitrange -n k8squest` to see the max/min memory values. Then compare with what your pod is requesting.

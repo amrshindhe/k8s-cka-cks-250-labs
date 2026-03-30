@@ -1,0 +1,12 @@
+name: "Container Can Write to Sensitive Paths"
+description: "Custom AppArmor profile doesn't restrict writes to /etc"
+objective: "Update AppArmor profile to deny writes to /etc directory"
+xp: 290
+difficulty: expert
+expected_time: 25m
+concepts:
+  - AppArmor
+  - profile
+  - CKS
+  - filesystem-restrictions
+  - security

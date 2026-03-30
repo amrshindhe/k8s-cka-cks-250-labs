@@ -1,0 +1,10 @@
+name: "Multi-Port Service Missing Names"
+description: "Service with multiple ports doesn't have name fields (required by Kubernetes)"
+objective: "Add name fields to each port in the Service spec"
+xp: 150
+difficulty: beginner
+expected_time: 8m
+concepts:
+  - Service
+  - ports
+  - multiport

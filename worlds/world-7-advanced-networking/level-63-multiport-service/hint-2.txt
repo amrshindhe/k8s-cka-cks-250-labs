@@ -1,0 +1,1 @@
+Try creating the service and read the error message carefully. Kubernetes will tell you exactly what's wrong with the validation error. Check the Kubernetes docs for Service spec requirements.

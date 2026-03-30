@@ -1,0 +1,9 @@
+# To enforce NetworkPolicies, use a CNI that supports them:
+# Options:
+# - Calico: kubectl apply -f https://docs.projectcalico.org/manifests/calico.yaml
+# - Cilium: helm install cilium cilium/cilium
+# - Weave Net: kubectl apply -f https://cloud.weave.works/k8s/net
+#
+# After installing Calico, existing NetworkPolicies are enforced
+#
+# Note: Flannel can be paired with Calico policy (Canal) for policy support

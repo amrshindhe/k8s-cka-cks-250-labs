@@ -1,0 +1,11 @@
+name: "External Traffic Cannot Reach Service"
+description: "Service type is ClusterIP but needs to be accessible from outside the cluster"
+objective: "Change service type to NodePort or LoadBalancer for external access"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Service
+  - NodePort
+  - LoadBalancer
+  - external-access

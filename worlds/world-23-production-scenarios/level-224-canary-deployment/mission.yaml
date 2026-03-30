@@ -1,0 +1,12 @@
+name: "All Traffic Goes to New Version Immediately"
+description: "New version deployed but not tested with real traffic gradually"
+objective: "Implement canary deployment sending 10% of traffic to new version"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - canary
+  - deployment
+  - traffic-splitting
+  - production
+  - gradual-rollout

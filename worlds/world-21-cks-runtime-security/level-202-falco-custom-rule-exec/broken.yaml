@@ -1,0 +1,3 @@
+# /etc/falco/falco_rules.local.yaml is missing exec detection:
+# kubectl exec pod -- bash
+# No alert! This is a critical security event.

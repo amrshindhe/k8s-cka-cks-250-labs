@@ -1,0 +1,12 @@
+name: "Audit Policy Misses Key Security Events"
+description: "Audit policy captures too little or too much, missing security-relevant events"
+objective: "Create a CKS-compliant audit policy that captures required events"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - audit-policy
+  - CKS
+  - compliance
+  - API-server
+  - security-events

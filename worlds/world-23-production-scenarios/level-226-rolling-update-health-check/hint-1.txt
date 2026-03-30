@@ -1,0 +1,1 @@
+Rolling update completes but app returns 500 errors. Why didn't the rollout stop?

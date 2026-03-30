@@ -1,0 +1,1 @@
+Remove kernel.msgmax and kernel.sem. Only net.core.somaxconn (namespace-scoped) is safe

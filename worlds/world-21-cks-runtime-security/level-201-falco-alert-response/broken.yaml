@@ -1,0 +1,6 @@
+# Falco alert triggered:
+# Notice User nginx executed binary not in allowed list
+# (user=nginx command=curl ...)
+#
+# No response procedure configured
+# Alert sits in logs unhandled

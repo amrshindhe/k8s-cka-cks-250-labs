@@ -1,0 +1,1 @@
+When you try to drain a node, it hangs forever with 'Cannot evict pod as it would violate the pod's disruption budget'.

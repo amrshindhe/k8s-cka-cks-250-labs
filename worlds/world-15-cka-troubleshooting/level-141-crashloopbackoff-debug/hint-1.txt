@@ -1,0 +1,1 @@
+Pod shows CrashLoopBackOff. Check what the container's command does.

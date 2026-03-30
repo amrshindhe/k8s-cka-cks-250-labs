@@ -1,0 +1,1 @@
+kubectl get jobs -n k8squest | grep report

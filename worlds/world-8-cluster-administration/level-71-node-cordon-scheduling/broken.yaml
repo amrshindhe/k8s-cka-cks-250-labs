@@ -1,0 +1,25 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-app
+  namespace: k8squest
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: web-app
+  template:
+    metadata:
+      labels:
+        app: web-app
+    spec:
+      nodeSelector:
+        disktype: ssd   # ❌ No nodes have this label — pods will be Pending forever
+      containers:
+      - name: web
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: "50m"
+            memory: "64Mi"

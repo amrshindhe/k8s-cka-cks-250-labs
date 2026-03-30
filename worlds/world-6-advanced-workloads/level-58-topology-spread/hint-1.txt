@@ -1,0 +1,1 @@
+Your high-availability app deployment has 4 replicas but some or all pods are stuck in Pending.

@@ -1,0 +1,1 @@
+Add allowVolumeExpansion: true to the StorageClass spec

@@ -1,0 +1,12 @@
+name: "Cluster Resource Utilization Below 20%"
+description: "Cluster is heavily over-provisioned, wasting 80% of resources"
+objective: "Analyze and optimize cluster resource utilization"
+xp: 320
+difficulty: expert
+expected_time: 25m
+concepts:
+  - resource-optimization
+  - VPA
+  - HPA
+  - bin-packing
+  - efficiency

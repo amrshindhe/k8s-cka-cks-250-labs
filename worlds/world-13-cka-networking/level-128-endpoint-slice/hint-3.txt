@@ -1,0 +1,1 @@
+Change service selector version: v2 to version: v1 to match the pod's label

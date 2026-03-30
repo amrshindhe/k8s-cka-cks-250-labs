@@ -1,0 +1,11 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-crash
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    # Use default nginx command - runs as daemon

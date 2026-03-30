@@ -1,0 +1,1 @@
+Data in the PVC is critical. How do you take a point-in-time backup in Kubernetes?

@@ -1,0 +1,12 @@
+name: "NetworkPolicy Blocks DNS Queries"
+description: "Egress NetworkPolicy blocks port 53 causing all service DNS resolution to fail"
+objective: "Update NetworkPolicy to allow DNS egress on port 53 to kube-dns"
+xp: 300
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - NetworkPolicy
+  - DNS
+  - egress
+  - kube-dns
+  - CoreDNS

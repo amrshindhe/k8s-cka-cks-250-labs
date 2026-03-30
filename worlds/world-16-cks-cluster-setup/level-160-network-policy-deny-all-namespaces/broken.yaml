@@ -1,0 +1,7 @@
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: tenant-a
+# No NetworkPolicy - all pods can talk to all other pods
+# Including pods in other namespaces!

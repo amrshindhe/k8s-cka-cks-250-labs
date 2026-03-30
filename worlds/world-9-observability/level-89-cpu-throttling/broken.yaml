@@ -1,0 +1,25 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: throttled-app
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: throttled-app
+  template:
+    metadata:
+      labels:
+        app: throttled-app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: "1m"    # ❌ 1 millicpu = 0.001 CPU cores
+          limits:
+            cpu: "5m"    # ❌ Severely throttled — nginx barely works
+            memory: "64Mi"

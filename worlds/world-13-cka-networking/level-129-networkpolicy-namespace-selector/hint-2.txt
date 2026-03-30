@@ -1,0 +1,1 @@
+kubectl get networkpolicy allow-monitoring -n k8squest -o yaml | grep -A10 from

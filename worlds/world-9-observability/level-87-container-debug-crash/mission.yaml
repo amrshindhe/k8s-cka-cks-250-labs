@@ -1,0 +1,11 @@
+name: "Debug Crashing Container"
+description: "Container uses wrong command — must use kubectl debug or logs to find root cause"
+objective: "Fix the container command so the pod runs successfully"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - kubectl-debug
+  - logs
+  - CrashLoopBackOff
+  - debugging

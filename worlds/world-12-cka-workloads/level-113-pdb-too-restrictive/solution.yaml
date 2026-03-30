@@ -1,0 +1,11 @@
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: web-pdb
+  namespace: k8squest
+spec:
+  minAvailable: "80%"
+  selector:
+    matchLabels:
+      app: web-app

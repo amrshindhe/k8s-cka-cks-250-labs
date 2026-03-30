@@ -1,0 +1,17 @@
+---
+# Option 1: Increase replicas before drain
+# kubectl scale deployment critical-service --replicas=2
+# kubectl drain node01 --ignore-daemonsets
+# kubectl scale deployment critical-service --replicas=1
+#
+# Option 2: Temporarily relax PDB
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: critical-pdb
+  namespace: k8squest
+spec:
+  minAvailable: 0
+  selector:
+    matchLabels:
+      app: critical-service

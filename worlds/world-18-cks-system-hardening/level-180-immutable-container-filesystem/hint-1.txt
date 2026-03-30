@@ -1,0 +1,1 @@
+Enabling readOnlyRootFilesystem breaks nginx. What directories does nginx need to write to?

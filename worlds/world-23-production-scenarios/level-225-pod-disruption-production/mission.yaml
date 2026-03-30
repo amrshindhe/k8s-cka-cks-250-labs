@@ -1,0 +1,12 @@
+name: "Node Drain Blocks Due to PDB"
+description: "Node drain fails because PDB prevents last pod from being evicted"
+objective: "Temporarily adjust PDB or use force-drain for maintenance"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - PDB
+  - node-drain
+  - maintenance
+  - disruption
+  - production

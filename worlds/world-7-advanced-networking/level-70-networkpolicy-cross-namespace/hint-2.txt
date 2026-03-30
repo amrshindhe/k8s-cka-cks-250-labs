@@ -1,0 +1,1 @@
+Check `kubectl get networkpolicy -n k8squest -o yaml`. The policy currently allows `podSelector: {}` — but what namespace does that select from? How do you allow pods from a *different* namespace?

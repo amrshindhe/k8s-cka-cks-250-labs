@@ -1,0 +1,1 @@
+cosign --version && cosign verify nginx:1.25.3

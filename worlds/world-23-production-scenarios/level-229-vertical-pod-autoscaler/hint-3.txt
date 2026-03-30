@@ -1,0 +1,1 @@
+Create VerticalPodAutoscaler with updateMode: Auto to automatically adjust memory

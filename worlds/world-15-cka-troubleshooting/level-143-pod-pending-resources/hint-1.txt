@@ -1,0 +1,1 @@
+Pod is Pending. Check the node capacity vs pod resource requests.

@@ -1,0 +1,1 @@
+mTLS authenticates services but doesn't control which services can talk to which.

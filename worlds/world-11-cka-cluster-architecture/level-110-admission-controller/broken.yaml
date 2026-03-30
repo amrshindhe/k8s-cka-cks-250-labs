@@ -1,0 +1,6 @@
+# kube-apiserver manifest (missing LimitRanger):
+# /etc/kubernetes/manifests/kube-apiserver.yaml
+#
+# - --enable-admission-plugins=NodeRestriction
+#
+# LimitRanger is NOT in the list, so default limits aren't applied

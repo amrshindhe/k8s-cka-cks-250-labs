@@ -1,0 +1,1 @@
+Run `kubectl get endpoints mysql-headless -n k8squest`. Are there any endpoints listed? Then compare the service selector with the pod labels: `kubectl get pod -n k8squest -l app=mysql`.

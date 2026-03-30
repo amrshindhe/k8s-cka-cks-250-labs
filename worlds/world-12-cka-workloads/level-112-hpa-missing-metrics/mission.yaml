@@ -1,0 +1,11 @@
+name: "HPA Shows Unknown Metrics"
+description: "HPA cannot scale because metrics-server is not installed"
+objective: "Install metrics-server so HPA can read CPU/memory metrics"
+xp: 270
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - HPA
+  - metrics-server
+  - autoscaling
+  - resource-metrics

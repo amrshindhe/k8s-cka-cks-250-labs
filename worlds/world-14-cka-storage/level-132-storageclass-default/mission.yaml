@@ -1,0 +1,11 @@
+name: "PVC Binds to Wrong StorageClass"
+description: "Multiple default StorageClasses exist, causing unpredictable PVC binding"
+objective: "Remove the default annotation from one StorageClass - only one should be default"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - StorageClass
+  - default-storageclass
+  - annotations
+  - PVC

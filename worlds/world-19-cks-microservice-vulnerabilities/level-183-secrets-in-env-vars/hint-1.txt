@@ -1,0 +1,1 @@
+Deployment YAML has plaintext passwords. How do you reference secrets securely?

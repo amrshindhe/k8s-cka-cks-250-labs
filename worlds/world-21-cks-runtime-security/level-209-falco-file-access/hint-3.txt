@@ -1,0 +1,1 @@
+Add rule checking fd.name for sensitive files in falco_rules.local.yaml

@@ -1,0 +1,12 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-crash
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    command: ["echo", "starting..."]
+    # Exits immediately - container loops crashing

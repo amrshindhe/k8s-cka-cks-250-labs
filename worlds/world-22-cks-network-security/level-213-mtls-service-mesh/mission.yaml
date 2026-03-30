@@ -1,0 +1,12 @@
+name: "Service Traffic Visible to Network Attacker"
+description: "Pod-to-pod traffic is unencrypted, susceptible to eavesdropping"
+objective: "Enable strict mTLS via Istio PeerAuthentication"
+xp: 300
+difficulty: expert
+expected_time: 20m
+concepts:
+  - mTLS
+  - Istio
+  - PeerAuthentication
+  - CKS
+  - encryption

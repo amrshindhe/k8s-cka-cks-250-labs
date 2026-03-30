@@ -1,0 +1,1 @@
+Configure ImagePolicyWebhook admission plugin with a webhook server that validates images

@@ -1,0 +1,1 @@
+kubectl auth can-i list configmaps --as=system:serviceaccount:k8squest:config-reader-sa -n k8squest

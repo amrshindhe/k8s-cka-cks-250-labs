@@ -1,0 +1,1 @@
+Right-size: change CPU from 2000m to 50m and memory from 4Gi to 64Mi based on actual usage

@@ -1,0 +1,8 @@
+# Node node01 is NotReady
+# kubectl get nodes shows:
+# NAME      STATUS     ROLES    AGE   VERSION
+# master    Ready      master   10d   v1.28.0
+# node01    NotReady   <none>   10d   v1.28.0
+#
+# SSH to node01 and check kubelet status:
+# systemctl status kubelet  -> shows inactive/dead

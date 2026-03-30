@@ -1,0 +1,1 @@
+Node shows NotReady. SSH to the node and check what service manages container scheduling.

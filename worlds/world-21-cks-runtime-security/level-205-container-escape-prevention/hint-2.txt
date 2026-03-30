@@ -1,0 +1,1 @@
+kubectl get pod dangerous-pod -n k8squest -o yaml | grep -A5 volumes

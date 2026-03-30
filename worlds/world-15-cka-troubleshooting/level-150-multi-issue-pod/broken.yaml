@@ -1,0 +1,15 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: complex-app
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:nonexistent
+    env: []
+    resources:
+      requests:
+        cpu: "50"
+        memory: "200Gi"

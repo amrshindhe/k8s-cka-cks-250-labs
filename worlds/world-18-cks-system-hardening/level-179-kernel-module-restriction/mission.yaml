@@ -1,0 +1,12 @@
+name: "Container Can Load Kernel Modules"
+description: "Container has CAP_SYS_MODULE capability allowing kernel module loading"
+objective: "Remove CAP_SYS_MODULE and any capabilities that allow kernel modification"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - capabilities
+  - kernel-modules
+  - CKS
+  - CAP_SYS_MODULE
+  - hardening

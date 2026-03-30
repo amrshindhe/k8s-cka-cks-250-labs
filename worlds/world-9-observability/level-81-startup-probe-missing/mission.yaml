@@ -1,0 +1,10 @@
+name: "Slow App Killed Before Ready"
+description: "Liveness probe kills slow-starting app before startup completes — no startupProbe defined"
+objective: "Add startupProbe to give the application enough time to initialize"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - startupProbe
+  - livenessProbe
+  - slow-start

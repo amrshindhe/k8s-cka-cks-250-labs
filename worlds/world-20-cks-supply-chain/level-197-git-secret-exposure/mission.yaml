@@ -1,0 +1,12 @@
+name: "Secrets Committed to Git Repository"
+description: "Application secrets found in Git history even after deletion from current code"
+objective: "Rotate all exposed secrets and implement secret scanning"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - git-secrets
+  - secret-scanning
+  - CKS
+  - supply-chain
+  - rotation

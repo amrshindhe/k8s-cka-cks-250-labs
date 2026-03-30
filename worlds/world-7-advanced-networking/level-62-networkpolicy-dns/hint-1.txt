@@ -1,0 +1,1 @@
+Pods in your namespace can't resolve any service names. DNS lookups are failing.

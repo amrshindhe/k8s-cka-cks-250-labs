@@ -1,0 +1,1 @@
+Add 'list' and 'watch' to the verbs array: ["get", "list", "watch"]

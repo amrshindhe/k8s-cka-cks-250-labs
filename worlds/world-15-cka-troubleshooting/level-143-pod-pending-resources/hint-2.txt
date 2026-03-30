@@ -1,0 +1,1 @@
+kubectl describe pod heavy-pod -n k8squest | grep -A5 Events

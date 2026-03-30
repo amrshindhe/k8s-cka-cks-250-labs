@@ -1,0 +1,7 @@
+# No encryption config in kube-apiserver:
+# kubectl get pod kube-apiserver-controlplane -n kube-system -o yaml | grep encryption
+# (no output - encryption not configured)
+#
+# Secrets are base64-encoded in etcd, not encrypted:
+# etcdctl get /registry/secrets/default/my-secret
+# Shows plaintext secret data!

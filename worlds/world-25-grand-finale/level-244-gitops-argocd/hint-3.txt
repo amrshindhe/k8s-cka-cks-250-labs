@@ -1,0 +1,1 @@
+Create ArgoCD Application with automated sync, prune, and selfHeal enabled

@@ -1,0 +1,1 @@
+kubectl logs two-container-pod -c nginx -n k8squest vs -c sidecar

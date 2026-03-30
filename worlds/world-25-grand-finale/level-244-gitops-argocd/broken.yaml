@@ -1,0 +1,4 @@
+---
+# Manual deployment workflow (no GitOps):
+# kubectl apply -f manifests/
+# No history, no automated sync, no drift detection

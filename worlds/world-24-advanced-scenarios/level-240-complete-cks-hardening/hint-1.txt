@@ -1,0 +1,1 @@
+This is the CKS exam simulation. Where do you start when hardening a cluster?

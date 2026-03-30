@@ -1,0 +1,1 @@
+kubectl exec into a pod generates no Falco alert. Check falco_rules.local.yaml

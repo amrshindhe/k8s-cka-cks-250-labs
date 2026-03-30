@@ -1,0 +1,18 @@
+---
+# Create registry credentials secret
+# kubectl create secret docker-registry registry-creds \
+#   --docker-server=internal-registry:5000 \
+#   --docker-username=registry-user \
+#   --docker-password=securepassword \
+#   -n k8squest
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  imagePullSecrets:
+  - name: registry-creds
+  containers:
+  - name: app
+    image: internal-registry:5000/myapp:1.0

@@ -1,0 +1,1 @@
+Your pods show Running but the READY column shows 0/1. No traffic is reaching the pods.

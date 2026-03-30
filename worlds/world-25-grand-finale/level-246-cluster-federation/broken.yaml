@@ -1,0 +1,5 @@
+---
+# Single cluster deployment:
+# All workloads in one cluster
+# Single point of failure
+# No geo-distribution

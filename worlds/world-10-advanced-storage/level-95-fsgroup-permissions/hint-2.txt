@@ -1,0 +1,1 @@
+kubectl get pod writer-pod -n k8squest -o jsonpath='{.spec.securityContext}'

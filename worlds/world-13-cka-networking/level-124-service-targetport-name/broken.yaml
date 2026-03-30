@@ -1,0 +1,27 @@
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api-svc
+  namespace: k8squest
+spec:
+  selector:
+    app: api
+  ports:
+  - port: 80
+    targetPort: http-api
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: api-pod
+  namespace: k8squest
+  labels:
+    app: api
+spec:
+  containers:
+  - name: api
+    image: nginx:1.25
+    ports:
+    - name: http
+      containerPort: 8080

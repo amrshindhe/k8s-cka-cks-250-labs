@@ -1,0 +1,10 @@
+name: "Liveness Probe Wrong HTTP Path"
+description: "Liveness probe checks /healthz-wrong, app only exposes /health — pod restarts repeatedly"
+objective: "Fix the liveness probe HTTP path to match the app's actual health endpoint"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - livenessProbe
+  - httpGet
+  - health-check

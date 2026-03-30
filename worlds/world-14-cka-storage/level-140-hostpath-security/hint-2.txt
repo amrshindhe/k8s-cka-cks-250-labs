@@ -1,0 +1,1 @@
+kubectl get pod log-reader -n k8squest -o yaml | grep hostPath

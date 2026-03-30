@@ -1,0 +1,1 @@
+Your deployment pods are all Pending. Nothing appears wrong with the image or resource requests.

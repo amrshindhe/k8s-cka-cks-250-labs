@@ -1,0 +1,1 @@
+kubectl exec -n k8squest deploy/web-app -- curl -s https://example.com

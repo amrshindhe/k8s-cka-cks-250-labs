@@ -1,0 +1,12 @@
+name: "Application Logs Written to Container Filesystem"
+description: "App writes logs to container filesystem instead of stdout/stderr"
+objective: "Configure app to write to stdout/stderr so logs work with readOnlyRootFilesystem"
+xp: 270
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - readOnlyRootFilesystem
+  - logging
+  - stdout
+  - CKS
+  - 12-factor

@@ -1,0 +1,1 @@
+Your egress NetworkPolicy blocks all traffic except port 8080. DNS resolution uses port 53 (UDP and TCP) to reach CoreDNS. Add an egress rule allowing port 53 UDP and TCP. Without this, service names can't resolve to IPs.

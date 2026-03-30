@@ -1,0 +1,7 @@
+The control-plane node has a taint `node-role.kubernetes.io/control-plane:NoSchedule`. Add a toleration to the DaemonSet spec:
+```yaml
+tolerationsations:
+- key: node-role.kubernetes.io/control-plane
+  operator: Exists
+  effect: NoSchedule
+```

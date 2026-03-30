@@ -1,0 +1,12 @@
+name: "Application Deployed Manually Without GitOps"
+description: "Deployments are done manually with kubectl, no audit trail or rollback capability"
+objective: "Set up ArgoCD application syncing from Git repository"
+xp: 320
+difficulty: advanced
+expected_time: 25m
+concepts:
+  - GitOps
+  - ArgoCD
+  - CD
+  - declarative
+  - automation

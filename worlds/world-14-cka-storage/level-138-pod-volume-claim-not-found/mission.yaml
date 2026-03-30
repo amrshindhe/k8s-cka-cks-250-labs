@@ -1,0 +1,11 @@
+name: "Pod Fails to Start Volume Not Found"
+description: "Pod references a PVC that doesn't exist in the same namespace"
+objective: "Create the missing PVC or fix the pod to reference an existing PVC"
+xp: 250
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Pod
+  - PVC
+  - volume
+  - not-found

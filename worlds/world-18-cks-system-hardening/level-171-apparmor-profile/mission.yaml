@@ -1,0 +1,12 @@
+name: "Container Missing AppArmor Profile"
+description: "Container runs without AppArmor confinement, allowing broad syscall access"
+objective: "Apply the runtime/default AppArmor profile to the container"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - AppArmor
+  - CKS
+  - security
+  - annotation
+  - profile

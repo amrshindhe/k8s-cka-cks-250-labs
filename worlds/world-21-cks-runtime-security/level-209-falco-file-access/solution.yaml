@@ -1,0 +1,17 @@
+# Add to /etc/falco/falco_rules.local.yaml:
+- rule: Read Sensitive File Untrusted
+  desc: Detect read of sensitive files by non-privileged programs
+  condition: >
+    open_read and
+    container and
+    (fd.name = /etc/shadow or
+     fd.name = /etc/passwd or
+     fd.name = /etc/kubernetes/pki/ca.key or
+     fd.name startswith /root/.ssh)
+    and not proc.name in (trusted_procs)
+  output: >
+    Sensitive file read
+    (user=%user.name command=%proc.cmdline
+     file=%fd.name container=%container.name)
+  priority: WARNING
+  tags: [filesystem, CKS]

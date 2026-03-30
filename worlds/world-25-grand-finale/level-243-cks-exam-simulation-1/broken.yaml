@@ -1,0 +1,17 @@
+---
+# Task 1: Pod with privileged container - fix it
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:latest
+    securityContext:
+      privileged: true
+---
+# Task 2: SA has cluster-admin - fix it
+# Task 3: Namespace missing PSA label - fix it
+# Task 4: Container can make any syscall - fix it

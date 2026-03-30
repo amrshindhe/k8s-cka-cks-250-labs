@@ -1,0 +1,11 @@
+---
+# Istio is installed but mTLS is in PERMISSIVE mode:
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: k8squest
+spec:
+  mtls:
+    mode: PERMISSIVE
+# PERMISSIVE allows both mTLS and plaintext - not secure!

@@ -1,0 +1,12 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: web-frontend
+  namespace: k8squest
+spec:
+  # automountServiceAccountToken not disabled
+  # Pod mounts default SA token unnecessarily
+  containers:
+  - name: web
+    image: nginx:1.25

@@ -1,0 +1,11 @@
+name: "StatefulSet PVC Deleted with Pod"
+description: "StatefulSet was deleted with --cascade=background, orphaning PVCs with important data"
+objective: "Verify PVCs are retained and re-attach them by recreating the StatefulSet"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - StatefulSet
+  - PVC
+  - data-retention
+  - cascade-delete

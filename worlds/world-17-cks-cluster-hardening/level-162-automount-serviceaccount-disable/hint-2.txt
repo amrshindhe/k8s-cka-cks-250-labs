@@ -1,0 +1,1 @@
+kubectl exec web-frontend -n k8squest -- ls /var/run/secrets/kubernetes.io/

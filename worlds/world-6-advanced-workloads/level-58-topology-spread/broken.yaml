@@ -1,0 +1,31 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ha-app
+  namespace: k8squest
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: ha-app
+  template:
+    metadata:
+      labels:
+        app: ha-app
+    spec:
+      topologySpreadConstraints:
+      - maxSkew: 1
+        topologyKey: kubernetes.io/hostname
+        whenUnsatisfiable: DoNotSchedule  # ❌ Blocks scheduling if spread impossible
+        labelSelector:
+          matchLabels:
+            app: ha-app
+        minDomains: 5   # ❌ Requires 5 nodes but cluster has fewer
+      containers:
+      - name: app
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: "50m"
+            memory: "64Mi"

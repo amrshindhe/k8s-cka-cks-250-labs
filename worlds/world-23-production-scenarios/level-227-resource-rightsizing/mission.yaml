@@ -1,0 +1,12 @@
+name: "Pods Have Incorrect Resource Allocation"
+description: "Pods request too much memory causing waste, or too little causing OOM kills"
+objective: "Use VPA recommendations or metrics to right-size resource requests"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - resources
+  - VPA
+  - right-sizing
+  - efficiency
+  - production

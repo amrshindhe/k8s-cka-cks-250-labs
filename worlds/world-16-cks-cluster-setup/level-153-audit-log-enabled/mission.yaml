@@ -1,0 +1,11 @@
+name: "No Audit Logs for API Server"
+description: "Audit logging is not configured, missing security compliance requirement"
+objective: "Configure audit policy and enable audit logging in kube-apiserver"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - audit-logging
+  - compliance
+  - CKS
+  - API-server

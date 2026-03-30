@@ -1,0 +1,32 @@
+# Complete supply chain security checklist:
+# 1. Image scanning: trivy image myapp:v1.0
+# 2. Image signing: cosign sign --key cosign.key myapp:v1.0
+# 3. SBOM generation: syft myapp:v1.0 -o spdx-json > sbom.json
+# 4. Registry policy (Kyverno):
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: supply-chain-policy
+spec:
+  validationFailureAction: Enforce
+  rules:
+  - name: no-latest
+    match:
+      resources:
+        kinds: [Pod]
+    validate:
+      message: "Image tag must not be latest"
+      pattern:
+        spec:
+          containers:
+          - image: "!*:latest"
+  - name: trusted-registry
+    match:
+      resources:
+        kinds: [Pod]
+    validate:
+      message: "Images from trusted registries only"
+      pattern:
+        spec:
+          containers:
+          - image: "registry.company.com/*"

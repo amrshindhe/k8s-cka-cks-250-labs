@@ -1,0 +1,1 @@
+kubectl logs app-crash -n k8squest --previous

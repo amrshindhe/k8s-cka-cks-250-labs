@@ -1,0 +1,25 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: dangerous-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: ubuntu:22.04
+    command: ["sleep", "3600"]
+    volumeMounts:
+    - name: proc
+      mountPath: /host-proc
+    - name: sys
+      mountPath: /host-sys
+    securityContext:
+      privileged: true
+  volumes:
+  - name: proc
+    hostPath:
+      path: /proc
+  - name: sys
+    hostPath:
+      path: /sys

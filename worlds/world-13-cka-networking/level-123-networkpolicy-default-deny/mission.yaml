@@ -1,0 +1,11 @@
+name: "Pod Blocked After Default-Deny Policy"
+description: "Default-deny NetworkPolicy blocks all traffic but no allow rules were added for required communication"
+objective: "Add a NetworkPolicy that allows traffic to the web pods on port 80"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - NetworkPolicy
+  - default-deny
+  - allow-rules
+  - zero-trust

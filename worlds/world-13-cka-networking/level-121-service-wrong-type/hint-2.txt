@@ -1,0 +1,1 @@
+kubectl get svc web-service -n k8squest && kubectl describe svc web-service -n k8squest

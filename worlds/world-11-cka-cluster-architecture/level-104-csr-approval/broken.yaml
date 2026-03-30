@@ -1,0 +1,11 @@
+# This represents a CSR that needs to be approved
+# Run: kubectl certificate approve dev-user-csr
+apiVersion: certificates.k8s.io/v1
+kind: CertificateSigningRequest
+metadata:
+  name: dev-user-csr
+spec:
+  request: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURSBSRVFVRVNULS0tLS0=
+  signerName: kubernetes.io/kube-apiserver-client
+  usages:
+  - client auth

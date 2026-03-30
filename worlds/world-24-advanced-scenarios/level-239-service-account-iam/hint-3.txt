@@ -1,0 +1,1 @@
+Annotate SA with eks.amazonaws.com/role-arn or iam.gke.io/service-account

@@ -1,0 +1,11 @@
+# Brand new cluster - unsecured:
+# - Anonymous auth enabled
+# - No audit logging
+# - No etcd encryption
+# - No NetworkPolicies
+# - No PSA
+# - Privileged pods allowed
+# - Latest image tags in use
+# - No RBAC least-privilege
+# - No Falco
+# - No seccomp profiles

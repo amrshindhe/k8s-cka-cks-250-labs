@@ -1,0 +1,11 @@
+name: "PVC Pending in Multi-Zone Cluster"
+description: "PVC stays Pending because StorageClass uses Immediate binding but pods need specific zone"
+objective: "Change volumeBindingMode to WaitForFirstConsumer"
+xp: 230
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - StorageClass
+  - volumeBindingMode
+  - topology
+  - scheduling

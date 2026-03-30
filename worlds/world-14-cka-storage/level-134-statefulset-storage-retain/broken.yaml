@@ -1,0 +1,6 @@
+# StatefulSet was deleted, PVCs remain orphaned
+# kubectl delete statefulset db --cascade=foreground would delete PVCs too
+# kubectl delete statefulset db (default) orphans PVCs safely
+#
+# To re-attach data, recreate the StatefulSet with same name and VCT spec
+# The PVCs named data-db-0, data-db-1 etc. will automatically re-bind

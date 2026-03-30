@@ -1,0 +1,1 @@
+Create AuthorizationPolicy allowing only backend-sa ServiceAccount to reach database on port 5432

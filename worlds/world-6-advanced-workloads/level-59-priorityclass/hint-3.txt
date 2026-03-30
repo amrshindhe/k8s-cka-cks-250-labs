@@ -1,0 +1,1 @@
+The PriorityClass `high-priority` doesn't exist yet. Create it first: `kubectl apply` a `PriorityClass` resource with `value: 1000` and `name: high-priority`. Then recreate or patch the pod.

@@ -1,0 +1,11 @@
+name: "Application Needs Custom Kubernetes Resource"
+description: "Team wants to define their own resource type for managing app configs"
+objective: "Create a CRD and custom resource instance"
+xp: 300
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - CRD
+  - CustomResourceDefinition
+  - custom-resources
+  - extend-kubernetes

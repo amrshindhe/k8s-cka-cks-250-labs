@@ -1,0 +1,1 @@
+kubectl get svc -n k8squest && kubectl get ingress -n k8squest -o yaml | grep name

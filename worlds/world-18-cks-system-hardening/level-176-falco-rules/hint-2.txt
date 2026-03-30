@@ -1,0 +1,1 @@
+cat /etc/falco/falco_rules.yaml | grep shell

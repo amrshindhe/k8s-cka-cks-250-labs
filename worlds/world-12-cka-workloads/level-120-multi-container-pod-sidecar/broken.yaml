@@ -1,0 +1,14 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-with-sidecar
+  namespace: k8squest
+spec:
+  shareProcessNamespace: false
+  containers:
+  - name: app
+    image: nginx:1.25
+  - name: debugger
+    image: busybox:1.36
+    command: ["sh", "-c", "while true; do ps aux; sleep 10; done"]

@@ -1,0 +1,28 @@
+# Immediate steps:
+# 1. Rotate ALL exposed secrets immediately
+# 2. Clean git history (git-filter-repo or BFG Repo Cleaner)
+# 3. Force push cleaned history
+# 4. Invalidate old tokens/passwords at the source
+#
+# Prevention tools:
+# - pre-commit hooks: git-secrets, detect-secrets, gitleaks
+# - GitHub Secret Scanning
+# - Vault/External Secrets Operator for secret management
+#
+# Kubernetes solution:
+# Use External Secrets Operator instead of committing secrets:
+apiVersion: external-secrets.io/v1beta1
+kind: SecretStore
+metadata:
+  name: vault-backend
+  namespace: k8squest
+spec:
+  provider:
+    vault:
+      server: http://vault.vault:8200
+      path: secret
+      version: v2
+      auth:
+        kubernetes:
+          mountPath: kubernetes
+          role: k8squest-role

@@ -1,0 +1,1 @@
+Pod is stuck in Init state. Check what the init container is trying to do.

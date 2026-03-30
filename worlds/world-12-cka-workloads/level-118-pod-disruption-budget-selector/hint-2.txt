@@ -1,0 +1,1 @@
+kubectl get pdb api-pdb -n k8squest -o yaml && kubectl get pods -n k8squest --show-labels

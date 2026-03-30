@@ -1,0 +1,1 @@
+Set shareProcessNamespace: true in the pod spec

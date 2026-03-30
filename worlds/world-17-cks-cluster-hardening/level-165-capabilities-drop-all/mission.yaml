@@ -1,0 +1,12 @@
+name: "Container Has Unnecessary Linux Capabilities"
+description: "Container runs with default capabilities, many of which are not needed"
+objective: "Drop all capabilities and add back only what's needed"
+xp: 280
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - capabilities
+  - securityContext
+  - CKS
+  - hardening
+  - linux

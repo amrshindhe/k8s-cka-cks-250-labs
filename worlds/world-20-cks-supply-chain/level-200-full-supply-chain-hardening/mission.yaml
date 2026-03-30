@@ -1,0 +1,13 @@
+name: "Production Cluster Needs Complete Supply Chain Security"
+description: "Multiple supply chain security measures are missing from production environment"
+objective: "Implement all key supply chain security measures"
+xp: 350
+difficulty: expert
+expected_time: 30m
+concepts:
+  - supply-chain
+  - CKS
+  - image-signing
+  - scanning
+  - SBOM
+  - policy

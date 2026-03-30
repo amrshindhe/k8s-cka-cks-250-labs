@@ -1,0 +1,10 @@
+name: "Deployment Fails — Missing ConfigMap"
+description: "Deployment uses envFrom to load ConfigMap that doesn't exist"
+objective: "Create the missing ConfigMap with required configuration data"
+xp: 150
+difficulty: beginner
+expected_time: 10m
+concepts:
+  - ConfigMap
+  - envFrom
+  - environment-variables

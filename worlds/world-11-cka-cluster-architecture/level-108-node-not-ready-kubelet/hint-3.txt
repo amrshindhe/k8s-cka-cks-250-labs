@@ -1,0 +1,1 @@
+Run: ssh node01 'systemctl start kubelet && systemctl enable kubelet'

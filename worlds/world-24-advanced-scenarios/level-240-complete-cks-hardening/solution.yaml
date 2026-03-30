@@ -1,0 +1,22 @@
+# CKS Hardening Checklist Applied:
+# 1. kube-apiserver:
+#    --anonymous-auth=false
+#    --audit-log-path=/var/log/audit/audit.log
+#    --audit-policy-file=/etc/kubernetes/audit-policy.yaml
+#    --encryption-provider-config=/etc/kubernetes/enc/enc.yaml
+#    --enable-admission-plugins=...,NodeRestriction
+#
+# 2. All namespaces:
+#    pod-security.kubernetes.io/enforce: restricted
+#
+# 3. NetworkPolicies: default-deny + explicit allows
+#
+# 4. Falco with shell/exec rules
+#
+# 5. All pods: seccomp + non-root + read-only FS + drop ALL caps
+#
+# 6. RBAC: remove wildcards, remove cluster-admin from apps
+#
+# 7. Image pinning: SHA256 digests
+#
+# 8. etcd: encryption + backup

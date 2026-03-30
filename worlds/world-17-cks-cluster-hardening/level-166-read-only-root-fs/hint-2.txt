@@ -1,0 +1,1 @@
+kubectl get pod secure-app -n k8squest -o yaml | grep readOnly

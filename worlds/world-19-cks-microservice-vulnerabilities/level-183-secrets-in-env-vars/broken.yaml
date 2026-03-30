@@ -1,0 +1,24 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - name: backend
+        image: nginx:1.25
+        env:
+        - name: DB_PASSWORD
+          value: "SuperSecret123!"
+        - name: API_KEY
+          value: "sk-prod-key-abcdef123456"

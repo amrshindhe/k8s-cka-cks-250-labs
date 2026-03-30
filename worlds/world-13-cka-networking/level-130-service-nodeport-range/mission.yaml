@@ -1,0 +1,11 @@
+name: "NodePort Out of Valid Range"
+description: "NodePort value is below the valid range (30000-32767)"
+objective: "Change nodePort to a value within valid range"
+xp: 240
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Service
+  - NodePort
+  - port-range
+  - validation

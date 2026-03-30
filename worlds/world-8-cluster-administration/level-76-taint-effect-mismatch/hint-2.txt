@@ -1,0 +1,1 @@
+Run `kubectl describe node <node-name>` and look at the Taints section. What effect does the taint have? Then check your pod's tolerations with `kubectl describe pod tolerant-pod -n k8squest`.

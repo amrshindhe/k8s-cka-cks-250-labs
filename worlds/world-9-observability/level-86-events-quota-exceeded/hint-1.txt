@@ -1,0 +1,1 @@
+Your deployment shows 5 desired replicas but only 2 pods exist. The deployment seems healthy — no errors visible.

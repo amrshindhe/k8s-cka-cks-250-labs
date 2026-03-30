@@ -1,0 +1,37 @@
+---
+# ✅ Create the ConfigMap first
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: k8squest
+data:
+  APP_ENV: "production"
+  LOG_LEVEL: "info"
+  MAX_CONNECTIONS: "100"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: config-app
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: config-app
+  template:
+    metadata:
+      labels:
+        app: config-app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25
+        envFrom:
+        - configMapRef:
+            name: app-config   # ✅ ConfigMap now exists
+        resources:
+          requests:
+            cpu: "50m"
+            memory: "64Mi"

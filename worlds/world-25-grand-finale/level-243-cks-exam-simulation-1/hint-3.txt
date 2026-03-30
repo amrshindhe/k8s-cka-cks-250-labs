@@ -1,0 +1,1 @@
+Complete: pod hardening + remove cluster-admin + add PSA label + add seccomp

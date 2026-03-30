@@ -1,0 +1,41 @@
+# Full Istio setup:
+#
+# 1. Install: istioctl install --set profile=default
+# 2. Enable injection: kubectl label namespace k8squest istio-injection=enabled
+#
+# 3. mTLS Strict:
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: k8squest
+spec:
+  mtls:
+    mode: STRICT
+---
+# 4. Traffic management (canary):
+apiVersion: networking.istio.io/v1alpha3
+kind: VirtualService
+metadata:
+  name: api-vs
+  namespace: k8squest
+spec:
+  hosts: [api-svc]
+  http:
+  - match:
+    - headers:
+        canary:
+          exact: "true"
+    route:
+    - destination:
+        host: api-svc
+        subset: v2
+  - route:
+    - destination:
+        host: api-svc
+        subset: v1
+      weight: 90
+    - destination:
+        host: api-svc
+        subset: v2
+      weight: 10

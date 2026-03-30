@@ -1,0 +1,1 @@
+Two teams in one namespace cause conflicts. What's the Kubernetes multi-tenancy pattern?

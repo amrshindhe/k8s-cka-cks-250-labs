@@ -1,0 +1,1 @@
+kubectl get authorizationpolicy -n k8squest

@@ -1,0 +1,1 @@
+kubectl exec app-pod -n k8squest -- id shows uid=0(root). How do you change this?

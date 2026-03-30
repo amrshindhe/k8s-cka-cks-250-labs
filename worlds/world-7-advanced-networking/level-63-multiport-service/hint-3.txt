@@ -1,0 +1,1 @@
+When a Service defines more than one port, each port MUST have a unique `name` field. Add `name: http` to the port 80 entry and `name: https` to the port 443 entry.

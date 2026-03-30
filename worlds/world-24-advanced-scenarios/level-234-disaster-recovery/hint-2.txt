@@ -1,0 +1,1 @@
+ls /backup/ && etcdctl snapshot status /backup/etcd-snapshot-2024.db

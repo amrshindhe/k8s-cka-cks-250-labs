@@ -1,0 +1,12 @@
+name: "Untrusted Images Can Be Deployed"
+description: "No image policy enforcement, any image from any registry can be deployed"
+objective: "Configure ImagePolicyWebhook to validate images before deployment"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - ImagePolicyWebhook
+  - admission
+  - CKS
+  - image-security
+  - registry

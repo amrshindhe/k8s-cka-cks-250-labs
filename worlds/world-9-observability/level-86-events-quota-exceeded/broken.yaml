@@ -1,0 +1,32 @@
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: pod-quota
+  namespace: k8squest
+spec:
+  hard:
+    pods: "2"   # ❌ Only allows 2 pods total
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scaled-app
+  namespace: k8squest
+spec:
+  replicas: 5   # ❌ Wants 5 pods but quota is only 2
+  selector:
+    matchLabels:
+      app: scaled-app
+  template:
+    metadata:
+      labels:
+        app: scaled-app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: "10m"
+            memory: "16Mi"

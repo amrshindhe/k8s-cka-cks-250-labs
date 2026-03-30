@@ -1,0 +1,1 @@
+Add namespaceSelector with kubernetes.io/metadata.name: monitoring alongside podSelector

@@ -1,0 +1,1 @@
+Service account can read nodes in k8squest namespace but not cluster-wide. Why?

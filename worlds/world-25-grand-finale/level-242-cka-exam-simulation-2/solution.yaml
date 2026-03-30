@@ -1,0 +1,35 @@
+---
+# Fix 1: Correct image typo
+apiVersion: v1
+kind: Pod
+metadata:
+  name: broken-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+---
+# Fix 2: Correct service selector
+apiVersion: v1
+kind: Service
+metadata:
+  name: broken-svc
+  namespace: k8squest
+spec:
+  selector:
+    app: working-app
+  ports:
+  - port: 80
+    targetPort: 80
+---
+# Fix 3: Correct resource name (plural)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: broken-role
+  namespace: k8squest
+rules:
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list"],

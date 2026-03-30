@@ -1,0 +1,1 @@
+kubectl describe pod app-pod -n k8squest | grep -A5 Mounts

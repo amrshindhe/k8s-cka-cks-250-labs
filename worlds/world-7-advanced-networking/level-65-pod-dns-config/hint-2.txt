@@ -1,0 +1,1 @@
+Run `kubectl exec custom-dns-pod -n k8squest -- cat /etc/resolv.conf` to see the DNS configuration inside the pod. What nameserver is it using?

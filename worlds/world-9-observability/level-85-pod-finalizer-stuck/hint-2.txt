@@ -1,0 +1,1 @@
+Run `kubectl get pod stuck-pod -n k8squest -o yaml | grep -A5 finalizers`. Kubernetes won't delete a pod until all finalizers are removed. Who is supposed to remove this finalizer?

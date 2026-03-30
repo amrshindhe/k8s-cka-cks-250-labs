@@ -1,0 +1,6 @@
+# Cluster uses Flannel as CNI:
+# kubectl get pods -n kube-system | grep flannel
+#
+# NetworkPolicies are created but silently ignored!
+# kubectl apply -f deny-all.yaml  (no effect)
+# kubectl exec pod -- curl backend  (still works)

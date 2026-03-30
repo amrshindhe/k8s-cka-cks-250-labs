@@ -1,0 +1,12 @@
+name: "kubectl exec Not Detected by Falco"
+description: "Falco missing rule to detect kubectl exec into pods"
+objective: "Add Falco rule to detect and alert on kubectl exec"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - Falco
+  - kubectl-exec
+  - rule
+  - CKS
+  - detection

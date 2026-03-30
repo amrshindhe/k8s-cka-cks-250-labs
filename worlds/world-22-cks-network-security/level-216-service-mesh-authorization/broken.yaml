@@ -1,0 +1,4 @@
+---
+# Istio mTLS is STRICT but no AuthorizationPolicies:
+# Any authenticated service can call database directly
+# AuthorizationPolicy is missing!

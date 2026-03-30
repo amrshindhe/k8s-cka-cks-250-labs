@@ -1,0 +1,1 @@
+PSP is removed in K8s 1.25. What replaces it?

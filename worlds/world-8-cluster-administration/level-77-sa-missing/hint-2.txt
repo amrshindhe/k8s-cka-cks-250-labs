@@ -1,0 +1,1 @@
+Try applying the pod YAML and read the error message carefully. Then run `kubectl get serviceaccount -n k8squest` to see which service accounts exist.

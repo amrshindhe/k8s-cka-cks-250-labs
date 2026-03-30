@@ -1,0 +1,1 @@
+Run `kubectl get ingress my-ingress -n k8squest` and check the ADDRESS column (empty = not picked up). Then run `kubectl get ingressclass` to see which ingress classes actually exist.

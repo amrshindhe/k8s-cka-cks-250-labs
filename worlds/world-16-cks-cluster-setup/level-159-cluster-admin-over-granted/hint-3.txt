@@ -1,0 +1,1 @@
+Delete the cluster-admin binding and create a minimal Role with only needed permissions

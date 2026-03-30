@@ -1,0 +1,1 @@
+Run `kubectl describe pod custom-scheduled-pod -n k8squest`. Look at the `Scheduler` field and the Events. If no scheduler picks it up, the pod will wait forever.

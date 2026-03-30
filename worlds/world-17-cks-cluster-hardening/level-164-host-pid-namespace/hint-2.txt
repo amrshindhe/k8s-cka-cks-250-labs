@@ -1,0 +1,1 @@
+kubectl get pod monitor-pod -n k8squest -o yaml | grep hostPID

@@ -1,0 +1,1 @@
+kubectl exec app-pod -n k8squest -- nginx -t 2>&1  # Check nginx config for write paths

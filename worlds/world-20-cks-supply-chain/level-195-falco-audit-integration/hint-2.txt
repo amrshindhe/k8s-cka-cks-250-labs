@@ -1,0 +1,1 @@
+cat /etc/falco/falco.yaml | grep -A5 webserver

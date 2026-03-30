@@ -1,0 +1,11 @@
+name: "Pod Pending — NodeSelector Label Missing"
+description: "Pod requires disktype=ssd label but no nodes are labeled — pod stays Pending"
+objective: "Remove the nodeSelector or label a node appropriately"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - nodeSelector
+  - pending
+  - scheduling
+  - node-labels

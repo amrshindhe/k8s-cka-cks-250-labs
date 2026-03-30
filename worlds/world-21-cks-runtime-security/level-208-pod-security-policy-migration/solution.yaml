@@ -1,0 +1,11 @@
+---
+# New Pod Security Admission (K8s 1.23+, default 1.25+):
+# Add labels to namespace instead of PSP:
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: production
+  labels:
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/audit: restricted
+    pod-security.kubernetes.io/warn: restricted

@@ -1,0 +1,12 @@
+name: "Pod Can't Resolve DNS After Egress Policy"
+description: "Egress NetworkPolicy blocks DNS traffic to kube-dns on port 53"
+objective: "Add egress rule to allow DNS traffic (UDP/TCP port 53) to kube-dns"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - NetworkPolicy
+  - egress
+  - DNS
+  - CoreDNS
+  - port-53

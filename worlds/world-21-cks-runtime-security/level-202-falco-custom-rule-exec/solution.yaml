@@ -1,0 +1,16 @@
+# Add to /etc/falco/falco_rules.local.yaml:
+- rule: Terminal Shell in Container
+  desc: A terminal shell was opened in a container
+  condition: >
+    evt.type = execve and evt.dir=< and
+    container.id != host and
+    (proc.name = bash or proc.name = sh or
+     proc.name = dash or proc.name = zsh or
+     proc.name = ksh or proc.name = tcsh)
+  output: >
+    Terminal shell in container
+    (user=%user.name container=%container.name
+    image=%container.image.repository shell=%proc.name
+    parent=%proc.pname cmdline=%proc.cmdline)
+  priority: NOTICE
+  tags: [container, shell, CKS]

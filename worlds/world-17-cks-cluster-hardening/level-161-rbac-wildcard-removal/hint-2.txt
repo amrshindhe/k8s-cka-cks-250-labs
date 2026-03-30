@@ -1,0 +1,1 @@
+kubectl get role overpermissive-role -n k8squest -o yaml

@@ -1,0 +1,12 @@
+name: "Kubelet Can Modify Any Node Object"
+description: "NodeRestriction admission plugin is not enabled, allowing kubelet to modify other nodes"
+objective: "Enable the NodeRestriction admission plugin in kube-apiserver"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - NodeRestriction
+  - admission-controller
+  - CKS
+  - kubelet
+  - security

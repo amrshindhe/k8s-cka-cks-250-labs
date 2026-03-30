@@ -1,0 +1,13 @@
+# Create TLS secret first:
+# kubectl create secret tls tls-secret \
+#   --cert=tls.crt --key=tls.key -n k8squest
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: tls-secret
+  namespace: k8squest
+type: kubernetes.io/tls
+data:
+  tls.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0t
+  tls.key: LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0t

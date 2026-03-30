@@ -1,0 +1,1 @@
+kubectl get pdb -n k8squest && kubectl describe pdb critical-pdb -n k8squest

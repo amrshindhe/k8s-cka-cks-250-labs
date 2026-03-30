@@ -1,0 +1,11 @@
+name: "Job Fails Immediately — No Retries"
+description: "Job has backoffLimit: 0 so first failure permanently marks it as failed"
+objective: "Fix backoffLimit to allow retries AND fix the underlying container command"
+xp: 200
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Job
+  - backoffLimit
+  - restartPolicy
+  - debugging

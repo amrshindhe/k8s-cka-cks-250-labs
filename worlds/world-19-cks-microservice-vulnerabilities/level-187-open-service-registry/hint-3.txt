@@ -1,0 +1,1 @@
+Create docker-registry secret and add imagePullSecrets to pod spec

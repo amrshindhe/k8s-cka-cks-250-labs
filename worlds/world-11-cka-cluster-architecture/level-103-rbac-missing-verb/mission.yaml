@@ -1,0 +1,11 @@
+name: "Service Account Cannot List Pods"
+description: "Role has get permission for pods but missing list verb needed for kubectl get pods"
+objective: "Add 'list' and 'watch' verbs to the Role"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - RBAC
+  - Role
+  - ServiceAccount
+  - verbs

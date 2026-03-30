@@ -1,0 +1,1 @@
+Node drain succeeds even with PDB configured. The PDB shows 0 expectedPods.

@@ -1,0 +1,12 @@
+name: "HPA Scales Down Too Aggressively"
+description: "HPA scales down replicas too quickly during brief traffic lulls causing latency spikes"
+objective: "Configure HPA scale-down stabilization window"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - HPA
+  - scale-down
+  - stabilization
+  - behavior
+  - production

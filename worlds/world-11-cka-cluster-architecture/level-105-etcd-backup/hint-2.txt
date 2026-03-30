@@ -1,0 +1,1 @@
+Check what certs etcd uses: kubectl describe pod -n kube-system etcd-controlplane

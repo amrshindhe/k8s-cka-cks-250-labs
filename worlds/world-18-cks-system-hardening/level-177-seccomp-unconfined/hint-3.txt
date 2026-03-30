@@ -1,0 +1,1 @@
+Change seccompProfile.type from Unconfined to RuntimeDefault

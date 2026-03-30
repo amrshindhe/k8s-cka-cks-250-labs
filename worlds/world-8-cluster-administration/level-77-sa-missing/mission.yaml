@@ -1,0 +1,10 @@
+name: "Pod ServiceAccount Not Found"
+description: "Pod references a ServiceAccount that doesn't exist in the namespace"
+objective: "Create the missing ServiceAccount so the pod can start"
+xp: 150
+difficulty: beginner
+expected_time: 8m
+concepts:
+  - ServiceAccount
+  - RBAC
+  - pod-identity

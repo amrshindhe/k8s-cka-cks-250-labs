@@ -1,0 +1,1 @@
+Frontend pods can directly query the database, bypassing the backend API.

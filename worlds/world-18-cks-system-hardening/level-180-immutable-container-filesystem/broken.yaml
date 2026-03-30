@@ -1,0 +1,14 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    # App writes logs to /var/log/app.log
+    # readOnlyRootFilesystem would break this
+    securityContext:
+      readOnlyRootFilesystem: false

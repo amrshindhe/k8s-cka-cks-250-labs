@@ -1,0 +1,1 @@
+SSH is open to the internet on worker nodes. What are the attack vectors?

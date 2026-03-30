@@ -1,0 +1,1 @@
+kubectl drain is stuck. PDB shows 0/1 disruptions allowed. What are your options?

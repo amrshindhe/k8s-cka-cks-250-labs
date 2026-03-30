@@ -1,0 +1,22 @@
+---
+# Validating webhook rejects invalid configs:
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingWebhookConfiguration
+metadata:
+  name: appconfig-validator
+webhooks:
+- name: validate.appconfig.example.com
+  admissionReviewVersions: ["v1"]
+  sideEffects: None
+  failurePolicy: Fail
+  clientConfig:
+    service:
+      name: appconfig-webhook
+      namespace: k8squest
+      path: /validate
+    caBundle: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0t
+  rules:
+  - operations: [CREATE, UPDATE]
+    apiGroups: [apps.example.com]
+    apiVersions: [v1]
+    resources: [appconfigs]

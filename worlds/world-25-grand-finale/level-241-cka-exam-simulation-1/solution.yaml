@@ -1,0 +1,60 @@
+---
+# Task 1: NetworkPolicy
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: deny-restricted-ingress
+  namespace: k8squest
+spec:
+  podSelector:
+    matchLabels:
+      app: restricted
+  policyTypes: [Ingress]
+---
+# Task 2: PV
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: exam-pv
+spec:
+  capacity:
+    storage: 1Gi
+  accessModes: [ReadWriteOnce]
+  hostPath:
+    path: /mnt/exam-data
+  persistentVolumeReclaimPolicy: Retain
+---
+# Tasks 3-5:
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: exam-app
+  namespace: k8squest
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app: exam-app
+  template:
+    metadata:
+      labels:
+        app: exam-app
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25
+        resources:
+          requests:
+            cpu: 100m
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: exam-app
+  namespace: k8squest
+spec:
+  selector:
+    app: exam-app
+  ports:
+  - port: 80
+    targetPort: 80

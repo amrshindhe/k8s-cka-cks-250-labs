@@ -1,0 +1,1 @@
+Set spec.securityContext.runAsUser: 101 and use nginx:unprivileged image

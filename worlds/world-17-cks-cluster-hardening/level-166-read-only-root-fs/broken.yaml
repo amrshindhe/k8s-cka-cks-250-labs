@@ -1,0 +1,12 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: secure-app
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    # readOnlyRootFilesystem not set - filesystem is writable
+    # Attacker can modify binaries/configs inside container

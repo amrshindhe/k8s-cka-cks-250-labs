@@ -1,0 +1,1 @@
+kubectl get rolebinding,clusterrolebinding | grep monitoring

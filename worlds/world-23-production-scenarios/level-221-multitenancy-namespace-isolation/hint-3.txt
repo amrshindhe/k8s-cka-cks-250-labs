@@ -1,0 +1,1 @@
+Create separate namespaces per team with ResourceQuota, LimitRange, and RBAC RoleBindings

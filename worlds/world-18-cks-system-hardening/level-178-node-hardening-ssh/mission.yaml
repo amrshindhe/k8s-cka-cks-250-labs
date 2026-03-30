@@ -1,0 +1,12 @@
+name: "SSH Port Exposed on Worker Nodes"
+description: "Worker nodes have SSH (port 22) exposed without restriction to internet"
+objective: "Configure network policy or firewall to restrict SSH access to bastion hosts only"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - node-hardening
+  - SSH
+  - firewall
+  - CKS
+  - network-security

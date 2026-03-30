@@ -1,0 +1,1 @@
+Diagnose in order: nodes healthy? DNS working? Quotas OK? Images pulling?

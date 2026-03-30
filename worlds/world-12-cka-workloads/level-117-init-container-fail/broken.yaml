@@ -1,0 +1,14 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-with-init
+  namespace: k8squest
+spec:
+  initContainers:
+  - name: db-check
+    image: busybox:1.36
+    command: ["sh", "-c", "nc -z non-existent-db 5432 || exit 1"]
+  containers:
+  - name: app
+    image: nginx:1.25

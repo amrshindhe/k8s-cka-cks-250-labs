@@ -1,0 +1,6 @@
+# Simulated etcd corruption:
+# All API calls fail: 'etcdserver: request timed out'
+# kubectl commands: 'Error from server: etcdserver: ...'
+#
+# Backup exists at /backup/etcd-snapshot-2024.db
+# Need to restore the cluster

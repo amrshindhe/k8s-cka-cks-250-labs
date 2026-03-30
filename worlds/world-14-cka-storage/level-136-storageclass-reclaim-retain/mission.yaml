@@ -1,0 +1,11 @@
+name: "PVs Deleted When PVCs Are Removed"
+description: "StorageClass reclaimPolicy is Delete, data lost when PVCs are removed"
+objective: "Update StorageClass to use Retain reclaimPolicy for data safety"
+xp: 270
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - StorageClass
+  - reclaimPolicy
+  - Retain
+  - data-safety

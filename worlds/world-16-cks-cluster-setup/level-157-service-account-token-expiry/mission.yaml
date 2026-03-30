@@ -1,0 +1,12 @@
+name: "Long-Lived Service Account Token Security Risk"
+description: "Service Account has legacy non-expiring token, security risk"
+objective: "Delete the long-lived secret token; use projected service account tokens instead"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - ServiceAccount
+  - token
+  - security
+  - projected-volume
+  - CKS

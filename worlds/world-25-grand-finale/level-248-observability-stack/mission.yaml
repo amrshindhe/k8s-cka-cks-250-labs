@@ -1,0 +1,12 @@
+name: "No Monitoring or Alerting in Cluster"
+description: "Cluster has no metrics, no alerting, no distributed tracing"
+objective: "Deploy the observability stack: Prometheus + Grafana + Alertmanager"
+xp: 350
+difficulty: expert
+expected_time: 30m
+concepts:
+  - Prometheus
+  - Grafana
+  - Alertmanager
+  - observability
+  - monitoring

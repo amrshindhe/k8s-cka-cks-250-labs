@@ -1,0 +1,11 @@
+name: "Node Shows NotReady Status"
+description: "Kubelet service is stopped on a worker node causing it to show NotReady"
+objective: "Start the kubelet service on the affected node"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - kubelet
+  - node
+  - NotReady
+  - systemd

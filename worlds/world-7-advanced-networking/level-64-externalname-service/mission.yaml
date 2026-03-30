@@ -1,0 +1,11 @@
+name: "ExternalName Service Wrong DNS Target"
+description: "ExternalName service points to wrong hostname causing connection failures"
+objective: "Fix the externalName to point to the correct internal service DNS name"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Service
+  - ExternalName
+  - DNS
+  - service-discovery

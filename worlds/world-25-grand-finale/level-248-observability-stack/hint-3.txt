@@ -1,0 +1,1 @@
+Install kube-prometheus-stack with helm. It includes Prometheus, Grafana, and Alertmanager.

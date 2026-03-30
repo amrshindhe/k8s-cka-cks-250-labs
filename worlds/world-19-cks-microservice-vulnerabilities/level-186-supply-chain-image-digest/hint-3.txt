@@ -1,0 +1,1 @@
+Change image to use @sha256: digest format instead of tag

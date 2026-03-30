@@ -1,0 +1,4 @@
+# kube-apiserver allows old TLS:
+# --tls-min-version is not set
+# Defaults allow TLS 1.0/1.1 connections
+# Security scanners detect weak cipher suites

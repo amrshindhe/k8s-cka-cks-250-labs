@@ -1,0 +1,1 @@
+With `maxSurge: 0` Kubernetes can't create new pods before removing old ones. With `maxUnavailable: 0` it can't remove old pods either. Both zero = total deadlock. Fix: set `maxSurge: 1` (allow one extra pod). This enables zero-downtime rolling updates.

@@ -1,0 +1,11 @@
+name: "Service Can't Find Pod Port by Name"
+description: "Service targetPort references a port name that doesn't match the container port name"
+objective: "Fix service targetPort to match the actual container port name"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - Service
+  - targetPort
+  - named-ports
+  - port-names

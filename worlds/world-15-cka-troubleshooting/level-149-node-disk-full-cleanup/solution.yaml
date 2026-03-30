@@ -1,0 +1,12 @@
+# Fix: SSH to node and clean up container images
+# Using crictl (container runtime CLI):
+# crictl images  -> list all images
+# crictl rmi $(crictl images -q)  -> remove all unused images
+#
+# Or using containerd directly:
+# ctr -n k8s.io images ls
+# ctr -n k8s.io images prune --all
+#
+# Configure image garbage collection in kubelet:
+# imageGCHighThresholdPercent: 85
+# imageGCLowThresholdPercent: 80

@@ -1,0 +1,1 @@
+kubectl get pod -n k8squest -o yaml | grep sidecar

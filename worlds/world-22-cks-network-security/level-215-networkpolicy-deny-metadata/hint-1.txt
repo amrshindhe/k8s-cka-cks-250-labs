@@ -1,0 +1,1 @@
+From a compromised pod, an attacker can steal cloud IAM credentials. What IP must be blocked?

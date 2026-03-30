@@ -1,0 +1,1 @@
+kubectl get endpoints shows no addresses for app-svc. Pod is running.

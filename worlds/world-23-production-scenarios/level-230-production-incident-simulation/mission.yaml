@@ -1,0 +1,11 @@
+name: "Production Outage Multiple Cascading Failures"
+description: "Production cluster has multiple simultaneous issues causing complete outage"
+objective: "Diagnose and fix all issues: DNS failure, image pull error, resource exhaustion"
+xp: 350
+difficulty: expert
+expected_time: 35m
+concepts:
+  - troubleshooting
+  - production
+  - incident-response
+  - cascading-failures

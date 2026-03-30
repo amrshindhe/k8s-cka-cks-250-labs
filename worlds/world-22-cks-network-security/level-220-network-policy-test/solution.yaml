@@ -1,0 +1,10 @@
+# Test the NetworkPolicy:
+# 1. Test allowed traffic (should work):
+#    kubectl run test-allowed --image=busybox --labels=app=frontend -n k8squest -- wget -qO- backend-svc:8080
+#
+# 2. Test blocked traffic (should fail):
+#    kubectl run test-blocked --image=busybox -n k8squest -- wget -qO- backend-svc:8080 --timeout=5
+#    # Should timeout/fail
+#
+# 3. From different namespace (should fail):
+#    kubectl run test-cross --image=busybox -n default -- wget -qO- backend-svc.k8squest.svc:8080

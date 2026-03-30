@@ -1,0 +1,6 @@
+---
+# No service mesh:
+# No traffic metrics between services
+# No mTLS
+# No circuit breaking
+# No canary traffic shifting

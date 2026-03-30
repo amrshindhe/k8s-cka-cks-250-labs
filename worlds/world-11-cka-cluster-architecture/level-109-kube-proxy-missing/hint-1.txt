@@ -1,0 +1,1 @@
+Pods can't reach services. kube-proxy maintains iptables rules for service routing.

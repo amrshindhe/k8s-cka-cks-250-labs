@@ -1,0 +1,1 @@
+In a multi-tenant cluster, what prevents pods in one namespace from accessing another?

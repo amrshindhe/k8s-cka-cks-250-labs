@@ -1,0 +1,10 @@
+name: "Pods Bunching on One Node"
+description: "TopologySpreadConstraint has whenUnsatisfiable: DoNotSchedule with too-strict requirements"
+objective: "Fix topology spread constraints so all pods can be scheduled"
+xp: 300
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - topologySpreadConstraints
+  - scheduling
+  - high-availability

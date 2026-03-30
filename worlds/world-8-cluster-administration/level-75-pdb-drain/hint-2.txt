@@ -1,0 +1,1 @@
+Run `kubectl get pdb -n k8squest` and look at the ALLOWED column. Also check: if minAvailable equals the total replicas, is it ever possible to disrupt any pod?

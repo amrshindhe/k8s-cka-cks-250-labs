@@ -1,0 +1,21 @@
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: data-processor
+  namespace: k8squest
+spec:
+  completions: 5
+  parallelism: 2   # ✅ Run 2 pods at a time until 5 completions reached
+  backoffLimit: 3
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: worker
+        image: busybox:1.36
+        command: ["sh","-c","echo Processing task; sleep 2; echo Done"]
+        resources:
+          requests:
+            cpu: "10m"
+            memory: "16Mi"

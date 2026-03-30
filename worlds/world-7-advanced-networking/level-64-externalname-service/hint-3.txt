@@ -1,0 +1,1 @@
+The ExternalName service is a DNS alias. Change `externalName` from `wrong-db.external.example.com` to `mysql.database.svc.cluster.local` (the internal K8s DNS name for the mysql service in the database namespace).

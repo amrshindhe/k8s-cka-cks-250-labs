@@ -1,0 +1,1 @@
+Change persistentVolumeReclaimPolicy from Delete to Retain

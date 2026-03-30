@@ -1,0 +1,1 @@
+kubectl get storageclass production-storage -o yaml | grep reclaimPolicy

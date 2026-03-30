@@ -1,0 +1,1 @@
+Istio is installed with PERMISSIVE mTLS. What does this allow that STRICT doesn't?

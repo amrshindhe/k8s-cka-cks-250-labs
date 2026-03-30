@@ -1,0 +1,1 @@
+Run `kubectl get svc database -n k8squest -o yaml` and look at the `externalName` field. An ExternalName service is essentially a DNS CNAME alias — where is it currently pointing?

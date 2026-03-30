@@ -1,0 +1,1 @@
+Delete the long-lived secret and use projected service account tokens with expirationSeconds

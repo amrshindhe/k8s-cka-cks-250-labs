@@ -1,0 +1,1 @@
+Image tags can be overwritten in a registry attack. What's more secure?

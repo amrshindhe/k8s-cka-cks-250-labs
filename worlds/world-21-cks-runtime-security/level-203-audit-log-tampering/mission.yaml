@@ -1,0 +1,11 @@
+name: "Audit Logs Could Be Tampered With"
+description: "Audit logs are written to a path writable by the API server process"
+objective: "Configure audit logs to write to a protected location or remote system"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - audit-logs
+  - log-integrity
+  - CKS
+  - security-monitoring

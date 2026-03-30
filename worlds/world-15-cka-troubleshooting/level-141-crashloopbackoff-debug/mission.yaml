@@ -1,0 +1,11 @@
+name: "Pod in CrashLoopBackOff"
+description: "Pod keeps crashing due to wrong command that exits immediately"
+objective: "Fix the container command to run a long-lived process"
+xp: 250
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - CrashLoopBackOff
+  - debugging
+  - logs
+  - container-command

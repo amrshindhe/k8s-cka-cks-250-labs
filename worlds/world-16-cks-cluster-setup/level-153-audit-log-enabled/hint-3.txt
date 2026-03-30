@@ -1,0 +1,1 @@
+Add --audit-policy-file and --audit-log-path to kube-apiserver manifest

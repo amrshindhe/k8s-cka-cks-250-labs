@@ -1,0 +1,1 @@
+The `postStart.exec.command` is running `exit 1` which always fails. When a PostStart hook fails, Kubernetes kills the container. Change the command to something that succeeds, like `sh -c 'echo started'`.

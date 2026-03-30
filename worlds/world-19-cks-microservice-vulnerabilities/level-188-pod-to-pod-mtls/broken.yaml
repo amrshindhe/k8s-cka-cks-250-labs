@@ -1,0 +1,14 @@
+---
+# All service communication is plain HTTP:
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend-svc
+  namespace: k8squest
+spec:
+  selector:
+    app: backend
+  ports:
+  - port: 80
+    targetPort: 8080
+# No TLS, no mTLS, traffic is unencrypted

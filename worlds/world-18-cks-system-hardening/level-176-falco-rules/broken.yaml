@@ -1,0 +1,4 @@
+# /etc/falco/falco_rules.local.yaml is empty
+# Shells can be exec'd in containers undetected:
+# kubectl exec pod -- bash
+# No alert generated!

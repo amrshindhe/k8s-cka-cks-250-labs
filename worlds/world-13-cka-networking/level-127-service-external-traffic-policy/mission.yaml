@@ -1,0 +1,11 @@
+name: "Service Preserves Incorrect Source IP"
+description: "Service externalTrafficPolicy is Cluster, losing client source IP"
+objective: "Change externalTrafficPolicy to Local to preserve client source IPs"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - Service
+  - externalTrafficPolicy
+  - source-IP
+  - NodePort

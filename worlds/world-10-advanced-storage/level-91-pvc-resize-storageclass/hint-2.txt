@@ -1,0 +1,1 @@
+kubectl get storageclass standard-sc -o yaml | grep -i expand

@@ -1,0 +1,10 @@
+name: "PVC Stuck Pending No Provisioner"
+description: "PVC requests a StorageClass that has no provisioner running in the cluster"
+objective: "Fix the PVC to use an existing functional StorageClass"
+xp: 230
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - PVC
+  - StorageClass
+  - dynamic-provisioning

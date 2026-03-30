@@ -1,0 +1,11 @@
+name: "Team Cannot Access Their Namespace"
+description: "ClusterRoleBinding was created for wrong group name"
+objective: "Fix the group name in the ClusterRoleBinding to match the actual user group"
+xp: 270
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - RBAC
+  - ClusterRoleBinding
+  - groups
+  - authentication

@@ -1,0 +1,15 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: critical-worker
+  namespace: k8squest
+spec:
+  priorityClassName: "high-priority"   # ❌ PriorityClass doesn't exist
+  containers:
+  - name: worker
+    image: nginx:1.25
+    resources:
+      requests:
+        cpu: "50m"
+        memory: "64Mi"

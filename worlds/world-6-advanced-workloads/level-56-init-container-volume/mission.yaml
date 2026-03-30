@@ -1,0 +1,11 @@
+name: "Init Container Volume Not Shared"
+description: "Init container writes to /tmp but main container reads from /data — no shared volume"
+objective: "Add shared emptyDir volume and fix mount paths so init container data reaches main container"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - initContainers
+  - emptyDir
+  - volumes
+  - volumeMounts

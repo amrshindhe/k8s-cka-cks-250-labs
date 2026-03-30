@@ -1,0 +1,13 @@
+name: "THE FINAL CHALLENGE: K8sQuest Master"
+description: "You have reached the legendary Level 250 - the ultimate Kubernetes challenge"
+objective: "Complete the Grand Finale: deploy a production-ready application with full security and observability"
+xp: 500
+difficulty: legendary
+expected_time: 60m
+concepts:
+  - legendary
+  - CKA
+  - CKS
+  - production
+  - complete-mastery
+  - finale

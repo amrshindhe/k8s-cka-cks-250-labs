@@ -1,0 +1,1 @@
+Create two test pods: one with app=frontend label (should succeed), one without (should fail)

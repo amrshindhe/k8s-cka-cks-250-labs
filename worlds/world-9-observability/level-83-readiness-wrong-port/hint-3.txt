@@ -1,0 +1,1 @@
+The readiness probe checks port 9090 but nginx only listens on port 80. Change `readinessProbe.httpGet.port` from `9090` to `80`.

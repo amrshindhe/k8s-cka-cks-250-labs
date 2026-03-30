@@ -1,0 +1,1 @@
+kubectl get role pod-reader -n k8squest -o yaml

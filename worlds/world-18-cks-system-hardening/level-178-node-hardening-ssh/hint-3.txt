@@ -1,0 +1,1 @@
+Use iptables/ufw to allow SSH only from bastion IP. Set PermitRootLogin no in sshd_config

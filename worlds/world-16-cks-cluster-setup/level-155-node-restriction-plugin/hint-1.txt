@@ -1,0 +1,1 @@
+Kubelet can set arbitrary labels on nodes. What admission plugin prevents this?

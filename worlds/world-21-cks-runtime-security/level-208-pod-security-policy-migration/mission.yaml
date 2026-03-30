@@ -1,0 +1,12 @@
+name: "PodSecurityPolicy Deprecated Need Migration"
+description: "Cluster uses deprecated PodSecurityPolicy, needs migration to PSA"
+objective: "Migrate from PSP to Pod Security Admission labels"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - PSP
+  - PSA
+  - migration
+  - CKS
+  - deprecated

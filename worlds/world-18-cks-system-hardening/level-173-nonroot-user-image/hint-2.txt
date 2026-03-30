@@ -1,0 +1,1 @@
+Some images need a non-root variant: nginx:unprivileged runs as UID 101

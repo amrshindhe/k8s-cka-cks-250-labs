@@ -1,0 +1,1 @@
+kubectl get rolebinding dev-team-binding -n development -o yaml | grep subjects

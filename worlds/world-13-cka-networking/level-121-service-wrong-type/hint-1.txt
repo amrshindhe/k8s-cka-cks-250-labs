@@ -1,0 +1,1 @@
+External users can't reach the web app. The service exists but only has ClusterIP.

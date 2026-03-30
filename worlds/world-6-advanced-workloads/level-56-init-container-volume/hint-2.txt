@@ -1,0 +1,1 @@
+Run `kubectl logs app-with-init -n k8squest -c app` to see the error. Then look at the pod spec: does the init container and main container share any volume? How does data normally flow between init containers and main containers?

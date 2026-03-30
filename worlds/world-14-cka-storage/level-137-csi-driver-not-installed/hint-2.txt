@@ -1,0 +1,1 @@
+kubectl get csidrivers && kubectl get pods -n kube-system | grep csi

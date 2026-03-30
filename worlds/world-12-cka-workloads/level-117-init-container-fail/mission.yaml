@@ -1,0 +1,10 @@
+name: "Main Container Never Starts"
+description: "Init container fails due to wrong command, blocking main container from starting"
+objective: "Fix the init container command so it exits successfully"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - initContainers
+  - pod-lifecycle
+  - debugging

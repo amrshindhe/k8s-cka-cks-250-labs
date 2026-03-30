@@ -1,0 +1,1 @@
+The Service has `targetPort: 8080` but nginx listens on port 80. Change `targetPort: 80` to match the container. Port = the port clients use to reach the Service. targetPort = the port on the pod the traffic is forwarded to.

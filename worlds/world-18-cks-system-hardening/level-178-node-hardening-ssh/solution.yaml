@@ -1,0 +1,11 @@
+# Fix: Restrict SSH using iptables or ufw:
+# iptables -A INPUT -p tcp --dport 22 -s BASTION_IP -j ACCEPT
+# iptables -A INPUT -p tcp --dport 22 -j DROP
+#
+# Or with ufw:
+# ufw allow from BASTION_IP to any port 22
+# ufw deny 22
+#
+# Better: Use Kubernetes audit logs + OIDC instead of SSH
+# Disable root login: /etc/ssh/sshd_config -> PermitRootLogin no
+# Use key-based auth only: PasswordAuthentication no

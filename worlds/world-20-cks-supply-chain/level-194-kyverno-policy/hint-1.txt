@@ -1,0 +1,1 @@
+Images from any registry can be deployed. What policy engine is simpler than OPA?

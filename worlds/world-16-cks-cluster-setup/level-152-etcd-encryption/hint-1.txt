@@ -1,0 +1,1 @@
+Security audit shows secrets are readable from etcd. How do you encrypt them?

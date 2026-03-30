@@ -1,0 +1,1 @@
+kubectl get pod network-tool -n k8squest -o yaml | grep privileged

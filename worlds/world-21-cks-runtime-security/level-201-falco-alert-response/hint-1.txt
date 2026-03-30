@@ -1,0 +1,1 @@
+Falco detected curl running inside an nginx container. What are the response steps?

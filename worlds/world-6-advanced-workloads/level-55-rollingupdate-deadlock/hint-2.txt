@@ -1,0 +1,1 @@
+Run `kubectl rollout status deploy/web-app -n k8squest`. Then check the strategy: `kubectl get deploy web-app -n k8squest -o yaml | grep -A5 rollingUpdate`. What happens when both maxSurge and maxUnavailable are 0?

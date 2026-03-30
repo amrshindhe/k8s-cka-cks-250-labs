@@ -1,0 +1,1 @@
+Use cosign to sign: cosign sign --key cosign.key IMAGE. Verify: cosign verify --key cosign.pub IMAGE

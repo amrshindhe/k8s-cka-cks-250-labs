@@ -1,0 +1,1 @@
+kubectl get pod web-pod -n k8squest -o yaml | grep apparmor

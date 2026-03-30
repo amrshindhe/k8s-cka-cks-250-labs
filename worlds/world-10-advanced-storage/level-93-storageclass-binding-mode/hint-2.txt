@@ -1,0 +1,1 @@
+kubectl get storageclass zone-aware-sc -o yaml | grep volumeBindingMode

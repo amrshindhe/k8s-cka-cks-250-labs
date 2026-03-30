@@ -1,0 +1,6 @@
+# All nodes have maintenance taint:
+# kubectl taint nodes --all maintenance=true:NoSchedule
+# (forgot to remove after maintenance)
+#
+# All new pods stay Pending:
+# 0/3 nodes are available: 3 node(s) had taint {maintenance: true}

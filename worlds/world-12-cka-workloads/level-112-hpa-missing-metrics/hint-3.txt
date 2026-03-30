@@ -1,0 +1,1 @@
+Install metrics-server. For test clusters add --kubelet-insecure-tls to its args.

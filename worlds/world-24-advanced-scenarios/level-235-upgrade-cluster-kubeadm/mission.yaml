@@ -1,0 +1,12 @@
+name: "Cluster Needs Upgrade from 1.27 to 1.28"
+description: "Cluster is running Kubernetes 1.27 and needs upgrading to 1.28"
+objective: "Upgrade control plane using kubeadm upgrade plan and apply"
+xp: 320
+difficulty: expert
+expected_time: 30m
+concepts:
+  - kubeadm
+  - upgrade
+  - cluster-upgrade
+  - CKA
+  - version

@@ -1,0 +1,12 @@
+name: "Kubernetes API Audit Events Not Analyzed"
+description: "Falco is installed but not configured to read Kubernetes audit logs"
+objective: "Configure Falco to consume Kubernetes API audit events"
+xp: 290
+difficulty: advanced
+expected_time: 20m
+concepts:
+  - Falco
+  - audit-logs
+  - CKS
+  - runtime-security
+  - API-audit

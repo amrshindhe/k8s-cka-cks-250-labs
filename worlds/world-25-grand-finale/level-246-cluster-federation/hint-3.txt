@@ -1,0 +1,1 @@
+Use ArgoCD ApplicationSet to deploy same app across all registered clusters

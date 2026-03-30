@@ -1,0 +1,1 @@
+The liveness probe is checking `/healthz-does-not-exist` which nginx doesn't serve — it returns 404. A non-2xx response is treated as failure. Change the path to `/` which nginx serves with 200 OK.

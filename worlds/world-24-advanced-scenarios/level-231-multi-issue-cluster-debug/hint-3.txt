@@ -1,0 +1,1 @@
+Fix each: verbs->create,update,delete / probe port->80 / add port 53 egress / quota->20 / image->nginx:1.25

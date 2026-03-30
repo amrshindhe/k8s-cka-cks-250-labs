@@ -1,0 +1,12 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: sensitive-app
+  namespace: k8squest
+spec:
+  containers:
+  - name: app
+    image: nginx:1.25
+    # No RuntimeClass - uses default runc
+    # For high-security workloads, consider gVisor or Kata Containers

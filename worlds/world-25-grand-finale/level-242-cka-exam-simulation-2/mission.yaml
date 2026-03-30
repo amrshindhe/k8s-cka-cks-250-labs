@@ -1,0 +1,13 @@
+name: "CKA Exam Simulation: Part 2 - Troubleshooting"
+description: "Timed simulation: diagnose and fix 3 broken cluster scenarios"
+objective: "Fix broken pod, broken service, and broken RBAC in under 15 minutes"
+xp: 400
+difficulty: expert
+expected_time: 15m
+concepts:
+  - CKA
+  - troubleshooting
+  - exam-simulation
+  - pods
+  - services
+  - RBAC

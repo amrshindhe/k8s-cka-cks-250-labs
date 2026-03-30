@@ -1,0 +1,18 @@
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: web-service
+  namespace: k8squest
+spec:
+  selector:
+    app: web-app
+  ports:
+  - name: http      # ✅ Name required for multi-port services
+    port: 80
+    targetPort: 80
+    protocol: TCP
+  - name: https     # ✅ Each port needs a unique name
+    port: 443
+    targetPort: 443
+    protocol: TCP

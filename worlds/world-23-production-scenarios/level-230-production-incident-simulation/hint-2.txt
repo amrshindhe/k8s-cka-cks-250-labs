@@ -1,0 +1,1 @@
+kubectl get nodes; kubectl get pods -A; kubectl get events --sort-by=.lastTimestamp -A | tail -20

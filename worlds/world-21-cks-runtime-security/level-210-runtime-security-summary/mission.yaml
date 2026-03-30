@@ -1,0 +1,13 @@
+name: "Runtime Security Comprehensive Check"
+description: "Multiple runtime security gaps in production cluster"
+objective: "Fix all runtime security issues: Falco, seccomp, AppArmor, NetworkPolicy"
+xp: 350
+difficulty: expert
+expected_time: 30m
+concepts:
+  - runtime-security
+  - Falco
+  - seccomp
+  - AppArmor
+  - CKS
+  - comprehensive

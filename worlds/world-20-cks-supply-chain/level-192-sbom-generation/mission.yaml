@@ -1,0 +1,13 @@
+name: "No Software Bill of Materials for Images"
+description: "Container images have no SBOM, unclear what packages are included"
+objective: "Generate SBOM using Syft and verify with Grype"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - SBOM
+  - Syft
+  - Grype
+  - supply-chain
+  - CKS
+  - compliance

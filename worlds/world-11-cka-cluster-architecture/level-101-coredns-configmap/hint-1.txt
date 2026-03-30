@@ -1,0 +1,1 @@
+All pods fail to resolve external hostnames. Check CoreDNS configuration.

@@ -1,0 +1,6 @@
+# Manual database management:
+# - Scaling requires: drain, backup, resize, restore
+# - Failover requires: detect leader, promote replica, update DNS
+# - Backup requires: manual snapshot, verify, offsite copy
+#
+# This is exactly what Kubernetes Operators automate

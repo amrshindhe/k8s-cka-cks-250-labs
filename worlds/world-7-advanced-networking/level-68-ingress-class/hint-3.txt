@@ -1,0 +1,1 @@
+The `ingressClassName: nginx-wrong` doesn't match any installed ingress controller. Run `kubectl get ingressclass` to find the correct name (usually `nginx`). Update the Ingress `ingressClassName` field to match.

@@ -1,0 +1,1 @@
+kubectl get pdb -n k8squest && kubectl describe pdb web-pdb -n k8squest

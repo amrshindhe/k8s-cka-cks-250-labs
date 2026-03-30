@@ -1,0 +1,1 @@
+Run `kubectl top pod -n k8squest -l app=throttled-app` (if metrics-server is available). Then check: `kubectl get deploy throttled-app -n k8squest -o yaml | grep -A5 resources`.

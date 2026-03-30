@@ -1,0 +1,1 @@
+Change spec.type from ClusterIP to NodePort and add nodePort: 30080

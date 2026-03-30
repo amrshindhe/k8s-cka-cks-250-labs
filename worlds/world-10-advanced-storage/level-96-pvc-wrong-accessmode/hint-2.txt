@@ -1,0 +1,1 @@
+kubectl get pvc shared-pvc -n k8squest -o yaml | grep accessModes

@@ -1,0 +1,11 @@
+name: "App Needs Persistent Storage on Specific Host Path"
+description: "No PV exists for the app's PVC to bind to"
+objective: "Create a PersistentVolume with hostPath that matches the PVC requirements"
+xp: 270
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - PersistentVolume
+  - hostPath
+  - static-provisioning
+  - PVC-binding

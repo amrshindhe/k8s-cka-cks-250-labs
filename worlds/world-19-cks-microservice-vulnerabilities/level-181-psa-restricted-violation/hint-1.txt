@@ -1,0 +1,1 @@
+Pod admission is rejected. Read the error message to identify all violations.

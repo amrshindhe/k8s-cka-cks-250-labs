@@ -1,0 +1,12 @@
+name: "Container Has No Syscall Restrictions"
+description: "Container can make any Linux syscall, increasing kernel attack surface"
+objective: "Add a seccomp profile to restrict allowed syscalls"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - seccomp
+  - securityContext
+  - CKS
+  - syscalls
+  - RuntimeDefault

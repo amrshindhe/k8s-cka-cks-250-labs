@@ -1,0 +1,12 @@
+name: "Service Communication Is Unencrypted"
+description: "Pods communicate over plain HTTP with no mTLS between services"
+objective: "Configure a service mesh (Istio/Linkerd) or implement certificate-based mTLS"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - mTLS
+  - service-mesh
+  - Istio
+  - CKS
+  - encryption-in-transit

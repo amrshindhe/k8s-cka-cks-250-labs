@@ -1,0 +1,32 @@
+---
+# Task 1: Hardened pod
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure-pod
+  namespace: k8squest
+  annotations:
+    container.apparmor.security.beta.kubernetes.io/app: runtime/default
+spec:
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 1000
+    seccompProfile:
+      type: RuntimeDefault
+  containers:
+  - name: app
+    image: nginx:1.25
+    securityContext:
+      privileged: false
+      allowPrivilegeEscalation: false
+      capabilities:
+        drop: ["ALL"]
+---
+# Task 2: Replace cluster-admin with minimal
+# kubectl delete clusterrolebinding bad-admin-binding
+# (create minimal role/binding instead)
+---
+# Task 3: Add PSA label to namespace
+# kubectl label namespace k8squest pod-security.kubernetes.io/enforce=baseline
+---
+# Task 4: seccompProfile already added in Task 1

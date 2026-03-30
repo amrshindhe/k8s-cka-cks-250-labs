@@ -1,0 +1,1 @@
+Long-lived cloud credentials are a security risk. How does Kubernetes authenticate to cloud APIs?

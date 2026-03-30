@@ -1,0 +1,3 @@
+# /etc/falco/falco_rules.local.yaml missing sensitive file rules
+# kubectl exec pod -- cat /etc/shadow
+# No alert generated!

@@ -1,0 +1,1 @@
+kubectl exec pod -- curl http://169.254.169.254  # Should fail after fix

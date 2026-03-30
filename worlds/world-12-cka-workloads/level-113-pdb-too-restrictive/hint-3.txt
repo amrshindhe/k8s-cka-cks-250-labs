@@ -1,0 +1,1 @@
+Change minAvailable from 100% to 80% to allow rolling updates to proceed

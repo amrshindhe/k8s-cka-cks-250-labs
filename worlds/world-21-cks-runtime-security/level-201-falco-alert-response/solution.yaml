@@ -1,0 +1,32 @@
+# Incident Response Procedure:
+# 1. Identify the pod/container:
+#    kubectl get pod -A | grep <pod-name>
+#
+# 2. Collect evidence:
+#    kubectl logs <pod> > /tmp/evidence.log
+#    kubectl describe pod <pod> >> /tmp/evidence.log
+#
+# 3. Isolate: Add NetworkPolicy to block traffic
+#    kubectl label pod <pod> quarantine=true
+#    kubectl apply -f quarantine-netpol.yaml
+#
+# 4. Terminate the compromised pod:
+#    kubectl delete pod <pod> --grace-period=0
+#
+# 5. Investigate root cause:
+#    kubectl get events
+#    Check Falco logs for additional alerts
+
+# Example quarantine NetworkPolicy:
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: quarantine
+  namespace: k8squest
+spec:
+  podSelector:
+    matchLabels:
+      quarantine: "true"
+  policyTypes:
+  - Ingress
+  - Egress

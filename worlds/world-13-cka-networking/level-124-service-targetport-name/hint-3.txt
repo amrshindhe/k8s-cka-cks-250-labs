@@ -1,0 +1,1 @@
+Change service targetPort from 'http-api' to 'http' to match the container port name

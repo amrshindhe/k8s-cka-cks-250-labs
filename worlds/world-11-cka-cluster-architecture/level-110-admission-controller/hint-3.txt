@@ -1,0 +1,1 @@
+Add LimitRanger,ResourceQuota to --enable-admission-plugins in kube-apiserver.yaml

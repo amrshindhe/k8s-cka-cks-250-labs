@@ -1,0 +1,19 @@
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: config-reader-sa
+  namespace: k8squest
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: config-watcher
+  namespace: k8squest
+spec:
+  serviceAccountName: config-reader-sa
+  containers:
+  - name: watcher
+    image: bitnami/kubectl:latest
+    command: ["sh","-c","kubectl get configmaps -n k8squest; sleep 3600"]
+# Will get 403: configmaps is forbidden: User cannot list resource

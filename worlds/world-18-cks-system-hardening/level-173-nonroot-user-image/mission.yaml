@@ -1,0 +1,12 @@
+name: "Application Image Runs as Root"
+description: "Docker image is built to run as root, needs to be configured for non-root"
+objective: "Override the container user with runAsUser in securityContext"
+xp: 270
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - runAsUser
+  - non-root
+  - CKS
+  - securityContext
+  - Dockerfile

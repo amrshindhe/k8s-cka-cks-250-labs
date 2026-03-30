@@ -1,0 +1,22 @@
+---
+# THE LEGEND AWAITS
+# You have battled through 249 levels.
+# Mastered Pods, Deployments, Services.
+# Conquered Networking, Storage, Security.
+# Survived CKA and CKS simulation exams.
+#
+# One final challenge remains:
+# Build it ALL from scratch.
+# A production-ready, secure, observable microservices application.
+#
+# Requirements:
+# 1. Namespace with PSA restricted enforcement
+# 2. All pods with complete security context
+# 3. NetworkPolicies (zero-trust model)
+# 4. HPA for web tier
+# 5. PersistentVolume for database
+# 6. RBAC with least privilege
+# 7. Secrets (not env vars)
+# 8. Resource requests and limits
+# 9. Health probes (liveness + readiness)
+# 10. ConfigMap for app configuration

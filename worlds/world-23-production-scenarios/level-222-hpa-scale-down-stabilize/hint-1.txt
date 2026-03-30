@@ -1,0 +1,1 @@
+HPA scales down instantly and causes latency spikes when traffic returns. What controls this?

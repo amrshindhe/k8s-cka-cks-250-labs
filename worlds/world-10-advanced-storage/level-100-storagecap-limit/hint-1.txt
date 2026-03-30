@@ -1,0 +1,1 @@
+kubectl describe pvc large-pvc -n k8squest shows a quota exceeded error

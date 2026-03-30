@@ -1,0 +1,1 @@
+Add labels: pod-security.kubernetes.io/enforce: baseline to the namespace

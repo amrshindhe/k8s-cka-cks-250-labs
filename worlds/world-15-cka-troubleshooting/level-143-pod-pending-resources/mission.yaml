@@ -1,0 +1,11 @@
+name: "Pod Pending Insufficient Resources"
+description: "Pod requests more CPU than any node can provide"
+objective: "Reduce resource requests to fit within available node capacity"
+xp: 260
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - resource-requests
+  - scheduling
+  - Pending
+  - node-capacity

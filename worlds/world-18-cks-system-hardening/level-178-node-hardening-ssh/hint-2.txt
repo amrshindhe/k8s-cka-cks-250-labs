@@ -1,0 +1,1 @@
+ss -tlnp | grep 22 && cat /etc/ssh/sshd_config | grep PermitRoot

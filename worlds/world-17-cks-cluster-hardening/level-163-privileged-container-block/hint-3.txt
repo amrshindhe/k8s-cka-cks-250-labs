@@ -1,0 +1,1 @@
+Remove privileged: true. Add only needed capabilities (NET_ADMIN) and drop ALL others

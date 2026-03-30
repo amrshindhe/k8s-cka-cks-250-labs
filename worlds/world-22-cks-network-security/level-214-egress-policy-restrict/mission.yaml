@@ -1,0 +1,11 @@
+name: "Pods Can Access Any External Service"
+description: "No egress NetworkPolicy, pods can reach internet and internal services freely"
+objective: "Add egress NetworkPolicy to allow only required external connections"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - NetworkPolicy
+  - egress
+  - CKS
+  - data-exfiltration

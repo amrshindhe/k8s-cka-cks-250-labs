@@ -1,0 +1,8 @@
+# Pod was evicted due to node DiskPressure:
+# kubectl get pod app-pod -n k8squest
+# Status: Evicted
+# Reason: The node was low on resource: ephemeral-storage
+#
+# Node condition:
+# kubectl describe node node01 | grep DiskPressure
+# DiskPressure: True

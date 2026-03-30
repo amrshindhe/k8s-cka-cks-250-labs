@@ -1,0 +1,1 @@
+trivy image nginx:1.21 --severity CRITICAL,HIGH

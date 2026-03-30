@@ -1,0 +1,1 @@
+Check `kubectl get ingress api-ingress -n k8squest -o yaml` and look at the `pathType` field. What does `Exact` matching do vs `Prefix`?

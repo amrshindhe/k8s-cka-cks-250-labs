@@ -1,0 +1,1 @@
+kubectl create deployment exam-app --image=nginx:1.25 --replicas=3 -n k8squest

@@ -1,0 +1,12 @@
+name: "Pod Uses Unsafe Kernel Parameters"
+description: "Pod sets unsafe kernel sysctls that could affect the whole node"
+objective: "Remove unsafe sysctls or use only safe namespace-scoped ones"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - sysctls
+  - kernel-parameters
+  - CKS
+  - securityContext
+  - node-level

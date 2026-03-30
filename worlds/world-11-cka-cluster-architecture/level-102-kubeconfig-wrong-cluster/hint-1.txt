@@ -1,0 +1,1 @@
+kubectl get nodes returns connection refused. Check the server URL in your kubeconfig.

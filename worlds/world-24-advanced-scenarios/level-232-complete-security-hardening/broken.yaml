@@ -1,0 +1,26 @@
+---
+# Completely unsecured namespace
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: secure-app
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webapp
+  namespace: secure-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: webapp
+  template:
+    metadata:
+      labels:
+        app: webapp
+    spec:
+      containers:
+      - name: web
+        image: nginx:latest
+        # No security context, no probes, no limits

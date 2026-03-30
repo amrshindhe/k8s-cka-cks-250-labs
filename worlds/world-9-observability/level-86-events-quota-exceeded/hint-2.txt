@@ -1,0 +1,1 @@
+Run `kubectl get events -n k8squest --sort-by=.lastTimestamp | tail -10`. Then check `kubectl describe resourcequota -n k8squest` to understand the current limits.

@@ -1,0 +1,11 @@
+name: "Batch Job Won't Finish"
+description: "Kubernetes Job configured with parallelism: 0 which is invalid"
+objective: "Fix Job configuration so it completes all 5 tasks successfully"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Job
+  - parallelism
+  - completions
+  - batch

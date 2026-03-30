@@ -1,0 +1,1 @@
+HPA calculates CPU utilization as: `(current CPU usage) / (CPU request)`. Without a CPU `request` defined, the denominator is unknown, so HPA reports `<unknown>`. Add `resources.requests.cpu: '100m'` to the container spec.

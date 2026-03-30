@@ -1,0 +1,1 @@
+Create egress policy: DNS to kube-system + database port + internal CIDR only

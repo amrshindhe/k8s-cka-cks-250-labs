@@ -1,0 +1,1 @@
+kubectl get namespace production --show-labels | grep pod-security

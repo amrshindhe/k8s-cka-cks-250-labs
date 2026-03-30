@@ -1,0 +1,11 @@
+name: "API Server Allows Anonymous Access"
+description: "kube-apiserver has --anonymous-auth=true, allowing unauthenticated API access"
+objective: "Disable anonymous authentication by setting --anonymous-auth=false"
+xp: 290
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - CKS
+  - anonymous-auth
+  - API-server
+  - hardening

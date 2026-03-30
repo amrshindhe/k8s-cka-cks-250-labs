@@ -1,0 +1,1 @@
+How do you verify a NetworkPolicy actually blocks what it should?

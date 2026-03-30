@@ -1,0 +1,16 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: api-server-pod
+  namespace: k8squest
+spec:
+  containers:
+  - name: api
+    image: nginx:1.25
+    securityContext:
+      capabilities:
+        drop:
+        - ALL
+        add:
+        - NET_BIND_SERVICE

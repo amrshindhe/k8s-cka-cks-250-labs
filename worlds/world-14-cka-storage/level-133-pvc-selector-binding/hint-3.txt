@@ -1,0 +1,1 @@
+Add spec.selector.matchLabels: {type: fast-ssd} to the PVC

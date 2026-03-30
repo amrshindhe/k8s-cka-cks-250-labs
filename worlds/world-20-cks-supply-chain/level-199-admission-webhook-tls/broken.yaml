@@ -1,0 +1,19 @@
+---
+# Webhook cert has expired:
+apiVersion: admissionregistration.k8s.io/v1
+kind: MutatingWebhookConfiguration
+metadata:
+  name: pod-mutation-webhook
+webhooks:
+- name: pod-mutate.k8squest.io
+  clientConfig:
+    service:
+      name: webhook-svc
+      namespace: k8squest
+      path: /mutate
+    caBundle: LS0t... # Expired certificate CA bundle
+  rules:
+  - operations: [CREATE]
+    apiGroups: [""]
+    apiVersions: ["v1"]
+    resources: ["pods"]

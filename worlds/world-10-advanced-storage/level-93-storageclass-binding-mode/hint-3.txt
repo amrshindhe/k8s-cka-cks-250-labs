@@ -1,0 +1,1 @@
+WaitForFirstConsumer delays PV binding until a pod is scheduled, ensuring topology alignment

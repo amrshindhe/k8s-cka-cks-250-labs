@@ -1,0 +1,1 @@
+kubectl get pod app-pod -n k8squest --show-labels

@@ -1,0 +1,1 @@
+Add 'deny /etc/** w,' to the AppArmor profile and reload with apparmor_parser -r

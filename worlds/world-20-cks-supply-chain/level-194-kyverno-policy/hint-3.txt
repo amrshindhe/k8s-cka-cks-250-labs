@@ -1,0 +1,1 @@
+Create Kyverno ClusterPolicy with pattern matching to allow only trusted registries

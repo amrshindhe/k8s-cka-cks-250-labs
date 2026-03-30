@@ -1,0 +1,25 @@
+# etcd Restore Procedure:
+#
+# 1. Stop kube-apiserver (move manifest to prevent restart):
+# mv /etc/kubernetes/manifests/kube-apiserver.yaml /tmp/
+#
+# 2. Stop etcd:
+# mv /etc/kubernetes/manifests/etcd.yaml /tmp/
+#
+# 3. Restore from snapshot:
+# ETCDCTL_API=3 etcdctl snapshot restore /backup/etcd-snapshot-2024.db \
+#   --data-dir=/var/lib/etcd-restore \
+#   --initial-cluster=master=https://127.0.0.1:2380 \
+#   --initial-cluster-token=etcd-cluster-1 \
+#   --initial-advertise-peer-urls=https://127.0.0.1:2380 \
+#   --name=master
+#
+# 4. Update etcd manifest to use new data dir:
+# Edit /tmp/etcd.yaml: change --data-dir to /var/lib/etcd-restore
+#
+# 5. Restore manifests:
+# mv /tmp/etcd.yaml /etc/kubernetes/manifests/
+# mv /tmp/kube-apiserver.yaml /etc/kubernetes/manifests/
+#
+# 6. Verify:
+# kubectl get nodes

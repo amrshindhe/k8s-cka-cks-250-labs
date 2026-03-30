@@ -1,0 +1,1 @@
+1)Upgrade kubeadm 2)kubeadm upgrade apply 3)drain node 4)upgrade kubelet/kubectl 5)uncordon

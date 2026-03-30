@@ -1,0 +1,11 @@
+name: "Pod Cannot Pull Private Image"
+description: "Pod fails to pull image from private registry due to missing imagePullSecrets"
+objective: "Create docker-registry secret and add it to pod's imagePullSecrets"
+xp: 270
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - imagePullSecrets
+  - private-registry
+  - docker-registry
+  - Secret

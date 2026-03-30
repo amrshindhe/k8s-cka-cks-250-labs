@@ -1,0 +1,1 @@
+Run `kubectl get namespace k8squest --show-labels` to see the PSA enforcement level. Then read about what 'restricted' policy requires: non-root user, read-only filesystem, no privilege escalation, seccomp profile.

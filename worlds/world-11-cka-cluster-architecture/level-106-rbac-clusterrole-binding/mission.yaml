@@ -1,0 +1,11 @@
+name: "ClusterRole Bound to Wrong Namespace"
+description: "RoleBinding was used instead of ClusterRoleBinding, limiting access to one namespace"
+objective: "Replace RoleBinding with ClusterRoleBinding for cluster-wide access"
+xp: 270
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - RBAC
+  - ClusterRoleBinding
+  - RoleBinding
+  - cluster-scope

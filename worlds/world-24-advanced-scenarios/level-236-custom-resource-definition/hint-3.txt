@@ -1,0 +1,1 @@
+Create CRD with group apps.example.com, kind AppConfig, schema validation

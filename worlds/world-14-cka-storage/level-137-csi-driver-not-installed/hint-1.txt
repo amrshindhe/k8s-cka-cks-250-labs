@@ -1,0 +1,1 @@
+PVC stays Pending with 'no volume plugin matches'. Check if the CSI driver is installed.

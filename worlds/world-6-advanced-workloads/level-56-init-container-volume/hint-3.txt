@@ -1,0 +1,1 @@
+Init containers and main containers have completely separate filesystems. To share data, you need an `emptyDir` volume mounted in BOTH. Add `volumes: [{name: shared-config, emptyDir: {}}]` in the pod spec, then add `volumeMounts` for that volume in both the init container (write path) and the main container (read path).

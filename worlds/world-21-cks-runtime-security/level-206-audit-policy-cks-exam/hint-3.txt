@@ -1,0 +1,1 @@
+Create policy with RequestResponse for secrets/RBAC, Request for pods, Metadata for nodes

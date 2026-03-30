@@ -1,0 +1,1 @@
+Run `kubectl describe job data-processor -n k8squest` and look at the spec. What does `parallelism: 0` mean for how many pods get created?

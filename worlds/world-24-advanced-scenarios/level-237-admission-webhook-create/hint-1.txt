@@ -1,0 +1,1 @@
+Invalid AppConfig values are accepted. What intercepts resource creation for validation?

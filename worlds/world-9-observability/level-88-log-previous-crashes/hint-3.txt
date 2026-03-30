@@ -1,0 +1,1 @@
+The logs from the crashed container (`--previous`) show: `ERROR: crash mode enabled!`. The `APP_MODE=crash` environment variable triggers the failure. Change it to `APP_MODE=production`.

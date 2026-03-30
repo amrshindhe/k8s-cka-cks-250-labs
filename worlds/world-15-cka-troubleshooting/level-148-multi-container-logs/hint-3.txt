@@ -1,0 +1,1 @@
+Use: kubectl logs two-container-pod -c sidecar -n k8squest to see sidecar logs

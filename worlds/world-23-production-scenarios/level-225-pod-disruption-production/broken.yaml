@@ -1,0 +1,32 @@
+---
+# Deployment has 1 replica and PDB minAvailable: 1
+# kubectl drain node01 hangs forever!
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: critical-pdb
+  namespace: k8squest
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: critical-service
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: critical-service
+  namespace: k8squest
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: critical-service
+  template:
+    metadata:
+      labels:
+        app: critical-service
+    spec:
+      containers:
+      - name: app
+        image: nginx:1.25

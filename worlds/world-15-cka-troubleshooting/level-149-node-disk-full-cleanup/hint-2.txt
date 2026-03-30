@@ -1,0 +1,1 @@
+ssh node01 'df -h / && du -sh /var/lib/containerd'

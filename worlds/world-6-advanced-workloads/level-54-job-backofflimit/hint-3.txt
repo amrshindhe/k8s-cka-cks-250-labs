@@ -1,0 +1,1 @@
+Two problems: (1) `backoffLimit: 0` means zero retries — the first failure permanently kills the job. Set it to `3`. (2) The command `run-migration.sh` doesn't exist in the busybox image. Replace with a valid command like `sh -c 'echo Running migration'`.

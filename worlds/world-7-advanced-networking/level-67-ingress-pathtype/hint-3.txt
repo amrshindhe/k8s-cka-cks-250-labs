@@ -1,0 +1,1 @@
+Change `pathType: Exact` to `pathType: Prefix`. Exact only matches the literal path `/api`. Prefix matches `/api` and everything that starts with `/api/`.

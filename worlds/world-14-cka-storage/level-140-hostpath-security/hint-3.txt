@@ -1,0 +1,1 @@
+Change hostPath.path from '/' to '/var/log/containers' and add readOnly: true

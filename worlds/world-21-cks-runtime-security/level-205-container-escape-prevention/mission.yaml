@@ -1,0 +1,12 @@
+name: "Container Can Break Out to Host via hostPath"
+description: "Container mounts /proc which can be used for container escape"
+objective: "Remove dangerous host mounts and enable security controls"
+xp: 300
+difficulty: expert
+expected_time: 20m
+concepts:
+  - container-escape
+  - hostPath
+  - securityContext
+  - CKS
+  - hardening

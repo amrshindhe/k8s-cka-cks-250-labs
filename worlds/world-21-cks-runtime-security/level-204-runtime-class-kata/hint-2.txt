@@ -1,0 +1,1 @@
+kubectl get runtimeclass && crictl info | grep runtimes

@@ -1,0 +1,1 @@
+You updated the deployment image but the rollout appears completely stuck with no pods being replaced.

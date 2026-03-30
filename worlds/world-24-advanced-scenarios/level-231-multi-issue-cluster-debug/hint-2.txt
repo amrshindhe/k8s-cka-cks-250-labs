@@ -1,0 +1,1 @@
+kubectl get events -n k8squest --sort-by=.lastTimestamp | tail -20

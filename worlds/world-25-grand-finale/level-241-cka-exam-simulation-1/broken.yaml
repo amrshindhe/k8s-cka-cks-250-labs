@@ -1,0 +1,6 @@
+---
+# Task 1: Create a NetworkPolicy that denies all ingress to pods with label app=restricted
+# Task 2: Create a PV of 1Gi at hostPath /mnt/exam-data
+# Task 3: Create a Deployment 'exam-app' with 3 replicas using nginx:1.25 and CPU request 100m
+# Task 4: Expose 'exam-app' as ClusterIP service on port 80
+# Task 5: Scale 'exam-app' to 5 replicas

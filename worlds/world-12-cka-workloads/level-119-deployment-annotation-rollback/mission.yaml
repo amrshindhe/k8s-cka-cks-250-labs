@@ -1,0 +1,11 @@
+name: "Unable to Track Deployment Changes"
+description: "Deployment changes made without --record flag or change-cause annotation, making rollback history unclear"
+objective: "Add kubernetes.io/change-cause annotation to track deployment history"
+xp: 250
+difficulty: intermediate
+expected_time: 12m
+concepts:
+  - deployment
+  - rollback
+  - annotations
+  - history

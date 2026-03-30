@@ -1,0 +1,10 @@
+name: "ResourceQuota Blocking Pod Creation"
+description: "Namespace ResourceQuota for CPU is exhausted, new pods can't be created"
+objective: "Increase the ResourceQuota to allow the deployment to run"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - ResourceQuota
+  - namespace
+  - resource-management

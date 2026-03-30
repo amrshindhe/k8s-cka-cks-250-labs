@@ -1,0 +1,1 @@
+Change hostPID: true to hostPID: false in the pod spec

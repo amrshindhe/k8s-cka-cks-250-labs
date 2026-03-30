@@ -1,0 +1,12 @@
+name: "Pod Has Multiple Concurrent Issues"
+description: "Pod fails due to combination of wrong image, missing env var, and insufficient resources"
+objective: "Fix all three issues: correct image tag, add required env var, fix resource requests"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - debugging
+  - multi-issue
+  - image
+  - env
+  - resources

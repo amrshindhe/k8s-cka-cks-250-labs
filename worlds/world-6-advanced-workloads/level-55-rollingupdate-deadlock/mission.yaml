@@ -1,0 +1,12 @@
+name: "Deployment Rollout Deadlocked"
+description: "maxSurge: 0 and maxUnavailable: 0 simultaneously prevents any rolling update progress"
+objective: "Fix the rolling update strategy so deployment can update without deadlock"
+xp: 250
+difficulty: intermediate
+expected_time: 15m
+concepts:
+  - Deployment
+  - rollingUpdate
+  - maxSurge
+  - maxUnavailable
+  - strategy

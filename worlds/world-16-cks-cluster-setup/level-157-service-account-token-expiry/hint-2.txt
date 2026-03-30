@@ -1,0 +1,1 @@
+kubectl get secret -n k8squest | grep service-account-token

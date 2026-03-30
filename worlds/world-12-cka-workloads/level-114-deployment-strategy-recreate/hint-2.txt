@@ -1,0 +1,1 @@
+kubectl get deployment api-server -n k8squest -o yaml | grep strategy -A3

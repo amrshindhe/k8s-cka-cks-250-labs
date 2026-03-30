@@ -1,0 +1,12 @@
+name: "No Policy Enforcement for Resource Requests"
+description: "Pods can be deployed without resource limits due to missing OPA Gatekeeper policies"
+objective: "Create OPA Gatekeeper ConstraintTemplate and Constraint to require resource limits"
+xp: 300
+difficulty: expert
+expected_time: 25m
+concepts:
+  - OPA
+  - Gatekeeper
+  - policy
+  - ConstraintTemplate
+  - CKS

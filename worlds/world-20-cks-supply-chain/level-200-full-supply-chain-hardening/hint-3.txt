@@ -1,0 +1,1 @@
+Implement: scan (trivy) + sign (cosign) + SBOM (syft) + policy (kyverno) + version pinning

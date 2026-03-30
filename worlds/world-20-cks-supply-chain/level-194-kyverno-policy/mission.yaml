@@ -1,0 +1,12 @@
+name: "No Admission Policy for Image Requirements"
+description: "Any image from any registry can be deployed without restrictions"
+objective: "Create Kyverno ClusterPolicy to enforce image requirements"
+xp: 290
+difficulty: expert
+expected_time: 20m
+concepts:
+  - Kyverno
+  - admission-policy
+  - ClusterPolicy
+  - supply-chain
+  - CKS

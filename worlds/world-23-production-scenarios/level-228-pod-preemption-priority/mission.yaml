@@ -1,0 +1,12 @@
+name: "Critical Pods Evicted During Resource Pressure"
+description: "Critical system pods get evicted when nodes are under pressure due to no priority classes"
+objective: "Create PriorityClass and assign to critical workloads"
+xp: 280
+difficulty: advanced
+expected_time: 18m
+concepts:
+  - PriorityClass
+  - preemption
+  - eviction
+  - scheduling
+  - production

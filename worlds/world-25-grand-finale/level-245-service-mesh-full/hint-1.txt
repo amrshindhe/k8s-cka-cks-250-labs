@@ -1,0 +1,1 @@
+Istio injects sidecar proxies (Envoy). How does it do this automatically?

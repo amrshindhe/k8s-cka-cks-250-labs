@@ -1,0 +1,12 @@
+name: "Container Shares Host PID Namespace"
+description: "Pod uses hostPID: true allowing container to see and signal all host processes"
+objective: "Set hostPID: false to prevent container from accessing host process list"
+xp: 290
+difficulty: advanced
+expected_time: 15m
+concepts:
+  - hostPID
+  - namespaces
+  - CKS
+  - isolation
+  - security

@@ -1,0 +1,11 @@
+name: "App Slow Due to CPU Throttling"
+description: "Container CPU limit is absurdly low causing severe throttling"
+objective: "Set a reasonable CPU limit so the app can run at normal speed"
+xp: 200
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - CPU
+  - throttling
+  - limits
+  - performance

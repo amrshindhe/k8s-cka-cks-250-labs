@@ -1,0 +1,11 @@
+name: "Failed Job Retries Forever"
+description: "Job has no backoffLimit set, causing it to retry indefinitely on failure"
+objective: "Set backoffLimit: 3 to limit retry attempts"
+xp: 250
+difficulty: intermediate
+expected_time: 10m
+concepts:
+  - Job
+  - backoffLimit
+  - retry
+  - failure-handling
